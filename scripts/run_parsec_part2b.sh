@@ -4,8 +4,8 @@ set -euo pipefail
 
 BENCHMARKS=(blackscholes canneal streamcluster freqmine barnes radix vips)
 THREADS=(1 2 4 8)
-YAML_DIR="parsec-benchmarks/part2b"
-OUTPUT_BASE="outputs/part2b"
+YAML_DIR="../parsec-benchmarks/part2b"
+OUTPUT_BASE="../outputs/part2b"
 
 for BENCH in "${BENCHMARKS[@]}"; do
     for N in "${THREADS[@]}"; do

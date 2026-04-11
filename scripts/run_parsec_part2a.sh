@@ -1,12 +1,12 @@
 #!/bin/bash
 
 BENCHMARKS=(blackscholes canneal streamcluster freqmine barnes radix vips)
-OUTPUT_DIR="outputs/llc"
+OUTPUT_DIR="../outputs/part2a/no-interference"
 mkdir -p "$OUTPUT_DIR"
 
 for BENCH in "${BENCHMARKS[@]}"; do
     echo "Starting benchmark: $BENCH"
-    kubectl create -f "parsec-benchmarks/part2a/parsec-${BENCH}.yaml"
+    kubectl create -f "../parsec-benchmarks/part2a/parsec-${BENCH}.yaml"
 
     echo "Waiting for job parsec-${BENCH} to complete..."
     kubectl wait --for=condition=complete "job/parsec-${BENCH}" --timeout=600s
