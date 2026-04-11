@@ -66,7 +66,7 @@ def main(data_dir, output_file='part1_plot.png', n_runs=3):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
-    parser.add_argument('--data_dir', type=str, default='outputs/part1')
+    parser.add_argument('--data_dir', type=str, default='../../outputs/part1')
     parser.add_argument('--output', type=str, default='part1_plot.png')
     parser.add_argument('--runs', type=int, default=3)
     args = parser.parse_args()
