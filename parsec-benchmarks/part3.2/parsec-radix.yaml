@@ -2,17 +2,18 @@ apiVersion: batch/v1
 kind: Job
 metadata:
   name: parsec-radix
-  labels:
-    name: parsec-radix
 spec:
   template:
     spec:
-      containers:
-      - image: anakli/cca:splash2x_radix
-        name: parsec-radix
-        imagePullPolicy: Always
-        command: ["/bin/sh"]
-        args: ["-c", "taskset -c 2,3,4,5,6,7 ./run -a run -S splash2x -p radix -i native -n 4"]
       restartPolicy: Never
+      containers:
+      - name: parsec-radix
+        image: anakli/cca:splash2x_radix
+        command: ["/bin/bash", "-c"]
+        args: ["taskset -c 0,1,2,3 ./run -a run -S splash2x -p radix -i native -n 4"]
+        resources:
+          requests:
+            cpu: "3800m"
+            memory: "2Gi"
       nodeSelector:
-        cca-project-nodetype: "node-a-8core"
+        cca-project-nodetype: node-b-4core

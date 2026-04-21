@@ -2,17 +2,18 @@ apiVersion: batch/v1
 kind: Job
 metadata:
   name: parsec-freqmine
-  labels:
-    name: parsec-freqmine
 spec:
   template:
     spec:
-      containers:
-      - image: anakli/cca:parsec_freqmine
-        name: parsec-freqmine
-        imagePullPolicy: Always
-        command: ["/bin/sh"]
-        args: ["-c", "taskset -c 0,1,2,3 ./run -a run -S parsec -p freqmine -i native -n 4"]
       restartPolicy: Never
+      containers:
+      - name: parsec-freqmine
+        image: anakli/cca:parsec_freqmine
+        command: ["/bin/bash", "-c"]
+        args: ["taskset -c 0,1,2,3 ./run -a run -S parsec -p freqmine -i native -n 4"]
+        resources:
+          requests:
+            cpu: "3800m"
+            memory: "3Gi"
       nodeSelector:
-        cca-project-nodetype: "node-b-4core"
+        cca-project-nodetype: node-b-4core

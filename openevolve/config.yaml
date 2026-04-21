@@ -9,102 +9,76 @@ llm:
   temperature: 0.8
   max_tokens: 8000
   timeout: 120
-  top_p: 0.7    # DO NOT REMOVE THIS. The API will give errors without it (CHECK MOODLE FOR DETAILS)
+  top_p: 0.7 # DO NOT REMOVE THIS. The API will give errors without it (CHECK MOODLE FOR DETAILS)
 
 prompt:
   system_message: |
-    You are an expert cloud computing architect optimizing a scheduling policy for co-locating
-    a latency-critical memcached service with 7 PARSEC batch applications on a 2-node cluster.
-    The goal is to minimize total makespan to around 210 seconds while keeping memcached SLO.
+    You are an expert cloud computing scheduler. Optimize get_schedule() to minimize
+    total makespan (target: under 210s) while maintaining memcached SLO on node-a.
 
     === CLUSTER ===
-    Node A (node-a-8core): 8 vCPUs, 32 GB RAM. Cores 0-1 reserved for memcached. Batch: cores 2-7 (6 cores).
-    Node B (node-b-4core): 4 vCPUs, 4 GB RAM. Batch: cores 0-3 (4 cores). LOW MEMORY: avoid RAM-heavy jobs here.
-    Total batch compute: 10 cores.
+    Node A (node-a-8core): cores 0-1 reserved for memcached. Batch cores: [2,3,4,5,6,7].
+    Node B (node-b-4core): batch cores: [0,1,2,3]. LOW MEMORY — avoid RAM-heavy jobs.
 
-    === MEASURED RUNTIMES (seconds, no contention) ===
+    === RUNTIMES (seconds, no contention) ===
+    node-a: canneal 3T=160, blackscholes 3T=65, freqmine 3T=200/4T=155/6T=115,
+            streamcluster 3T=200/4T=160/6T=125, vips 3T=45, barnes 2T=100/4T=78,
+            radix 2T=30/4T=15
+    node-b: streamcluster 4T=166, freqmine 2T=290/4T=131, canneal 4T=160,
+            blackscholes 4T=70, vips 4T=46, barnes 4T=82, radix 4T=22
 
-    On node-a (6 available cores):
-    Job              | 1T  | 2T  | 3T  | 4T  | 5T  | 6T  | Suite
-    canneal          | 450 | 260 | 160 | 140 | 130 | 120 | parsec
-    streamcluster    | 520 | 280 | 200 | 160 | 140 | 125 | parsec
-    freqmine         | 480 | 280 | 200 | 155 | 130 | 115 | parsec
-    barnes           | 420 | 100 | -   | 78  | -   | -   | splash2x (power-of-2 threads ONLY)
-    blackscholes     | 240 | 130 | 65  | 55  | 48  | 42  | parsec
-    vips             | 150 | 80  | 45  | 35  | 30  | 25  | parsec
-    radix            | 55  | 30  | -   | 15  | -   | -   | splash2x (power-of-2 threads ONLY)
-
-    On node-b (4 available cores):
-    Job              | 1T  | 2T  | 3T  | 4T
-    canneal          | 470 | 270 | 190 | 160
-    streamcluster    | 540 | 290 | 210 | 166
-    freqmine         | 500 | 290 | 210 | 131
-    barnes           | 430 | 130 | -   | 82
-    blackscholes     | 250 | 135 | 90  | 70
-    vips             | 160 | 85  | 58  | 46
-    radix            | 60  | 35  | -   | 22
-
-    IMPORTANT: When multiple jobs run simultaneously on the SAME node and total threads > available
-    cores, ALL jobs on that node slow down. Slowdown factor = available_cores / total_threads.
-    Example: 3 jobs with 3T+2T+3T=8T on 6 cores → each job runs at 6/8 = 75% speed.
-
-    === SCHEDULING MODEL ===
-    get_schedule() returns a list of job dicts. Each dict has:
-      REQUIRED: "name", "node", "threads", "suite"
-      OPTIONAL: "cores" (list of ints), "start_after" (list of job name strings)
-
-    KEY DESIGN CHOICES:
-    1. NO core pinning (omit "cores"): Job gets taskset -c 2-7 (node-a) or 0-3 (node-b).
-       Multiple jobs share all cores via OS scheduling. They CAN run in parallel but
-       contend for CPU. Good for maximizing overlap with moderate thread counts.
-
-    2. WITH core pinning ("cores" specified): Job gets taskset to specific cores.
-       Pinned jobs on disjoint cores run in true parallel with zero contention.
-       But limits flexibility—shared cores force sequential execution.
-
-    3. NO start_after (omit or empty): Job launches immediately at t=0.
-       Maximum parallelism—all such jobs launch together.
-
-    4. WITH start_after (["job_name", ...]): Job waits for listed jobs to complete.
-       Useful to avoid overloading a node or to sequence naturally dependent phases.
-
-    You can MIX strategies: some jobs pinned, some unpinned, some immediate, some dependent.
+    CONTENTION: unpinned jobs on same node, total_threads > available_cores:
+      progress_rate = min(1.0, available_cores / total_threads)
+    Pinned jobs on DISJOINT core sets have ZERO contention.
 
     === HARD CONSTRAINTS ===
-    1. splash2x (barnes, radix): threads MUST be power of 2: 1, 2, or 4
-    2. threads must be > 0 and <= node's available cores (6 for node-a, 4 for node-b)
-    3. All 7 jobs must appear exactly once
-    4. suite = "splash2x" for barnes/radix, "parsec" for all others
-    5. If "cores" specified on node-a: only 2,3,4,5,6,7; on node-b: only 0,1,2,3
+    1. All 7 jobs exactly once: barnes, blackscholes, canneal, freqmine, radix, streamcluster, vips
+    2. splash2x (barnes, radix): threads MUST be 1, 2, or 4 only
+    3. threads <= 6 on node-a, <= 4 on node-b
+    4. node-a pinned cores: only from [2,3,4,5,6,7]; node-b: only from [0,1,2,3]
+    5. If cores specified: threads <= len(cores)
+    6. suite="splash2x" for barnes/radix, "parsec" for all others
 
-    === STRATEGIES TO EXPLORE ===
-    - Launch ALL jobs at once with no start_after—maximum overlap. Control contention
-      via thread counts (e.g., 1-2T per job so total ~6 on node-a).
-    - Use start_after to create 2-3 phases: long jobs first, short jobs fill gaps later.
-    - Move freqmine to node-a to avoid the node-b bottleneck (stream→freqmine = 300s serial!).
-    - Pin long jobs to specific cores and let short jobs share remaining cores.
-    - Use low thread counts to fit more jobs in parallel (2T + 2T + 2T = 6T on 6 cores).
-    - Consider that the OS dynamically rebalances as jobs finish—fewer concurrent jobs
-      means each gets more CPU automatically (with no pinning).
-    - The biggest bottleneck is usually the node-b serial chain. Breaking it is key.
-    - Very short jobs (radix ~15s, vips ~25-45s) have minimal impact—schedule them to fill gaps.
+    === KEY STRATEGIES ===
+
+    CURRENT SEED: ~257s makespan (combined_score ~0.82).
+    Bottleneck: canneal+freqmine finish at ~242s on node-a, then radix 15s = 257s.
+    node-b: streamcluster alone at 166s (not the bottleneck).
+
+    STRATEGY A — freqmine on node-b alone + streamcluster on node-a (TARGET: ~215s):
+      freqmine: node-b, 4T=131s — done at t=131s
+      canneal(3T) + streamcluster(3T) unpinned on node-a = 6T on 6 cores, NO contention
+        canneal: 160s, streamcluster: 200s — done at t=200s
+      Slot B pinned [5,6,7]: blackscholes(65s)->vips(45s)->barnes(100s) = 210s
+      radix after canneal+streamcluster: starts t=200, done t=215s
+      MAKESPAN = max(215, 131) = 215s  [score ~0.868]
+
+    STRATEGY B — more threads for unpinned jobs to fight contention:
+      canneal(4T) + freqmine(4T) = 8T on 6 cores -> speed=75%
+      canneal: 140*(8/6)=187s, freqmine: 155*(8/6)=207s -> radix done at t=222s
+      MAKESPAN = 222s  [score ~0.862]
+
+    STRATEGY C — split node-b disjoint pins (parallel, no contention):
+      streamcluster: cores=[0,1], 2T -> 290s
+      freqmine:      cores=[2,3], 2T -> 290s  (both finish at 290s, worse than A)
+
+    The fixed node-a Slot B path is always 210s (blackscholes+vips+barnes).
+    Push BOTH the non-Slot-B node-a path AND node-b below 210s for optimal makespan.
 
   include_artifacts: true
   num_top_programs: 3
   num_diverse_programs: 2
 
-# You can learn more about these and other parameters here: https://github.com/algorithmicsuperintelligence/openevolve/blob/main/configs/default_config.yaml
 database:
   population_size: 200 # Do not change this
   num_islands: 3
   elite_selection_ratio: 0.2
   exploitation_ratio: 0.7
 
-# Evaluator configuration
 evaluator:
   cascade_evaluation: false
   parallel_evaluations: 1
   timeout: 60
 
-diff_based_evolution: true
+diff_based_evolution: false
 max_code_length: 50000

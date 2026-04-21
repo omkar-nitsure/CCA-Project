@@ -2,17 +2,18 @@ apiVersion: batch/v1
 kind: Job
 metadata:
   name: parsec-vips
-  labels:
-    name: parsec-vips
 spec:
   template:
     spec:
-      containers:
-      - image: anakli/cca:parsec_vips
-        name: parsec-vips
-        imagePullPolicy: Always
-        command: ["/bin/sh"]
-        args: ["-c", "taskset -c 2,3,4,5,6,7 ./run -a run -S parsec -p vips -i native -n 3"]
       restartPolicy: Never
+      containers:
+      - name: parsec-vips
+        image: anakli/cca:parsec_vips
+        command: ["/bin/bash", "-c"]
+        args: ["taskset -c 5,6,7 ./run -a run -S parsec -p vips -i native -n 3"]
+        resources:
+          requests:
+            cpu: "3"
+            memory: "2Gi"
       nodeSelector:
-        cca-project-nodetype: "node-a-8core"
+        cca-project-nodetype: node-a-8core
