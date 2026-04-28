@@ -41,7 +41,7 @@ def compute_stats(all_qps, all_p95):
     std_p95 = np.std([[r[i] for i in range(n_points)] for r in all_p95], axis=0)
     return avg_qps, avg_p95, std_qps, std_p95
 
-def main(data_dir, output_file='part1_plot.png', n_runs=3):
+def main(data_dir, output_file='part1_plot.pdf', n_runs=3):
     interference_types = ['no_interference','cpu','membw','l1d','l1i','l2','llc']
     labels = {'no_interference':'No Interference','cpu':'ibench-cpu','membw':'ibench-membw','l1d':'ibench-l1d','l1i':'ibench-l1i','l2':'ibench-l2','llc':'ibench-llc'}
     colors = {'no_interference':'blue','cpu':'red','membw':'green','l1d':'orange','l1i':'purple','l2':'brown','llc':'deeppink'}
@@ -61,13 +61,13 @@ def main(data_dir, output_file='part1_plot.png', n_runs=3):
     ax.legend(loc='upper left', fontsize=10)
     ax.grid(True, alpha=0.3)
     plt.tight_layout()
-    plt.savefig(output_file, dpi=150, bbox_inches='tight')
+    plt.savefig(output_file, format='pdf', bbox_inches='tight')
     print(f"Plot saved to {output_file}")
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('--data_dir', type=str, default='../../outputs/part1')
-    parser.add_argument('--output', type=str, default='part1_plot.png')
+    parser.add_argument('--output', type=str, default='part1_plot.pdf')
     parser.add_argument('--runs', type=int, default=3)
     args = parser.parse_args()
     main(args.data_dir, args.output, args.runs)
