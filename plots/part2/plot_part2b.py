@@ -136,15 +136,15 @@ def main(data_dir, output_file='part2b_speedup_plot.png'):
     )
 
     plt.tight_layout()
-    plt.savefig(output_file, dpi=150, bbox_inches='tight', facecolor='#FAFAFA')
+    plt.savefig(output_file, format='pdf', bbox_inches='tight', facecolor='#FAFAFA')
     print(f"Plot saved to {output_file}")
 
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description='Plot Part 2b speedup results')
-    parser.add_argument('--data_dir', type=str, default='outputs/part2b',
+    parser.add_argument('--data_dir', type=str, default='../../outputs/part2b',
                         help='Path to directory containing Part 2b output files')
-    parser.add_argument('--output', type=str, default='part2b_speedup_plot.png',
+    parser.add_argument('--output', type=str, default='part2b_speedup_plot.pdf',
                         help='Output plot filename')
     args = parser.parse_args()
     main(args.data_dir, args.output)
