@@ -1,0 +1,253 @@
+2026-05-01T20:55:53.715863 start scheduler
+2026-05-01T20:55:53.752104 start memcached [0] 2
+2026-05-01T20:55:53.940091 start radix [1,2,3] 2
+2026-05-01T20:56:11.995526 end radix
+2026-05-01T20:56:12.179708 start blackscholes [1,2,3] 4
+2026-05-01T20:56:21.238088 update_cores memcached [0,1]
+2026-05-01T20:56:21.290744 update_cores blackscholes [2,3]
+2026-05-01T20:56:36.415434 update_cores memcached [0,1,2]
+2026-05-01T20:56:36.517239 update_cores blackscholes [3]
+2026-05-01T20:56:38.579445 update_cores memcached [0,1,2,3]
+2026-05-01T20:56:38.621750 pause blackscholes
+2026-05-01T20:58:52.012490 update_cores memcached [0,1,2]
+2026-05-01T20:58:52.028846 unpause blackscholes
+2026-05-01T20:58:52.067981 update_cores blackscholes [3]
+2026-05-01T20:58:55.105608 update_cores memcached [0,1]
+2026-05-01T20:58:55.145568 update_cores blackscholes [2,3]
+2026-05-01T20:58:58.187345 update_cores memcached [0]
+2026-05-01T20:58:58.234085 update_cores blackscholes [1,2,3]
+2026-05-01T20:59:06.325346 update_cores memcached [0,1]
+2026-05-01T20:59:06.430940 update_cores blackscholes [2,3]
+2026-05-01T20:59:08.489459 update_cores memcached [0,1,2]
+2026-05-01T20:59:08.542922 update_cores blackscholes [3]
+2026-05-01T20:59:10.604033 update_cores memcached [0,1,2,3]
+2026-05-01T20:59:10.635613 pause blackscholes
+2026-05-01T20:59:22.698531 update_cores memcached [0,1,2]
+2026-05-01T20:59:22.714775 unpause blackscholes
+2026-05-01T20:59:22.753358 update_cores blackscholes [3]
+2026-05-01T20:59:25.793998 update_cores memcached [0,1]
+2026-05-01T20:59:25.835687 update_cores blackscholes [2,3]
+2026-05-01T20:59:28.880084 update_cores memcached [0]
+2026-05-01T20:59:28.931297 update_cores blackscholes [1,2,3]
+2026-05-01T20:59:34.755063 end blackscholes
+2026-05-01T20:59:34.997308 start vips [1,2,3] 3
+2026-05-01T20:59:37.039446 update_cores memcached [0,1]
+2026-05-01T20:59:37.087197 update_cores vips [2,3]
+2026-05-01T21:00:06.227108 update_cores memcached [0,1,2]
+2026-05-01T21:00:06.295470 update_cores vips [3]
+2026-05-01T21:00:08.361544 update_cores memcached [0,1,2,3]
+2026-05-01T21:00:08.394816 pause vips
+2026-05-01T21:00:22.469881 update_cores memcached [0,1,2]
+2026-05-01T21:00:22.484945 unpause vips
+2026-05-01T21:00:22.523998 update_cores vips [3]
+2026-05-01T21:00:25.566045 update_cores memcached [0,1]
+2026-05-01T21:00:25.646575 update_cores vips [2,3]
+2026-05-01T21:00:28.691162 update_cores memcached [0]
+2026-05-01T21:00:29.384364 update_cores vips [1,2,3]
+2026-05-01T21:00:38.520837 end vips
+2026-05-01T21:00:38.726475 start barnes [1,2,3] 2
+2026-05-01T21:00:51.811555 update_cores memcached [0,1]
+2026-05-01T21:00:51.912027 update_cores barnes [2,3]
+2026-05-01T21:00:53.982340 update_cores memcached [0,1,2]
+2026-05-01T21:00:54.062560 update_cores barnes [3]
+2026-05-01T21:00:56.131349 update_cores memcached [0,1,2,3]
+2026-05-01T21:00:56.169265 pause barnes
+2026-05-01T21:01:07.230962 update_cores memcached [0,1,2]
+2026-05-01T21:01:07.248223 unpause barnes
+2026-05-01T21:01:07.288459 update_cores barnes [3]
+2026-05-01T21:01:10.329039 update_cores memcached [0,1]
+2026-05-01T21:01:10.370040 update_cores barnes [2,3]
+2026-05-01T21:01:13.419241 update_cores memcached [0]
+2026-05-01T21:01:13.465232 update_cores barnes [1,2,3]
+2026-05-01T21:01:21.526910 update_cores memcached [0,1]
+2026-05-01T21:01:21.594788 update_cores barnes [2,3]
+2026-05-01T21:01:23.651177 update_cores memcached [0,1,2]
+2026-05-01T21:01:23.709776 update_cores barnes [3]
+2026-05-01T21:01:37.782939 update_cores memcached [0,1]
+2026-05-01T21:01:37.827943 update_cores barnes [2,3]
+2026-05-01T21:01:51.956616 update_cores memcached [0,1,2]
+2026-05-01T21:01:52.038228 update_cores barnes [3]
+2026-05-01T21:01:54.111195 update_cores memcached [0,1,2,3]
+2026-05-01T21:01:54.150206 pause barnes
+2026-05-01T21:04:37.601977 update_cores memcached [0,1,2]
+2026-05-01T21:04:37.618825 unpause barnes
+2026-05-01T21:04:37.661251 update_cores barnes [3]
+2026-05-01T21:04:40.704370 update_cores memcached [0,1]
+2026-05-01T21:04:40.744546 update_cores barnes [2,3]
+2026-05-01T21:04:44.791468 update_cores memcached [0]
+2026-05-01T21:04:44.843225 update_cores barnes [1,2,3]
+2026-05-01T21:04:51.912178 update_cores memcached [0,1]
+2026-05-01T21:04:52.002194 update_cores barnes [2,3]
+2026-05-01T21:04:54.060387 update_cores memcached [0,1,2]
+2026-05-01T21:04:54.126723 update_cores barnes [3]
+2026-05-01T21:04:56.189472 update_cores memcached [0,1,2,3]
+2026-05-01T21:04:56.212497 pause barnes
+2026-05-01T21:06:22.485325 update_cores memcached [0,1,2]
+2026-05-01T21:06:22.500277 unpause barnes
+2026-05-01T21:06:22.537745 update_cores barnes [3]
+2026-05-01T21:06:25.578980 update_cores memcached [0,1]
+2026-05-01T21:06:25.619428 update_cores barnes [2,3]
+2026-05-01T21:06:28.684632 end barnes
+2026-05-01T21:06:28.872716 start canneal [2,3] 3
+2026-05-01T21:06:28.908683 update_cores memcached [0]
+2026-05-01T21:06:28.950161 update_cores canneal [1,2,3]
+2026-05-01T21:06:37.010601 update_cores memcached [0,1]
+2026-05-01T21:06:37.069994 update_cores canneal [2,3]
+2026-05-01T21:06:39.121126 update_cores memcached [0,1,2]
+2026-05-01T21:06:39.185481 update_cores canneal [3]
+2026-05-01T21:06:41.240113 update_cores memcached [0,1,2,3]
+2026-05-01T21:06:41.274274 pause canneal
+2026-05-01T21:07:37.462628 update_cores memcached [0,1,2]
+2026-05-01T21:07:37.480067 unpause canneal
+2026-05-01T21:07:37.523225 update_cores canneal [3]
+2026-05-01T21:07:51.614338 update_cores memcached [0,1,2,3]
+2026-05-01T21:07:51.646716 pause canneal
+2026-05-01T21:10:23.068040 update_cores memcached [0,1,2]
+2026-05-01T21:10:23.083270 unpause canneal
+2026-05-01T21:10:23.124822 update_cores canneal [3]
+2026-05-01T21:10:26.162972 update_cores memcached [0,1]
+2026-05-01T21:10:26.201183 update_cores canneal [2,3]
+2026-05-01T21:10:29.237970 update_cores memcached [0]
+2026-05-01T21:10:29.277317 update_cores canneal [1,2,3]
+2026-05-01T21:11:06.435260 update_cores memcached [0,1]
+2026-05-01T21:11:06.499764 update_cores canneal [2,3]
+2026-05-01T21:11:22.578276 update_cores memcached [0]
+2026-05-01T21:11:22.624608 update_cores canneal [1,2,3]
+2026-05-01T21:11:36.724616 update_cores memcached [0,1]
+2026-05-01T21:11:36.820309 update_cores canneal [2,3]
+2026-05-01T21:11:38.875711 update_cores memcached [0,1,2]
+2026-05-01T21:11:38.929372 update_cores canneal [3]
+2026-05-01T21:11:40.992110 update_cores memcached [0,1,2,3]
+2026-05-01T21:11:41.018179 pause canneal
+2026-05-01T21:11:53.082489 update_cores memcached [0,1,2]
+2026-05-01T21:11:53.098571 unpause canneal
+2026-05-01T21:11:53.141060 update_cores canneal [3]
+2026-05-01T21:11:56.183120 update_cores memcached [0,1]
+2026-05-01T21:11:56.228024 update_cores canneal [2,3]
+2026-05-01T21:12:03.275343 update_cores memcached [0]
+2026-05-01T21:12:03.316378 update_cores canneal [1,2,3]
+2026-05-01T21:12:05.374619 end canneal
+2026-05-01T21:12:05.626860 start freqmine [1,2,3] 3
+2026-05-01T21:12:06.679687 update_cores memcached [0,1]
+2026-05-01T21:12:06.762907 update_cores freqmine [2,3]
+2026-05-01T21:12:08.832277 update_cores memcached [0,1,2]
+2026-05-01T21:12:08.894769 update_cores freqmine [3]
+2026-05-01T21:12:10.955126 update_cores memcached [0,1,2,3]
+2026-05-01T21:12:10.990439 pause freqmine
+2026-05-01T21:12:37.085549 update_cores memcached [0,1,2]
+2026-05-01T21:12:37.100691 unpause freqmine
+2026-05-01T21:12:37.139841 update_cores freqmine [3]
+2026-05-01T21:12:40.181327 update_cores memcached [0,1]
+2026-05-01T21:12:40.223246 update_cores freqmine [2,3]
+2026-05-01T21:12:43.266391 update_cores memcached [0]
+2026-05-01T21:12:43.310940 update_cores freqmine [1,2,3]
+2026-05-01T21:12:51.384322 update_cores memcached [0,1]
+2026-05-01T21:12:51.467302 update_cores freqmine [2,3]
+2026-05-01T21:12:53.524589 update_cores memcached [0,1,2]
+2026-05-01T21:12:53.609645 update_cores freqmine [3]
+2026-05-01T21:12:55.673305 update_cores memcached [0,1,2,3]
+2026-05-01T21:12:55.697787 pause freqmine
+2026-05-01T21:13:37.846963 update_cores memcached [0,1,2]
+2026-05-01T21:13:37.863882 unpause freqmine
+2026-05-01T21:13:37.905758 update_cores freqmine [3]
+2026-05-01T21:13:40.946437 update_cores memcached [0,1]
+2026-05-01T21:13:41.000697 update_cores freqmine [2,3]
+2026-05-01T21:13:51.097606 update_cores memcached [0,1,2]
+2026-05-01T21:13:51.175279 update_cores freqmine [3]
+2026-05-01T21:13:53.237756 update_cores memcached [0,1,2,3]
+2026-05-01T21:13:53.261905 pause freqmine
+2026-05-01T21:14:52.458024 update_cores memcached [0,1,2]
+2026-05-01T21:14:52.475535 unpause freqmine
+2026-05-01T21:14:52.518077 update_cores freqmine [3]
+2026-05-01T21:14:55.564568 update_cores memcached [0,1]
+2026-05-01T21:14:55.611636 update_cores freqmine [2,3]
+2026-05-01T21:14:59.663439 update_cores memcached [0]
+2026-05-01T21:14:59.715356 update_cores freqmine [1,2,3]
+2026-05-01T21:15:06.799258 update_cores memcached [0,1]
+2026-05-01T21:15:06.889098 update_cores freqmine [2,3]
+2026-05-01T21:15:08.944280 update_cores memcached [0,1,2]
+2026-05-01T21:15:09.007000 update_cores freqmine [3]
+2026-05-01T21:15:36.143088 update_cores memcached [0,1,2,3]
+2026-05-01T21:15:36.177704 pause freqmine
+2026-05-01T21:15:53.259112 update_cores memcached [0,1,2]
+2026-05-01T21:15:53.277233 unpause freqmine
+2026-05-01T21:15:53.319592 update_cores freqmine [3]
+2026-05-01T21:15:56.362133 update_cores memcached [0,1]
+2026-05-01T21:15:56.409423 update_cores freqmine [2,3]
+2026-05-01T21:16:00.459503 update_cores memcached [0]
+2026-05-01T21:16:00.523669 update_cores freqmine [1,2,3]
+2026-05-01T21:16:21.666319 update_cores memcached [0,1]
+2026-05-01T21:16:21.743823 update_cores freqmine [2,3]
+2026-05-01T21:16:23.833041 update_cores memcached [0,1,2]
+2026-05-01T21:16:23.896587 update_cores freqmine [3]
+2026-05-01T21:16:25.969254 update_cores memcached [0,1,2,3]
+2026-05-01T21:16:25.993154 pause freqmine
+2026-05-01T21:16:38.065502 update_cores memcached [0,1,2]
+2026-05-01T21:16:38.082233 unpause freqmine
+2026-05-01T21:16:38.128342 update_cores freqmine [3]
+2026-05-01T21:17:07.231550 update_cores memcached [0,1]
+2026-05-01T21:17:07.273398 update_cores freqmine [2,3]
+2026-05-01T21:17:10.317545 update_cores memcached [0]
+2026-05-01T21:17:10.366363 update_cores freqmine [1,2,3]
+2026-05-01T21:17:22.475688 update_cores memcached [0,1]
+2026-05-01T21:17:22.537296 update_cores freqmine [2,3]
+2026-05-01T21:17:52.654050 update_cores memcached [0]
+2026-05-01T21:17:52.703332 update_cores freqmine [1,2,3]
+2026-05-01T21:18:06.805927 update_cores memcached [0,1]
+2026-05-01T21:18:06.899591 update_cores freqmine [2,3]
+2026-05-01T21:18:08.955186 update_cores memcached [0,1,2]
+2026-05-01T21:18:09.037163 update_cores freqmine [3]
+2026-05-01T21:18:11.100121 update_cores memcached [0,1,2,3]
+2026-05-01T21:18:11.121718 pause freqmine
+2026-05-01T21:19:07.303260 update_cores memcached [0,1,2]
+2026-05-01T21:19:07.319556 unpause freqmine
+2026-05-01T21:19:07.360419 update_cores freqmine [3]
+2026-05-01T21:19:10.403262 update_cores memcached [0,1]
+2026-05-01T21:19:10.446450 update_cores freqmine [2,3]
+2026-05-01T21:19:21.529673 update_cores memcached [0,1,2]
+2026-05-01T21:19:21.595530 update_cores freqmine [3]
+2026-05-01T21:19:27.664942 update_cores memcached [0,1,2,3]
+2026-05-01T21:19:27.686324 pause freqmine
+2026-05-01T21:19:37.744171 update_cores memcached [0,1,2]
+2026-05-01T21:19:37.762432 unpause freqmine
+2026-05-01T21:19:37.805251 update_cores freqmine [3]
+2026-05-01T21:19:40.847188 update_cores memcached [0,1]
+2026-05-01T21:19:40.888861 update_cores freqmine [2,3]
+2026-05-01T21:19:51.983510 update_cores memcached [0,1,2]
+2026-05-01T21:19:52.072609 update_cores freqmine [3]
+2026-05-01T21:19:54.148547 update_cores memcached [0,1,2,3]
+2026-05-01T21:19:54.175573 pause freqmine
+2026-05-01T21:20:52.349613 update_cores memcached [0,1,2]
+2026-05-01T21:20:52.366741 unpause freqmine
+2026-05-01T21:20:52.408315 update_cores freqmine [3]
+2026-05-01T21:20:55.449840 update_cores memcached [0,1]
+2026-05-01T21:20:55.492946 update_cores freqmine [2,3]
+2026-05-01T21:20:58.537382 update_cores memcached [0]
+2026-05-01T21:20:58.586598 update_cores freqmine [1,2,3]
+2026-05-01T21:21:06.679789 update_cores memcached [0,1]
+2026-05-01T21:21:06.762560 update_cores freqmine [2,3]
+2026-05-01T21:21:08.891757 update_cores memcached [0,1,2]
+2026-05-01T21:21:08.982877 update_cores freqmine [3]
+2026-05-01T21:21:11.058757 update_cores memcached [0,1,2,3]
+2026-05-01T21:21:11.084193 pause freqmine
+2026-05-01T21:21:52.216360 update_cores memcached [0,1,2]
+2026-05-01T21:21:52.233671 unpause freqmine
+2026-05-01T21:21:52.273659 update_cores freqmine [3]
+2026-05-01T21:21:54.350602 end freqmine
+2026-05-01T21:21:54.545483 start streamcluster [3] 3
+2026-05-01T21:21:57.592526 update_cores memcached [0,1]
+2026-05-01T21:21:57.635651 update_cores streamcluster [2,3]
+2026-05-01T21:22:06.703950 update_cores memcached [0,1,2]
+2026-05-01T21:22:06.759987 update_cores streamcluster [3]
+2026-05-01T21:22:36.897628 update_cores memcached [0,1,2,3]
+2026-05-01T21:22:36.931501 pause streamcluster
+2026-05-01T21:26:07.533823 update_cores memcached [0,1,2]
+2026-05-01T21:26:07.548966 unpause streamcluster
+2026-05-01T21:26:07.587033 update_cores streamcluster [3]
+2026-05-01T21:26:10.622573 update_cores memcached [0,1]
+2026-05-01T21:26:10.661819 update_cores streamcluster [2,3]
+2026-05-01T21:26:13.703991 update_cores memcached [0]
+2026-05-01T21:26:13.743828 update_cores streamcluster [1,2,3]
+2026-05-01T21:28:57.113130 end streamcluster
+2026-05-01T21:28:57.113263 end memcached
+2026-05-01T21:28:57.113320 end scheduler

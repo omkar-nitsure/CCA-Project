@@ -1,0 +1,468 @@
+2026-05-01 20:55:53,715 INFO Writing jobs log → log20260501_205553.txt
+2026-05-01 20:55:53,752 INFO memcached pinned to [0] initially
+2026-05-01 20:55:53,754 INFO starting radix on cores [1, 2, 3] (threads=2)
+2026-05-01 20:56:11,995 INFO radix finished
+2026-05-01 20:56:11,996 INFO starting blackscholes on cores [1, 2, 3] (threads=4)
+2026-05-01 20:56:21,197 INFO load 87.6% ≥ 65% for 2 samples → grow memcached
+2026-05-01 20:56:21,197 INFO >>> mem_cores 1 → 2
+2026-05-01 20:56:21,238 INFO memcached → cores [0, 1]
+2026-05-01 20:56:21,290 INFO blackscholes → cores [2, 3]
+2026-05-01 20:56:36,329 INFO load 93.4% ≥ 65% for 2 samples → grow memcached
+2026-05-01 20:56:36,329 INFO >>> mem_cores 2 → 3
+2026-05-01 20:56:36,415 INFO memcached → cores [0, 1, 2]
+2026-05-01 20:56:36,517 INFO blackscholes → cores [3]
+2026-05-01 20:56:38,524 INFO load 81.5% ≥ 65% for 2 samples → grow memcached
+2026-05-01 20:56:38,524 INFO >>> mem_cores 3 → 4
+2026-05-01 20:56:38,579 INFO memcached → cores [0, 1, 2, 3]
+2026-05-01 20:56:38,579 INFO pausing blackscholes (all 4 cores needed by memcached)
+2026-05-01 20:58:51,981 INFO load 4.0% < 25% for 3 samples → shrink memcached
+2026-05-01 20:58:51,982 INFO >>> mem_cores 4 → 3
+2026-05-01 20:58:52,012 INFO memcached → cores [0, 1, 2]
+2026-05-01 20:58:52,012 INFO unpausing blackscholes → cores [3]
+2026-05-01 20:58:52,068 INFO blackscholes → cores [3]
+2026-05-01 20:58:55,073 INFO load 10.1% < 25% for 3 samples → shrink memcached
+2026-05-01 20:58:55,073 INFO >>> mem_cores 3 → 2
+2026-05-01 20:58:55,105 INFO memcached → cores [0, 1]
+2026-05-01 20:58:55,145 INFO blackscholes → cores [2, 3]
+2026-05-01 20:58:58,152 INFO load 12.1% < 25% for 3 samples → shrink memcached
+2026-05-01 20:58:58,152 INFO >>> mem_cores 2 → 1
+2026-05-01 20:58:58,187 INFO memcached → cores [0]
+2026-05-01 20:58:58,234 INFO blackscholes → cores [1, 2, 3]
+2026-05-01 20:59:06,256 INFO load 100.0% ≥ 65% for 2 samples → grow memcached
+2026-05-01 20:59:06,256 INFO >>> mem_cores 1 → 2
+2026-05-01 20:59:06,325 INFO memcached → cores [0, 1]
+2026-05-01 20:59:06,430 INFO blackscholes → cores [2, 3]
+2026-05-01 20:59:08,436 INFO load 74.2% ≥ 65% for 2 samples → grow memcached
+2026-05-01 20:59:08,436 INFO >>> mem_cores 2 → 3
+2026-05-01 20:59:08,489 INFO memcached → cores [0, 1, 2]
+2026-05-01 20:59:08,542 INFO blackscholes → cores [3]
+2026-05-01 20:59:10,548 INFO load 65.3% ≥ 65% for 2 samples → grow memcached
+2026-05-01 20:59:10,548 INFO >>> mem_cores 3 → 4
+2026-05-01 20:59:10,604 INFO memcached → cores [0, 1, 2, 3]
+2026-05-01 20:59:10,604 INFO pausing blackscholes (all 4 cores needed by memcached)
+2026-05-01 20:59:22,665 INFO load 7.6% < 25% for 3 samples → shrink memcached
+2026-05-01 20:59:22,665 INFO >>> mem_cores 4 → 3
+2026-05-01 20:59:22,698 INFO memcached → cores [0, 1, 2]
+2026-05-01 20:59:22,698 INFO unpausing blackscholes → cores [3]
+2026-05-01 20:59:22,753 INFO blackscholes → cores [3]
+2026-05-01 20:59:25,759 INFO load 14.3% < 25% for 3 samples → shrink memcached
+2026-05-01 20:59:25,759 INFO >>> mem_cores 3 → 2
+2026-05-01 20:59:25,794 INFO memcached → cores [0, 1]
+2026-05-01 20:59:25,835 INFO blackscholes → cores [2, 3]
+2026-05-01 20:59:28,842 INFO load 16.1% < 25% for 3 samples → shrink memcached
+2026-05-01 20:59:28,842 INFO >>> mem_cores 2 → 1
+2026-05-01 20:59:28,880 INFO memcached → cores [0]
+2026-05-01 20:59:28,931 INFO blackscholes → cores [1, 2, 3]
+2026-05-01 20:59:34,755 INFO blackscholes finished
+2026-05-01 20:59:34,757 INFO starting vips on cores [1, 2, 3] (threads=3)
+2026-05-01 20:59:37,001 INFO load 86.8% ≥ 65% for 2 samples → grow memcached
+2026-05-01 20:59:37,001 INFO >>> mem_cores 1 → 2
+2026-05-01 20:59:37,039 INFO memcached → cores [0, 1]
+2026-05-01 20:59:37,087 INFO vips → cores [2, 3]
+2026-05-01 21:00:06,163 INFO load 94.7% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:00:06,163 INFO >>> mem_cores 2 → 3
+2026-05-01 21:00:06,227 INFO memcached → cores [0, 1, 2]
+2026-05-01 21:00:06,295 INFO vips → cores [3]
+2026-05-01 21:00:08,302 INFO load 77.9% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:00:08,302 INFO >>> mem_cores 3 → 4
+2026-05-01 21:00:08,361 INFO memcached → cores [0, 1, 2, 3]
+2026-05-01 21:00:08,361 INFO pausing vips (all 4 cores needed by memcached)
+2026-05-01 21:00:22,437 INFO load 5.6% < 25% for 3 samples → shrink memcached
+2026-05-01 21:00:22,437 INFO >>> mem_cores 4 → 3
+2026-05-01 21:00:22,469 INFO memcached → cores [0, 1, 2]
+2026-05-01 21:00:22,470 INFO unpausing vips → cores [3]
+2026-05-01 21:00:22,524 INFO vips → cores [3]
+2026-05-01 21:00:25,530 INFO load 9.8% < 25% for 3 samples → shrink memcached
+2026-05-01 21:00:25,530 INFO >>> mem_cores 3 → 2
+2026-05-01 21:00:25,566 INFO memcached → cores [0, 1]
+2026-05-01 21:00:25,646 INFO vips → cores [2, 3]
+2026-05-01 21:00:28,653 INFO load 19.4% < 25% for 3 samples → shrink memcached
+2026-05-01 21:00:28,653 INFO >>> mem_cores 2 → 1
+2026-05-01 21:00:28,691 INFO memcached → cores [0]
+2026-05-01 21:00:29,384 INFO vips → cores [1, 2, 3]
+2026-05-01 21:00:38,520 INFO vips finished
+2026-05-01 21:00:38,522 INFO starting barnes on cores [1, 2, 3] (threads=2)
+2026-05-01 21:00:51,758 INFO load 100.0% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:00:51,759 INFO >>> mem_cores 1 → 2
+2026-05-01 21:00:51,811 INFO memcached → cores [0, 1]
+2026-05-01 21:00:51,912 INFO barnes → cores [2, 3]
+2026-05-01 21:00:53,920 INFO load 88.0% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:00:53,920 INFO >>> mem_cores 2 → 3
+2026-05-01 21:00:53,982 INFO memcached → cores [0, 1, 2]
+2026-05-01 21:00:54,062 INFO barnes → cores [3]
+2026-05-01 21:00:56,069 INFO load 74.5% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:00:56,069 INFO >>> mem_cores 3 → 4
+2026-05-01 21:00:56,131 INFO memcached → cores [0, 1, 2, 3]
+2026-05-01 21:00:56,131 INFO pausing barnes (all 4 cores needed by memcached)
+2026-05-01 21:01:07,198 INFO load 1.6% < 25% for 3 samples → shrink memcached
+2026-05-01 21:01:07,198 INFO >>> mem_cores 4 → 3
+2026-05-01 21:01:07,231 INFO memcached → cores [0, 1, 2]
+2026-05-01 21:01:07,231 INFO unpausing barnes → cores [3]
+2026-05-01 21:01:07,288 INFO barnes → cores [3]
+2026-05-01 21:01:10,294 INFO load 7.3% < 25% for 3 samples → shrink memcached
+2026-05-01 21:01:10,294 INFO >>> mem_cores 3 → 2
+2026-05-01 21:01:10,329 INFO memcached → cores [0, 1]
+2026-05-01 21:01:10,370 INFO barnes → cores [2, 3]
+2026-05-01 21:01:13,376 INFO load 9.1% < 25% for 3 samples → shrink memcached
+2026-05-01 21:01:13,376 INFO >>> mem_cores 2 → 1
+2026-05-01 21:01:13,419 INFO memcached → cores [0]
+2026-05-01 21:01:13,465 INFO barnes → cores [1, 2, 3]
+2026-05-01 21:01:21,484 INFO load 86.1% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:01:21,484 INFO >>> mem_cores 1 → 2
+2026-05-01 21:01:21,526 INFO memcached → cores [0, 1]
+2026-05-01 21:01:21,594 INFO barnes → cores [2, 3]
+2026-05-01 21:01:23,601 INFO load 69.3% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:01:23,601 INFO >>> mem_cores 2 → 3
+2026-05-01 21:01:23,651 INFO memcached → cores [0, 1, 2]
+2026-05-01 21:01:23,709 INFO barnes → cores [3]
+2026-05-01 21:01:37,746 INFO load 24.1% < 25% for 3 samples → shrink memcached
+2026-05-01 21:01:37,746 INFO >>> mem_cores 3 → 2
+2026-05-01 21:01:37,782 INFO memcached → cores [0, 1]
+2026-05-01 21:01:37,828 INFO barnes → cores [2, 3]
+2026-05-01 21:01:51,864 INFO load 95.6% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:01:51,864 INFO >>> mem_cores 2 → 3
+2026-05-01 21:01:51,956 INFO memcached → cores [0, 1, 2]
+2026-05-01 21:01:52,038 INFO barnes → cores [3]
+2026-05-01 21:01:54,045 INFO load 82.4% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:01:54,045 INFO >>> mem_cores 3 → 4
+2026-05-01 21:01:54,111 INFO memcached → cores [0, 1, 2, 3]
+2026-05-01 21:01:54,111 INFO pausing barnes (all 4 cores needed by memcached)
+2026-05-01 21:04:37,569 INFO load 12.1% < 25% for 3 samples → shrink memcached
+2026-05-01 21:04:37,570 INFO >>> mem_cores 4 → 3
+2026-05-01 21:04:37,602 INFO memcached → cores [0, 1, 2]
+2026-05-01 21:04:37,602 INFO unpausing barnes → cores [3]
+2026-05-01 21:04:37,661 INFO barnes → cores [3]
+2026-05-01 21:04:40,668 INFO load 18.0% < 25% for 3 samples → shrink memcached
+2026-05-01 21:04:40,668 INFO >>> mem_cores 3 → 2
+2026-05-01 21:04:40,704 INFO memcached → cores [0, 1]
+2026-05-01 21:04:40,744 INFO barnes → cores [2, 3]
+2026-05-01 21:04:44,753 INFO load 21.1% < 25% for 3 samples → shrink memcached
+2026-05-01 21:04:44,753 INFO >>> mem_cores 2 → 1
+2026-05-01 21:04:44,791 INFO memcached → cores [0]
+2026-05-01 21:04:44,843 INFO barnes → cores [1, 2, 3]
+2026-05-01 21:04:51,864 INFO load 100.0% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:04:51,864 INFO >>> mem_cores 1 → 2
+2026-05-01 21:04:51,912 INFO memcached → cores [0, 1]
+2026-05-01 21:04:52,002 INFO barnes → cores [2, 3]
+2026-05-01 21:04:54,009 INFO load 86.6% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:04:54,010 INFO >>> mem_cores 2 → 3
+2026-05-01 21:04:54,060 INFO memcached → cores [0, 1, 2]
+2026-05-01 21:04:54,126 INFO barnes → cores [3]
+2026-05-01 21:04:56,133 INFO load 69.9% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:04:56,133 INFO >>> mem_cores 3 → 4
+2026-05-01 21:04:56,189 INFO memcached → cores [0, 1, 2, 3]
+2026-05-01 21:04:56,189 INFO pausing barnes (all 4 cores needed by memcached)
+2026-05-01 21:06:22,452 INFO load 7.7% < 25% for 3 samples → shrink memcached
+2026-05-01 21:06:22,452 INFO >>> mem_cores 4 → 3
+2026-05-01 21:06:22,485 INFO memcached → cores [0, 1, 2]
+2026-05-01 21:06:22,485 INFO unpausing barnes → cores [3]
+2026-05-01 21:06:22,537 INFO barnes → cores [3]
+2026-05-01 21:06:25,543 INFO load 13.6% < 25% for 3 samples → shrink memcached
+2026-05-01 21:06:25,543 INFO >>> mem_cores 3 → 2
+2026-05-01 21:06:25,579 INFO memcached → cores [0, 1]
+2026-05-01 21:06:25,619 INFO barnes → cores [2, 3]
+2026-05-01 21:06:28,684 INFO barnes finished
+2026-05-01 21:06:28,686 INFO starting canneal on cores [2, 3] (threads=3)
+2026-05-01 21:06:28,873 INFO load 23.3% < 25% for 3 samples → shrink memcached
+2026-05-01 21:06:28,873 INFO >>> mem_cores 2 → 1
+2026-05-01 21:06:28,908 INFO memcached → cores [0]
+2026-05-01 21:06:28,950 INFO canneal → cores [1, 2, 3]
+2026-05-01 21:06:36,967 INFO load 100.0% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:06:36,967 INFO >>> mem_cores 1 → 2
+2026-05-01 21:06:37,010 INFO memcached → cores [0, 1]
+2026-05-01 21:06:37,070 INFO canneal → cores [2, 3]
+2026-05-01 21:06:39,075 INFO load 79.7% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:06:39,075 INFO >>> mem_cores 2 → 3
+2026-05-01 21:06:39,121 INFO memcached → cores [0, 1, 2]
+2026-05-01 21:06:39,185 INFO canneal → cores [3]
+2026-05-01 21:06:41,191 INFO load 68.8% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:06:41,191 INFO >>> mem_cores 3 → 4
+2026-05-01 21:06:41,240 INFO memcached → cores [0, 1, 2, 3]
+2026-05-01 21:06:41,240 INFO pausing canneal (all 4 cores needed by memcached)
+2026-05-01 21:07:37,428 INFO load 21.8% < 25% for 3 samples → shrink memcached
+2026-05-01 21:07:37,428 INFO >>> mem_cores 4 → 3
+2026-05-01 21:07:37,462 INFO memcached → cores [0, 1, 2]
+2026-05-01 21:07:37,462 INFO unpausing canneal → cores [3]
+2026-05-01 21:07:37,523 INFO canneal → cores [3]
+2026-05-01 21:07:51,558 INFO load 70.2% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:07:51,558 INFO >>> mem_cores 3 → 4
+2026-05-01 21:07:51,614 INFO memcached → cores [0, 1, 2, 3]
+2026-05-01 21:07:51,614 INFO pausing canneal (all 4 cores needed by memcached)
+2026-05-01 21:10:23,037 INFO load 2.4% < 25% for 3 samples → shrink memcached
+2026-05-01 21:10:23,037 INFO >>> mem_cores 4 → 3
+2026-05-01 21:10:23,068 INFO memcached → cores [0, 1, 2]
+2026-05-01 21:10:23,068 INFO unpausing canneal → cores [3]
+2026-05-01 21:10:23,124 INFO canneal → cores [3]
+2026-05-01 21:10:26,131 INFO load 4.2% < 25% for 3 samples → shrink memcached
+2026-05-01 21:10:26,131 INFO >>> mem_cores 3 → 2
+2026-05-01 21:10:26,163 INFO memcached → cores [0, 1]
+2026-05-01 21:10:26,201 INFO canneal → cores [2, 3]
+2026-05-01 21:10:29,206 INFO load 6.3% < 25% for 3 samples → shrink memcached
+2026-05-01 21:10:29,206 INFO >>> mem_cores 2 → 1
+2026-05-01 21:10:29,238 INFO memcached → cores [0]
+2026-05-01 21:10:29,277 INFO canneal → cores [1, 2, 3]
+2026-05-01 21:11:06,380 INFO load 86.8% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:11:06,380 INFO >>> mem_cores 1 → 2
+2026-05-01 21:11:06,435 INFO memcached → cores [0, 1]
+2026-05-01 21:11:06,500 INFO canneal → cores [2, 3]
+2026-05-01 21:11:22,541 INFO load 21.5% < 25% for 3 samples → shrink memcached
+2026-05-01 21:11:22,542 INFO >>> mem_cores 2 → 1
+2026-05-01 21:11:22,578 INFO memcached → cores [0]
+2026-05-01 21:11:22,624 INFO canneal → cores [1, 2, 3]
+2026-05-01 21:11:36,663 INFO load 100.0% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:11:36,663 INFO >>> mem_cores 1 → 2
+2026-05-01 21:11:36,724 INFO memcached → cores [0, 1]
+2026-05-01 21:11:36,820 INFO canneal → cores [2, 3]
+2026-05-01 21:11:38,828 INFO load 90.2% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:11:38,829 INFO >>> mem_cores 2 → 3
+2026-05-01 21:11:38,875 INFO memcached → cores [0, 1, 2]
+2026-05-01 21:11:38,929 INFO canneal → cores [3]
+2026-05-01 21:11:40,937 INFO load 72.9% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:11:40,937 INFO >>> mem_cores 3 → 4
+2026-05-01 21:11:40,992 INFO memcached → cores [0, 1, 2, 3]
+2026-05-01 21:11:40,992 INFO pausing canneal (all 4 cores needed by memcached)
+2026-05-01 21:11:53,048 INFO load 14.1% < 25% for 3 samples → shrink memcached
+2026-05-01 21:11:53,048 INFO >>> mem_cores 4 → 3
+2026-05-01 21:11:53,082 INFO memcached → cores [0, 1, 2]
+2026-05-01 21:11:53,082 INFO unpausing canneal → cores [3]
+2026-05-01 21:11:53,141 INFO canneal → cores [3]
+2026-05-01 21:11:56,147 INFO load 20.7% < 25% for 3 samples → shrink memcached
+2026-05-01 21:11:56,148 INFO >>> mem_cores 3 → 2
+2026-05-01 21:11:56,183 INFO memcached → cores [0, 1]
+2026-05-01 21:11:56,228 INFO canneal → cores [2, 3]
+2026-05-01 21:12:03,243 INFO load 22.7% < 25% for 3 samples → shrink memcached
+2026-05-01 21:12:03,243 INFO >>> mem_cores 2 → 1
+2026-05-01 21:12:03,275 INFO memcached → cores [0]
+2026-05-01 21:12:03,316 INFO canneal → cores [1, 2, 3]
+2026-05-01 21:12:05,374 INFO canneal finished
+2026-05-01 21:12:05,377 INFO starting freqmine on cores [1, 2, 3] (threads=3)
+2026-05-01 21:12:06,630 INFO load 100.0% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:12:06,630 INFO >>> mem_cores 1 → 2
+2026-05-01 21:12:06,679 INFO memcached → cores [0, 1]
+2026-05-01 21:12:06,762 INFO freqmine → cores [2, 3]
+2026-05-01 21:12:08,771 INFO load 82.2% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:12:08,771 INFO >>> mem_cores 2 → 3
+2026-05-01 21:12:08,832 INFO memcached → cores [0, 1, 2]
+2026-05-01 21:12:08,894 INFO freqmine → cores [3]
+2026-05-01 21:12:10,900 INFO load 68.5% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:12:10,900 INFO >>> mem_cores 3 → 4
+2026-05-01 21:12:10,955 INFO memcached → cores [0, 1, 2, 3]
+2026-05-01 21:12:10,955 INFO pausing freqmine (all 4 cores needed by memcached)
+2026-05-01 21:12:37,052 INFO load 10.9% < 25% for 3 samples → shrink memcached
+2026-05-01 21:12:37,052 INFO >>> mem_cores 4 → 3
+2026-05-01 21:12:37,085 INFO memcached → cores [0, 1, 2]
+2026-05-01 21:12:37,085 INFO unpausing freqmine → cores [3]
+2026-05-01 21:12:37,139 INFO freqmine → cores [3]
+2026-05-01 21:12:40,146 INFO load 16.6% < 25% for 3 samples → shrink memcached
+2026-05-01 21:12:40,147 INFO >>> mem_cores 3 → 2
+2026-05-01 21:12:40,181 INFO memcached → cores [0, 1]
+2026-05-01 21:12:40,223 INFO freqmine → cores [2, 3]
+2026-05-01 21:12:43,230 INFO load 21.8% < 25% for 3 samples → shrink memcached
+2026-05-01 21:12:43,230 INFO >>> mem_cores 2 → 1
+2026-05-01 21:12:43,266 INFO memcached → cores [0]
+2026-05-01 21:12:43,311 INFO freqmine → cores [1, 2, 3]
+2026-05-01 21:12:51,335 INFO load 100.0% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:12:51,335 INFO >>> mem_cores 1 → 2
+2026-05-01 21:12:51,384 INFO memcached → cores [0, 1]
+2026-05-01 21:12:51,467 INFO freqmine → cores [2, 3]
+2026-05-01 21:12:53,473 INFO load 89.1% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:12:53,473 INFO >>> mem_cores 2 → 3
+2026-05-01 21:12:53,524 INFO memcached → cores [0, 1, 2]
+2026-05-01 21:12:53,609 INFO freqmine → cores [3]
+2026-05-01 21:12:55,616 INFO load 72.1% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:12:55,616 INFO >>> mem_cores 3 → 4
+2026-05-01 21:12:55,673 INFO memcached → cores [0, 1, 2, 3]
+2026-05-01 21:12:55,673 INFO pausing freqmine (all 4 cores needed by memcached)
+2026-05-01 21:13:37,813 INFO load 16.6% < 25% for 3 samples → shrink memcached
+2026-05-01 21:13:37,813 INFO >>> mem_cores 4 → 3
+2026-05-01 21:13:37,847 INFO memcached → cores [0, 1, 2]
+2026-05-01 21:13:37,847 INFO unpausing freqmine → cores [3]
+2026-05-01 21:13:37,905 INFO freqmine → cores [3]
+2026-05-01 21:13:40,912 INFO load 22.3% < 25% for 3 samples → shrink memcached
+2026-05-01 21:13:40,912 INFO >>> mem_cores 3 → 2
+2026-05-01 21:13:40,946 INFO memcached → cores [0, 1]
+2026-05-01 21:13:41,000 INFO freqmine → cores [2, 3]
+2026-05-01 21:13:51,023 INFO load 87.5% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:13:51,023 INFO >>> mem_cores 2 → 3
+2026-05-01 21:13:51,097 INFO memcached → cores [0, 1, 2]
+2026-05-01 21:13:51,175 INFO freqmine → cores [3]
+2026-05-01 21:13:53,180 INFO load 74.3% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:13:53,181 INFO >>> mem_cores 3 → 4
+2026-05-01 21:13:53,237 INFO memcached → cores [0, 1, 2, 3]
+2026-05-01 21:13:53,238 INFO pausing freqmine (all 4 cores needed by memcached)
+2026-05-01 21:14:52,423 INFO load 11.1% < 25% for 3 samples → shrink memcached
+2026-05-01 21:14:52,423 INFO >>> mem_cores 4 → 3
+2026-05-01 21:14:52,458 INFO memcached → cores [0, 1, 2]
+2026-05-01 21:14:52,458 INFO unpausing freqmine → cores [3]
+2026-05-01 21:14:52,518 INFO freqmine → cores [3]
+2026-05-01 21:14:55,524 INFO load 17.7% < 25% for 3 samples → shrink memcached
+2026-05-01 21:14:55,524 INFO >>> mem_cores 3 → 2
+2026-05-01 21:14:55,564 INFO memcached → cores [0, 1]
+2026-05-01 21:14:55,611 INFO freqmine → cores [2, 3]
+2026-05-01 21:14:59,621 INFO load 22.6% < 25% for 3 samples → shrink memcached
+2026-05-01 21:14:59,621 INFO >>> mem_cores 2 → 1
+2026-05-01 21:14:59,663 INFO memcached → cores [0]
+2026-05-01 21:14:59,715 INFO freqmine → cores [1, 2, 3]
+2026-05-01 21:15:06,737 INFO load 100.0% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:15:06,737 INFO >>> mem_cores 1 → 2
+2026-05-01 21:15:06,799 INFO memcached → cores [0, 1]
+2026-05-01 21:15:06,889 INFO freqmine → cores [2, 3]
+2026-05-01 21:15:08,894 INFO load 73.2% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:15:08,895 INFO >>> mem_cores 2 → 3
+2026-05-01 21:15:08,944 INFO memcached → cores [0, 1, 2]
+2026-05-01 21:15:09,007 INFO freqmine → cores [3]
+2026-05-01 21:15:36,084 INFO load 73.2% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:15:36,084 INFO >>> mem_cores 3 → 4
+2026-05-01 21:15:36,143 INFO memcached → cores [0, 1, 2, 3]
+2026-05-01 21:15:36,143 INFO pausing freqmine (all 4 cores needed by memcached)
+2026-05-01 21:15:53,225 INFO load 13.0% < 25% for 3 samples → shrink memcached
+2026-05-01 21:15:53,225 INFO >>> mem_cores 4 → 3
+2026-05-01 21:15:53,259 INFO memcached → cores [0, 1, 2]
+2026-05-01 21:15:53,259 INFO unpausing freqmine → cores [3]
+2026-05-01 21:15:53,319 INFO freqmine → cores [3]
+2026-05-01 21:15:56,326 INFO load 18.7% < 25% for 3 samples → shrink memcached
+2026-05-01 21:15:56,326 INFO >>> mem_cores 3 → 2
+2026-05-01 21:15:56,362 INFO memcached → cores [0, 1]
+2026-05-01 21:15:56,409 INFO freqmine → cores [2, 3]
+2026-05-01 21:16:00,419 INFO load 24.6% < 25% for 3 samples → shrink memcached
+2026-05-01 21:16:00,419 INFO >>> mem_cores 2 → 1
+2026-05-01 21:16:00,459 INFO memcached → cores [0]
+2026-05-01 21:16:00,523 INFO freqmine → cores [1, 2, 3]
+2026-05-01 21:16:21,599 INFO load 100.0% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:16:21,600 INFO >>> mem_cores 1 → 2
+2026-05-01 21:16:21,666 INFO memcached → cores [0, 1]
+2026-05-01 21:16:21,743 INFO freqmine → cores [2, 3]
+2026-05-01 21:16:23,750 INFO load 100.0% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:16:23,750 INFO >>> mem_cores 2 → 3
+2026-05-01 21:16:23,833 INFO memcached → cores [0, 1, 2]
+2026-05-01 21:16:23,896 INFO freqmine → cores [3]
+2026-05-01 21:16:25,903 INFO load 96.0% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:16:25,904 INFO >>> mem_cores 3 → 4
+2026-05-01 21:16:25,969 INFO memcached → cores [0, 1, 2, 3]
+2026-05-01 21:16:25,969 INFO pausing freqmine (all 4 cores needed by memcached)
+2026-05-01 21:16:38,029 INFO load 21.2% < 25% for 3 samples → shrink memcached
+2026-05-01 21:16:38,029 INFO >>> mem_cores 4 → 3
+2026-05-01 21:16:38,065 INFO memcached → cores [0, 1, 2]
+2026-05-01 21:16:38,065 INFO unpausing freqmine → cores [3]
+2026-05-01 21:16:38,128 INFO freqmine → cores [3]
+2026-05-01 21:17:07,198 INFO load 8.9% < 25% for 3 samples → shrink memcached
+2026-05-01 21:17:07,198 INFO >>> mem_cores 3 → 2
+2026-05-01 21:17:07,231 INFO memcached → cores [0, 1]
+2026-05-01 21:17:07,273 INFO freqmine → cores [2, 3]
+2026-05-01 21:17:10,280 INFO load 12.7% < 25% for 3 samples → shrink memcached
+2026-05-01 21:17:10,280 INFO >>> mem_cores 2 → 1
+2026-05-01 21:17:10,317 INFO memcached → cores [0]
+2026-05-01 21:17:10,366 INFO freqmine → cores [1, 2, 3]
+2026-05-01 21:17:22,400 INFO load 67.2% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:17:22,400 INFO >>> mem_cores 1 → 2
+2026-05-01 21:17:22,475 INFO memcached → cores [0, 1]
+2026-05-01 21:17:22,537 INFO freqmine → cores [2, 3]
+2026-05-01 21:17:52,616 INFO load 17.3% < 25% for 3 samples → shrink memcached
+2026-05-01 21:17:52,616 INFO >>> mem_cores 2 → 1
+2026-05-01 21:17:52,654 INFO memcached → cores [0]
+2026-05-01 21:17:52,703 INFO freqmine → cores [1, 2, 3]
+2026-05-01 21:18:06,750 INFO load 100.0% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:18:06,750 INFO >>> mem_cores 1 → 2
+2026-05-01 21:18:06,806 INFO memcached → cores [0, 1]
+2026-05-01 21:18:06,899 INFO freqmine → cores [2, 3]
+2026-05-01 21:18:08,904 INFO load 84.6% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:18:08,904 INFO >>> mem_cores 2 → 3
+2026-05-01 21:18:08,955 INFO memcached → cores [0, 1, 2]
+2026-05-01 21:18:09,037 INFO freqmine → cores [3]
+2026-05-01 21:18:11,043 INFO load 73.5% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:18:11,043 INFO >>> mem_cores 3 → 4
+2026-05-01 21:18:11,100 INFO memcached → cores [0, 1, 2, 3]
+2026-05-01 21:18:11,100 INFO pausing freqmine (all 4 cores needed by memcached)
+2026-05-01 21:19:07,270 INFO load 12.5% < 25% for 3 samples → shrink memcached
+2026-05-01 21:19:07,270 INFO >>> mem_cores 4 → 3
+2026-05-01 21:19:07,303 INFO memcached → cores [0, 1, 2]
+2026-05-01 21:19:07,303 INFO unpausing freqmine → cores [3]
+2026-05-01 21:19:07,360 INFO freqmine → cores [3]
+2026-05-01 21:19:10,366 INFO load 17.6% < 25% for 3 samples → shrink memcached
+2026-05-01 21:19:10,366 INFO >>> mem_cores 3 → 2
+2026-05-01 21:19:10,403 INFO memcached → cores [0, 1]
+2026-05-01 21:19:10,446 INFO freqmine → cores [2, 3]
+2026-05-01 21:19:21,473 INFO load 75.0% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:19:21,473 INFO >>> mem_cores 2 → 3
+2026-05-01 21:19:21,529 INFO memcached → cores [0, 1, 2]
+2026-05-01 21:19:21,595 INFO freqmine → cores [3]
+2026-05-01 21:19:27,613 INFO load 65.8% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:19:27,613 INFO >>> mem_cores 3 → 4
+2026-05-01 21:19:27,664 INFO memcached → cores [0, 1, 2, 3]
+2026-05-01 21:19:27,665 INFO pausing freqmine (all 4 cores needed by memcached)
+2026-05-01 21:19:37,710 INFO load 14.4% < 25% for 3 samples → shrink memcached
+2026-05-01 21:19:37,710 INFO >>> mem_cores 4 → 3
+2026-05-01 21:19:37,744 INFO memcached → cores [0, 1, 2]
+2026-05-01 21:19:37,744 INFO unpausing freqmine → cores [3]
+2026-05-01 21:19:37,805 INFO freqmine → cores [3]
+2026-05-01 21:19:40,811 INFO load 19.2% < 25% for 3 samples → shrink memcached
+2026-05-01 21:19:40,811 INFO >>> mem_cores 3 → 2
+2026-05-01 21:19:40,847 INFO memcached → cores [0, 1]
+2026-05-01 21:19:40,888 INFO freqmine → cores [2, 3]
+2026-05-01 21:19:51,916 INFO load 89.4% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:19:51,916 INFO >>> mem_cores 2 → 3
+2026-05-01 21:19:51,983 INFO memcached → cores [0, 1, 2]
+2026-05-01 21:19:52,072 INFO freqmine → cores [3]
+2026-05-01 21:19:54,080 INFO load 79.0% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:19:54,080 INFO >>> mem_cores 3 → 4
+2026-05-01 21:19:54,148 INFO memcached → cores [0, 1, 2, 3]
+2026-05-01 21:19:54,148 INFO pausing freqmine (all 4 cores needed by memcached)
+2026-05-01 21:20:52,315 INFO load 7.8% < 25% for 3 samples → shrink memcached
+2026-05-01 21:20:52,315 INFO >>> mem_cores 4 → 3
+2026-05-01 21:20:52,349 INFO memcached → cores [0, 1, 2]
+2026-05-01 21:20:52,349 INFO unpausing freqmine → cores [3]
+2026-05-01 21:20:52,408 INFO freqmine → cores [3]
+2026-05-01 21:20:55,414 INFO load 13.6% < 25% for 3 samples → shrink memcached
+2026-05-01 21:20:55,414 INFO >>> mem_cores 3 → 2
+2026-05-01 21:20:55,449 INFO memcached → cores [0, 1]
+2026-05-01 21:20:55,492 INFO freqmine → cores [2, 3]
+2026-05-01 21:20:58,499 INFO load 18.4% < 25% for 3 samples → shrink memcached
+2026-05-01 21:20:58,499 INFO >>> mem_cores 2 → 1
+2026-05-01 21:20:58,537 INFO memcached → cores [0]
+2026-05-01 21:20:58,586 INFO freqmine → cores [1, 2, 3]
+2026-05-01 21:21:06,613 INFO load 100.0% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:21:06,613 INFO >>> mem_cores 1 → 2
+2026-05-01 21:21:06,679 INFO memcached → cores [0, 1]
+2026-05-01 21:21:06,762 INFO freqmine → cores [2, 3]
+2026-05-01 21:21:08,768 INFO load 100.0% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:21:08,770 INFO >>> mem_cores 2 → 3
+2026-05-01 21:21:08,891 INFO memcached → cores [0, 1, 2]
+2026-05-01 21:21:08,982 INFO freqmine → cores [3]
+2026-05-01 21:21:10,993 INFO load 98.4% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:21:10,993 INFO >>> mem_cores 3 → 4
+2026-05-01 21:21:11,058 INFO memcached → cores [0, 1, 2, 3]
+2026-05-01 21:21:11,059 INFO pausing freqmine (all 4 cores needed by memcached)
+2026-05-01 21:21:52,182 INFO load 17.7% < 25% for 3 samples → shrink memcached
+2026-05-01 21:21:52,183 INFO >>> mem_cores 4 → 3
+2026-05-01 21:21:52,216 INFO memcached → cores [0, 1, 2]
+2026-05-01 21:21:52,216 INFO unpausing freqmine → cores [3]
+2026-05-01 21:21:52,273 INFO freqmine → cores [3]
+2026-05-01 21:21:54,350 INFO freqmine finished
+2026-05-01 21:21:54,352 INFO starting streamcluster on cores [3] (threads=3)
+2026-05-01 21:21:57,552 INFO load 24.5% < 25% for 3 samples → shrink memcached
+2026-05-01 21:21:57,553 INFO >>> mem_cores 3 → 2
+2026-05-01 21:21:57,592 INFO memcached → cores [0, 1]
+2026-05-01 21:21:57,635 INFO streamcluster → cores [2, 3]
+2026-05-01 21:22:06,657 INFO load 68.0% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:22:06,657 INFO >>> mem_cores 2 → 3
+2026-05-01 21:22:06,703 INFO memcached → cores [0, 1, 2]
+2026-05-01 21:22:06,760 INFO streamcluster → cores [3]
+2026-05-01 21:22:36,841 INFO load 66.6% ≥ 65% for 2 samples → grow memcached
+2026-05-01 21:22:36,841 INFO >>> mem_cores 3 → 4
+2026-05-01 21:22:36,897 INFO memcached → cores [0, 1, 2, 3]
+2026-05-01 21:22:36,897 INFO pausing streamcluster (all 4 cores needed by memcached)
+2026-05-01 21:26:07,505 INFO load 0.7% < 25% for 3 samples → shrink memcached
+2026-05-01 21:26:07,505 INFO >>> mem_cores 4 → 3
+2026-05-01 21:26:07,533 INFO memcached → cores [0, 1, 2]
+2026-05-01 21:26:07,533 INFO unpausing streamcluster → cores [3]
+2026-05-01 21:26:07,587 INFO streamcluster → cores [3]
+2026-05-01 21:26:10,592 INFO load 0.3% < 25% for 3 samples → shrink memcached
+2026-05-01 21:26:10,592 INFO >>> mem_cores 3 → 2
+2026-05-01 21:26:10,622 INFO memcached → cores [0, 1]
+2026-05-01 21:26:10,661 INFO streamcluster → cores [2, 3]
+2026-05-01 21:26:13,668 INFO load 1.0% < 25% for 3 samples → shrink memcached
+2026-05-01 21:26:13,668 INFO >>> mem_cores 2 → 1
+2026-05-01 21:26:13,704 INFO memcached → cores [0]
+2026-05-01 21:26:13,743 INFO streamcluster → cores [1, 2, 3]
+2026-05-01 21:28:57,113 INFO streamcluster finished
+2026-05-01 21:28:57,113 INFO All batch jobs complete.
