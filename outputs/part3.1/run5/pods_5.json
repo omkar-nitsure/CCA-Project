@@ -8,15 +8,15 @@
                 "annotations": {
                     "kubernetes.io/limit-ranger": "LimitRanger plugin set: cpu request for container parsec-barnes"
                 },
-                "creationTimestamp": "2026-04-29T18:31:44Z",
+                "creationTimestamp": "2026-05-03T15:41:51Z",
                 "generateName": "parsec-barnes-",
                 "labels": {
-                    "batch.kubernetes.io/controller-uid": "7ece5caf-69fd-480e-b197-e2b8e3d36365",
+                    "batch.kubernetes.io/controller-uid": "0bc01f5e-5287-46ad-8b65-944b8ff36a75",
                     "batch.kubernetes.io/job-name": "parsec-barnes",
-                    "controller-uid": "7ece5caf-69fd-480e-b197-e2b8e3d36365",
+                    "controller-uid": "0bc01f5e-5287-46ad-8b65-944b8ff36a75",
                     "job-name": "parsec-barnes"
                 },
-                "name": "parsec-barnes-2kvng",
+                "name": "parsec-barnes-ghk9f",
                 "namespace": "default",
                 "ownerReferences": [
                     {
@@ -25,18 +25,18 @@
                         "controller": true,
                         "kind": "Job",
                         "name": "parsec-barnes",
-                        "uid": "7ece5caf-69fd-480e-b197-e2b8e3d36365"
+                        "uid": "0bc01f5e-5287-46ad-8b65-944b8ff36a75"
                     }
                 ],
-                "resourceVersion": "34112",
-                "uid": "fc219d67-311c-48ba-a289-d333fd2745e5"
+                "resourceVersion": "16247",
+                "uid": "f7e154f7-83bf-4715-9c8a-eb9b0b21a21c"
             },
             "spec": {
                 "containers": [
                     {
                         "args": [
                             "-c",
-                            "taskset -c 1,2,3,4,5,6,7 ./run -a run -S splash2x -p barnes -i native -n 7"
+                            "taskset -c 1,2,3,4 ./run -a run -S splash2x -p barnes -i native -n 6"
                         ],
                         "command": [
                             "/bin/sh"
@@ -54,7 +54,7 @@
                         "volumeMounts": [
                             {
                                 "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
-                                "name": "kube-api-access-hg2dr",
+                                "name": "kube-api-access-vrvlq",
                                 "readOnly": true
                             }
                         ]
@@ -62,7 +62,7 @@
                 ],
                 "dnsPolicy": "ClusterFirst",
                 "enableServiceLinks": true,
-                "nodeName": "node-a-8core-d61b",
+                "nodeName": "node-a-8core-xtkt",
                 "nodeSelector": {
                     "cca-project-nodetype": "node-a-8core"
                 },
@@ -90,7 +90,7 @@
                 ],
                 "volumes": [
                     {
-                        "name": "kube-api-access-hg2dr",
+                        "name": "kube-api-access-vrvlq",
                         "projected": {
                             "defaultMode": 420,
                             "sources": [
@@ -133,41 +133,41 @@
                 "conditions": [
                     {
                         "lastProbeTime": null,
-                        "lastTransitionTime": "2026-04-29T18:32:15Z",
+                        "lastTransitionTime": "2026-05-03T15:42:33Z",
                         "status": "False",
                         "type": "PodReadyToStartContainers"
                     },
                     {
                         "lastProbeTime": null,
-                        "lastTransitionTime": "2026-04-29T18:31:44Z",
+                        "lastTransitionTime": "2026-05-03T15:41:51Z",
                         "reason": "PodCompleted",
                         "status": "True",
                         "type": "Initialized"
                     },
                     {
                         "lastProbeTime": null,
-                        "lastTransitionTime": "2026-04-29T18:32:14Z",
+                        "lastTransitionTime": "2026-05-03T15:42:32Z",
                         "reason": "PodCompleted",
                         "status": "False",
                         "type": "Ready"
                     },
                     {
                         "lastProbeTime": null,
-                        "lastTransitionTime": "2026-04-29T18:32:14Z",
+                        "lastTransitionTime": "2026-05-03T15:42:32Z",
                         "reason": "PodCompleted",
                         "status": "False",
                         "type": "ContainersReady"
                     },
                     {
                         "lastProbeTime": null,
-                        "lastTransitionTime": "2026-04-29T18:31:44Z",
+                        "lastTransitionTime": "2026-05-03T15:41:51Z",
                         "status": "True",
                         "type": "PodScheduled"
                     }
                 ],
                 "containerStatuses": [
                     {
-                        "containerID": "containerd://520bbcb697f185089ed4b75b52ed2ed0686f8ce7047b88a72bbc42e530c322d9",
+                        "containerID": "containerd://5e290277e52cc3363c4f1a129fcf923c2082746d76262eb76f0f57ad3a7df981",
                         "image": "docker.io/anakli/cca:splash2x_barnes",
                         "imageID": "docker.io/anakli/cca@sha256:0f288c38563519b2c2d23b3ec860e3e1f94e10d1598a264d191fac6fe4348bdb",
                         "lastState": {},
@@ -177,38 +177,38 @@
                         "started": false,
                         "state": {
                             "terminated": {
-                                "containerID": "containerd://520bbcb697f185089ed4b75b52ed2ed0686f8ce7047b88a72bbc42e530c322d9",
+                                "containerID": "containerd://5e290277e52cc3363c4f1a129fcf923c2082746d76262eb76f0f57ad3a7df981",
                                 "exitCode": 0,
-                                "finishedAt": "2026-04-29T18:32:13Z",
+                                "finishedAt": "2026-05-03T15:42:32Z",
                                 "reason": "Completed",
-                                "startedAt": "2026-04-29T18:31:45Z"
+                                "startedAt": "2026-05-03T15:41:52Z"
                             }
                         },
                         "volumeMounts": [
                             {
                                 "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
-                                "name": "kube-api-access-hg2dr",
+                                "name": "kube-api-access-vrvlq",
                                 "readOnly": true,
                                 "recursiveReadOnly": "Disabled"
                             }
                         ]
                     }
                 ],
-                "hostIP": "10.0.16.5",
+                "hostIP": "10.0.16.7",
                 "hostIPs": [
                     {
-                        "ip": "10.0.16.5"
+                        "ip": "10.0.16.7"
                     }
                 ],
                 "phase": "Succeeded",
-                "podIP": "100.96.4.42",
+                "podIP": "100.96.2.59",
                 "podIPs": [
                     {
-                        "ip": "100.96.4.42"
+                        "ip": "100.96.2.59"
                     }
                 ],
                 "qosClass": "Burstable",
-                "startTime": "2026-04-29T18:31:44Z"
+                "startTime": "2026-05-03T15:41:51Z"
             }
         },
         {
@@ -218,15 +218,15 @@
                 "annotations": {
                     "kubernetes.io/limit-ranger": "LimitRanger plugin set: cpu request for container parsec-blackscholes"
                 },
-                "creationTimestamp": "2026-04-29T18:27:45Z",
+                "creationTimestamp": "2026-05-03T15:44:37Z",
                 "generateName": "parsec-blackscholes-",
                 "labels": {
-                    "batch.kubernetes.io/controller-uid": "05b6c8a4-fea5-4e90-bb0a-8dcc8b42382b",
+                    "batch.kubernetes.io/controller-uid": "61bf59a2-555b-4e26-9dad-d47d85c4d5e5",
                     "batch.kubernetes.io/job-name": "parsec-blackscholes",
-                    "controller-uid": "05b6c8a4-fea5-4e90-bb0a-8dcc8b42382b",
+                    "controller-uid": "61bf59a2-555b-4e26-9dad-d47d85c4d5e5",
                     "job-name": "parsec-blackscholes"
                 },
-                "name": "parsec-blackscholes-fvmx8",
+                "name": "parsec-blackscholes-7m5xg",
                 "namespace": "default",
                 "ownerReferences": [
                     {
@@ -235,18 +235,18 @@
                         "controller": true,
                         "kind": "Job",
                         "name": "parsec-blackscholes",
-                        "uid": "05b6c8a4-fea5-4e90-bb0a-8dcc8b42382b"
+                        "uid": "61bf59a2-555b-4e26-9dad-d47d85c4d5e5"
                     }
                 ],
-                "resourceVersion": "33249",
-                "uid": "9eba87b4-6bed-422d-a87e-1e574cf9f5f0"
+                "resourceVersion": "16884",
+                "uid": "698e0e2b-0a67-4360-bf54-ab08d0011011"
             },
             "spec": {
                 "containers": [
                     {
                         "args": [
                             "-c",
-                            "taskset -c 0,1,2,3 ./run -a run -S parsec -p blackscholes -i native -n 4"
+                            "taskset -c 1,2,3,4 ./run -a run -S parsec -p blackscholes -i native -n 4"
                         ],
                         "command": [
                             "/bin/sh"
@@ -264,7 +264,7 @@
                         "volumeMounts": [
                             {
                                 "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
-                                "name": "kube-api-access-9hmz5",
+                                "name": "kube-api-access-x6n5j",
                                 "readOnly": true
                             }
                         ]
@@ -272,9 +272,9 @@
                 ],
                 "dnsPolicy": "ClusterFirst",
                 "enableServiceLinks": true,
-                "nodeName": "node-b-4core-hssb",
+                "nodeName": "node-a-8core-xtkt",
                 "nodeSelector": {
-                    "cca-project-nodetype": "node-b-4core"
+                    "cca-project-nodetype": "node-a-8core"
                 },
                 "preemptionPolicy": "PreemptLowerPriority",
                 "priority": 0,
@@ -300,7 +300,7 @@
                 ],
                 "volumes": [
                     {
-                        "name": "kube-api-access-9hmz5",
+                        "name": "kube-api-access-x6n5j",
                         "projected": {
                             "defaultMode": 420,
                             "sources": [
@@ -343,41 +343,41 @@
                 "conditions": [
                     {
                         "lastProbeTime": null,
-                        "lastTransitionTime": "2026-04-29T18:28:31Z",
+                        "lastTransitionTime": "2026-05-03T15:45:14Z",
                         "status": "False",
                         "type": "PodReadyToStartContainers"
                     },
                     {
                         "lastProbeTime": null,
-                        "lastTransitionTime": "2026-04-29T18:27:45Z",
+                        "lastTransitionTime": "2026-05-03T15:44:37Z",
                         "reason": "PodCompleted",
                         "status": "True",
                         "type": "Initialized"
                     },
                     {
                         "lastProbeTime": null,
-                        "lastTransitionTime": "2026-04-29T18:28:30Z",
+                        "lastTransitionTime": "2026-05-03T15:45:13Z",
                         "reason": "PodCompleted",
                         "status": "False",
                         "type": "Ready"
                     },
                     {
                         "lastProbeTime": null,
-                        "lastTransitionTime": "2026-04-29T18:28:30Z",
+                        "lastTransitionTime": "2026-05-03T15:45:13Z",
                         "reason": "PodCompleted",
                         "status": "False",
                         "type": "ContainersReady"
                     },
                     {
                         "lastProbeTime": null,
-                        "lastTransitionTime": "2026-04-29T18:27:45Z",
+                        "lastTransitionTime": "2026-05-03T15:44:37Z",
                         "status": "True",
                         "type": "PodScheduled"
                     }
                 ],
                 "containerStatuses": [
                     {
-                        "containerID": "containerd://c8a55a0111c6a25fc6fa606b006aa9008b0ba57d7d42bc2421a19553b8019b9d",
+                        "containerID": "containerd://1e57e1f9feccc875cc604740260dbfecbe87b4132f8cbb0e6e1a1e2d2f3c8c24",
                         "image": "docker.io/anakli/cca:parsec_blackscholes",
                         "imageID": "docker.io/anakli/cca@sha256:7a46dab25dbb692c7c9eaa7a6bf5edeb220e3209b2460a18d05be40533849dc3",
                         "lastState": {},
@@ -387,38 +387,38 @@
                         "started": false,
                         "state": {
                             "terminated": {
-                                "containerID": "containerd://c8a55a0111c6a25fc6fa606b006aa9008b0ba57d7d42bc2421a19553b8019b9d",
+                                "containerID": "containerd://1e57e1f9feccc875cc604740260dbfecbe87b4132f8cbb0e6e1a1e2d2f3c8c24",
                                 "exitCode": 0,
-                                "finishedAt": "2026-04-29T18:28:27Z",
+                                "finishedAt": "2026-05-03T15:45:11Z",
                                 "reason": "Completed",
-                                "startedAt": "2026-04-29T18:27:46Z"
+                                "startedAt": "2026-05-03T15:44:38Z"
                             }
                         },
                         "volumeMounts": [
                             {
                                 "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
-                                "name": "kube-api-access-9hmz5",
+                                "name": "kube-api-access-x6n5j",
                                 "readOnly": true,
                                 "recursiveReadOnly": "Disabled"
                             }
                         ]
                     }
                 ],
-                "hostIP": "10.0.16.3",
+                "hostIP": "10.0.16.7",
                 "hostIPs": [
                     {
-                        "ip": "10.0.16.3"
+                        "ip": "10.0.16.7"
                     }
                 ],
                 "phase": "Succeeded",
-                "podIP": "100.96.1.25",
+                "podIP": "100.96.2.63",
                 "podIPs": [
                     {
-                        "ip": "100.96.1.25"
+                        "ip": "100.96.2.63"
                     }
                 ],
                 "qosClass": "Burstable",
-                "startTime": "2026-04-29T18:27:45Z"
+                "startTime": "2026-05-03T15:44:37Z"
             }
         },
         {
@@ -428,15 +428,15 @@
                 "annotations": {
                     "kubernetes.io/limit-ranger": "LimitRanger plugin set: cpu request for container parsec-canneal"
                 },
-                "creationTimestamp": "2026-04-29T18:28:36Z",
+                "creationTimestamp": "2026-05-03T15:41:51Z",
                 "generateName": "parsec-canneal-",
                 "labels": {
-                    "batch.kubernetes.io/controller-uid": "de2fcc0a-268e-4bc9-9df7-6bc6f74c0d10",
+                    "batch.kubernetes.io/controller-uid": "935918a9-e63a-462b-a425-9a2517e171f3",
                     "batch.kubernetes.io/job-name": "parsec-canneal",
-                    "controller-uid": "de2fcc0a-268e-4bc9-9df7-6bc6f74c0d10",
+                    "controller-uid": "935918a9-e63a-462b-a425-9a2517e171f3",
                     "job-name": "parsec-canneal"
                 },
-                "name": "parsec-canneal-l9k7p",
+                "name": "parsec-canneal-zbv45",
                 "namespace": "default",
                 "ownerReferences": [
                     {
@@ -445,18 +445,18 @@
                         "controller": true,
                         "kind": "Job",
                         "name": "parsec-canneal",
-                        "uid": "de2fcc0a-268e-4bc9-9df7-6bc6f74c0d10"
+                        "uid": "935918a9-e63a-462b-a425-9a2517e171f3"
                     }
                 ],
-                "resourceVersion": "33610",
-                "uid": "4b42db29-abd3-4980-b977-a4c1bea2df25"
+                "resourceVersion": "16618",
+                "uid": "6b321179-fad2-4c39-8233-552340b485b5"
             },
             "spec": {
                 "containers": [
                     {
                         "args": [
                             "-c",
-                            "taskset -c 0,1,2,3 ./run -a run -S parsec -p canneal -i native -n 4"
+                            "taskset -c 5,6,7 ./run -a run -S parsec -p canneal -i native -n 3"
                         ],
                         "command": [
                             "/bin/sh"
@@ -474,7 +474,7 @@
                         "volumeMounts": [
                             {
                                 "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
-                                "name": "kube-api-access-h2jrd",
+                                "name": "kube-api-access-qzq4t",
                                 "readOnly": true
                             }
                         ]
@@ -482,7 +482,637 @@
                 ],
                 "dnsPolicy": "ClusterFirst",
                 "enableServiceLinks": true,
-                "nodeName": "node-b-4core-hssb",
+                "nodeName": "node-a-8core-xtkt",
+                "nodeSelector": {
+                    "cca-project-nodetype": "node-a-8core"
+                },
+                "preemptionPolicy": "PreemptLowerPriority",
+                "priority": 0,
+                "restartPolicy": "Never",
+                "schedulerName": "default-scheduler",
+                "securityContext": {},
+                "serviceAccount": "default",
+                "serviceAccountName": "default",
+                "terminationGracePeriodSeconds": 30,
+                "tolerations": [
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/not-ready",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/unreachable",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    }
+                ],
+                "volumes": [
+                    {
+                        "name": "kube-api-access-qzq4t",
+                        "projected": {
+                            "defaultMode": 420,
+                            "sources": [
+                                {
+                                    "serviceAccountToken": {
+                                        "expirationSeconds": 3607,
+                                        "path": "token"
+                                    }
+                                },
+                                {
+                                    "configMap": {
+                                        "items": [
+                                            {
+                                                "key": "ca.crt",
+                                                "path": "ca.crt"
+                                            }
+                                        ],
+                                        "name": "kube-root-ca.crt"
+                                    }
+                                },
+                                {
+                                    "downwardAPI": {
+                                        "items": [
+                                            {
+                                                "fieldRef": {
+                                                    "apiVersion": "v1",
+                                                    "fieldPath": "metadata.namespace"
+                                                },
+                                                "path": "namespace"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "status": {
+                "conditions": [
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-05-03T15:44:13Z",
+                        "status": "False",
+                        "type": "PodReadyToStartContainers"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-05-03T15:41:51Z",
+                        "reason": "PodCompleted",
+                        "status": "True",
+                        "type": "Initialized"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-05-03T15:44:11Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "Ready"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-05-03T15:44:11Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "ContainersReady"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-05-03T15:41:51Z",
+                        "status": "True",
+                        "type": "PodScheduled"
+                    }
+                ],
+                "containerStatuses": [
+                    {
+                        "containerID": "containerd://2041aa81acc36bfa562cda9744ab54e91e8f9be2a72d56021a0a6a69de29c5c5",
+                        "image": "docker.io/anakli/cca:parsec_canneal",
+                        "imageID": "docker.io/anakli/cca@sha256:cb8c3ea7a7071c7802b84179c36f52673ee099bbc2efd90149611285fec24367",
+                        "lastState": {},
+                        "name": "parsec-canneal",
+                        "ready": false,
+                        "restartCount": 0,
+                        "started": false,
+                        "state": {
+                            "terminated": {
+                                "containerID": "containerd://2041aa81acc36bfa562cda9744ab54e91e8f9be2a72d56021a0a6a69de29c5c5",
+                                "exitCode": 0,
+                                "finishedAt": "2026-05-03T15:44:10Z",
+                                "reason": "Completed",
+                                "startedAt": "2026-05-03T15:41:53Z"
+                            }
+                        },
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-qzq4t",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            }
+                        ]
+                    }
+                ],
+                "hostIP": "10.0.16.7",
+                "hostIPs": [
+                    {
+                        "ip": "10.0.16.7"
+                    }
+                ],
+                "phase": "Succeeded",
+                "podIP": "100.96.2.60",
+                "podIPs": [
+                    {
+                        "ip": "100.96.2.60"
+                    }
+                ],
+                "qosClass": "Burstable",
+                "startTime": "2026-05-03T15:41:51Z"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "annotations": {
+                    "kubernetes.io/limit-ranger": "LimitRanger plugin set: cpu request for container parsec-freqmine"
+                },
+                "creationTimestamp": "2026-05-03T15:42:37Z",
+                "generateName": "parsec-freqmine-",
+                "labels": {
+                    "batch.kubernetes.io/controller-uid": "d531f6a2-0df9-4d8f-9564-ebc7f241b693",
+                    "batch.kubernetes.io/job-name": "parsec-freqmine",
+                    "controller-uid": "d531f6a2-0df9-4d8f-9564-ebc7f241b693",
+                    "job-name": "parsec-freqmine"
+                },
+                "name": "parsec-freqmine-v4zph",
+                "namespace": "default",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "batch/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "Job",
+                        "name": "parsec-freqmine",
+                        "uid": "d531f6a2-0df9-4d8f-9564-ebc7f241b693"
+                    }
+                ],
+                "resourceVersion": "16716",
+                "uid": "1a9c50be-730f-4d73-b4fe-6001c9a773d4"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "args": [
+                            "-c",
+                            "taskset -c 1,2,3,4 ./run -a run -S parsec -p freqmine -i native -n 6"
+                        ],
+                        "command": [
+                            "/bin/sh"
+                        ],
+                        "image": "anakli/cca:parsec_freqmine",
+                        "imagePullPolicy": "Always",
+                        "name": "parsec-freqmine",
+                        "resources": {
+                            "requests": {
+                                "cpu": "100m"
+                            }
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File",
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-2tz7g",
+                                "readOnly": true
+                            }
+                        ]
+                    }
+                ],
+                "dnsPolicy": "ClusterFirst",
+                "enableServiceLinks": true,
+                "nodeName": "node-a-8core-xtkt",
+                "nodeSelector": {
+                    "cca-project-nodetype": "node-a-8core"
+                },
+                "preemptionPolicy": "PreemptLowerPriority",
+                "priority": 0,
+                "restartPolicy": "Never",
+                "schedulerName": "default-scheduler",
+                "securityContext": {},
+                "serviceAccount": "default",
+                "serviceAccountName": "default",
+                "terminationGracePeriodSeconds": 30,
+                "tolerations": [
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/not-ready",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/unreachable",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    }
+                ],
+                "volumes": [
+                    {
+                        "name": "kube-api-access-2tz7g",
+                        "projected": {
+                            "defaultMode": 420,
+                            "sources": [
+                                {
+                                    "serviceAccountToken": {
+                                        "expirationSeconds": 3607,
+                                        "path": "token"
+                                    }
+                                },
+                                {
+                                    "configMap": {
+                                        "items": [
+                                            {
+                                                "key": "ca.crt",
+                                                "path": "ca.crt"
+                                            }
+                                        ],
+                                        "name": "kube-root-ca.crt"
+                                    }
+                                },
+                                {
+                                    "downwardAPI": {
+                                        "items": [
+                                            {
+                                                "fieldRef": {
+                                                    "apiVersion": "v1",
+                                                    "fieldPath": "metadata.namespace"
+                                                },
+                                                "path": "namespace"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "status": {
+                "conditions": [
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-05-03T15:44:32Z",
+                        "status": "False",
+                        "type": "PodReadyToStartContainers"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-05-03T15:42:37Z",
+                        "reason": "PodCompleted",
+                        "status": "True",
+                        "type": "Initialized"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-05-03T15:44:30Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "Ready"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-05-03T15:44:30Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "ContainersReady"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-05-03T15:42:37Z",
+                        "status": "True",
+                        "type": "PodScheduled"
+                    }
+                ],
+                "containerStatuses": [
+                    {
+                        "containerID": "containerd://dd292af188320743371573f27de56c2731973573d54af83e1afae6d9e897afb9",
+                        "image": "docker.io/anakli/cca:parsec_freqmine",
+                        "imageID": "docker.io/anakli/cca@sha256:c2a2f85fe345a655e84a629f04a1ca30482b9c0dd658bed193ed1d70a6395e5a",
+                        "lastState": {},
+                        "name": "parsec-freqmine",
+                        "ready": false,
+                        "restartCount": 0,
+                        "started": false,
+                        "state": {
+                            "terminated": {
+                                "containerID": "containerd://dd292af188320743371573f27de56c2731973573d54af83e1afae6d9e897afb9",
+                                "exitCode": 0,
+                                "finishedAt": "2026-05-03T15:44:30Z",
+                                "reason": "Completed",
+                                "startedAt": "2026-05-03T15:42:38Z"
+                            }
+                        },
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-2tz7g",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            }
+                        ]
+                    }
+                ],
+                "hostIP": "10.0.16.7",
+                "hostIPs": [
+                    {
+                        "ip": "10.0.16.7"
+                    }
+                ],
+                "phase": "Succeeded",
+                "podIP": "100.96.2.61",
+                "podIPs": [
+                    {
+                        "ip": "100.96.2.61"
+                    }
+                ],
+                "qosClass": "Burstable",
+                "startTime": "2026-05-03T15:42:37Z"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "annotations": {
+                    "kubernetes.io/limit-ranger": "LimitRanger plugin set: cpu request for container parsec-radix"
+                },
+                "creationTimestamp": "2026-05-03T15:44:14Z",
+                "generateName": "parsec-radix-",
+                "labels": {
+                    "batch.kubernetes.io/controller-uid": "c8c326d3-e81f-4192-81dd-cdcac869ca24",
+                    "batch.kubernetes.io/job-name": "parsec-radix",
+                    "controller-uid": "c8c326d3-e81f-4192-81dd-cdcac869ca24",
+                    "job-name": "parsec-radix"
+                },
+                "name": "parsec-radix-qld9c",
+                "namespace": "default",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "batch/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "Job",
+                        "name": "parsec-radix",
+                        "uid": "c8c326d3-e81f-4192-81dd-cdcac869ca24"
+                    }
+                ],
+                "resourceVersion": "16744",
+                "uid": "a0edd648-087c-4080-87f2-4729c8dc5df5"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "args": [
+                            "-c",
+                            "taskset -c 5,6,7 ./run -a run -S splash2x -p radix -i native -n 2"
+                        ],
+                        "command": [
+                            "/bin/sh"
+                        ],
+                        "image": "anakli/cca:splash2x_radix",
+                        "imagePullPolicy": "Always",
+                        "name": "parsec-radix",
+                        "resources": {
+                            "requests": {
+                                "cpu": "100m"
+                            }
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File",
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-tp4rt",
+                                "readOnly": true
+                            }
+                        ]
+                    }
+                ],
+                "dnsPolicy": "ClusterFirst",
+                "enableServiceLinks": true,
+                "nodeName": "node-a-8core-xtkt",
+                "nodeSelector": {
+                    "cca-project-nodetype": "node-a-8core"
+                },
+                "preemptionPolicy": "PreemptLowerPriority",
+                "priority": 0,
+                "restartPolicy": "Never",
+                "schedulerName": "default-scheduler",
+                "securityContext": {},
+                "serviceAccount": "default",
+                "serviceAccountName": "default",
+                "terminationGracePeriodSeconds": 30,
+                "tolerations": [
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/not-ready",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/unreachable",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    }
+                ],
+                "volumes": [
+                    {
+                        "name": "kube-api-access-tp4rt",
+                        "projected": {
+                            "defaultMode": 420,
+                            "sources": [
+                                {
+                                    "serviceAccountToken": {
+                                        "expirationSeconds": 3607,
+                                        "path": "token"
+                                    }
+                                },
+                                {
+                                    "configMap": {
+                                        "items": [
+                                            {
+                                                "key": "ca.crt",
+                                                "path": "ca.crt"
+                                            }
+                                        ],
+                                        "name": "kube-root-ca.crt"
+                                    }
+                                },
+                                {
+                                    "downwardAPI": {
+                                        "items": [
+                                            {
+                                                "fieldRef": {
+                                                    "apiVersion": "v1",
+                                                    "fieldPath": "metadata.namespace"
+                                                },
+                                                "path": "namespace"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "status": {
+                "conditions": [
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-05-03T15:44:37Z",
+                        "status": "False",
+                        "type": "PodReadyToStartContainers"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-05-03T15:44:14Z",
+                        "reason": "PodCompleted",
+                        "status": "True",
+                        "type": "Initialized"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-05-03T15:44:36Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "Ready"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-05-03T15:44:36Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "ContainersReady"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-05-03T15:44:14Z",
+                        "status": "True",
+                        "type": "PodScheduled"
+                    }
+                ],
+                "containerStatuses": [
+                    {
+                        "containerID": "containerd://6835d6dab910cdbd18de950edee6bfe3ddb3cd6af0587f5b910e2c0ce70a101c",
+                        "image": "docker.io/anakli/cca:splash2x_radix",
+                        "imageID": "docker.io/anakli/cca@sha256:dbf0e10e749cf6544504ec0c90a206b8fcdc7fced6c23df536f5857f3f0ed319",
+                        "lastState": {},
+                        "name": "parsec-radix",
+                        "ready": false,
+                        "restartCount": 0,
+                        "started": false,
+                        "state": {
+                            "terminated": {
+                                "containerID": "containerd://6835d6dab910cdbd18de950edee6bfe3ddb3cd6af0587f5b910e2c0ce70a101c",
+                                "exitCode": 0,
+                                "finishedAt": "2026-05-03T15:44:35Z",
+                                "reason": "Completed",
+                                "startedAt": "2026-05-03T15:44:15Z"
+                            }
+                        },
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-tp4rt",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            }
+                        ]
+                    }
+                ],
+                "hostIP": "10.0.16.7",
+                "hostIPs": [
+                    {
+                        "ip": "10.0.16.7"
+                    }
+                ],
+                "phase": "Succeeded",
+                "podIP": "100.96.2.62",
+                "podIPs": [
+                    {
+                        "ip": "100.96.2.62"
+                    }
+                ],
+                "qosClass": "Burstable",
+                "startTime": "2026-05-03T15:44:14Z"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "annotations": {
+                    "kubernetes.io/limit-ranger": "LimitRanger plugin set: cpu request for container parsec-streamcluster"
+                },
+                "creationTimestamp": "2026-05-03T15:41:51Z",
+                "generateName": "parsec-streamcluster-",
+                "labels": {
+                    "batch.kubernetes.io/controller-uid": "90c4dfa2-9b16-465d-989d-80641bc8b0d3",
+                    "batch.kubernetes.io/job-name": "parsec-streamcluster",
+                    "controller-uid": "90c4dfa2-9b16-465d-989d-80641bc8b0d3",
+                    "job-name": "parsec-streamcluster"
+                },
+                "name": "parsec-streamcluster-6gqtg",
+                "namespace": "default",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "batch/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "Job",
+                        "name": "parsec-streamcluster",
+                        "uid": "90c4dfa2-9b16-465d-989d-80641bc8b0d3"
+                    }
+                ],
+                "resourceVersion": "16657",
+                "uid": "ed4ec353-e3e0-483b-ad6e-33a11bc83721"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "args": [
+                            "-c",
+                            "taskset -c 0,1,2,3 ./run -a run -S parsec -p streamcluster -i native -n 4"
+                        ],
+                        "command": [
+                            "/bin/sh"
+                        ],
+                        "image": "anakli/cca:parsec_streamcluster",
+                        "imagePullPolicy": "Always",
+                        "name": "parsec-streamcluster",
+                        "resources": {
+                            "requests": {
+                                "cpu": "100m"
+                            }
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File",
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-6vqhp",
+                                "readOnly": true
+                            }
+                        ]
+                    }
+                ],
+                "dnsPolicy": "ClusterFirst",
+                "enableServiceLinks": true,
+                "nodeName": "node-b-4core-2jjd",
                 "nodeSelector": {
                     "cca-project-nodetype": "node-b-4core"
                 },
@@ -510,7 +1140,7 @@
                 ],
                 "volumes": [
                     {
-                        "name": "kube-api-access-h2jrd",
+                        "name": "kube-api-access-6vqhp",
                         "projected": {
                             "defaultMode": 420,
                             "sources": [
@@ -553,71 +1183,71 @@
                 "conditions": [
                     {
                         "lastProbeTime": null,
-                        "lastTransitionTime": "2026-04-29T18:30:05Z",
+                        "lastTransitionTime": "2026-05-03T15:44:20Z",
                         "status": "False",
                         "type": "PodReadyToStartContainers"
                     },
                     {
                         "lastProbeTime": null,
-                        "lastTransitionTime": "2026-04-29T18:28:36Z",
+                        "lastTransitionTime": "2026-05-03T15:41:51Z",
                         "reason": "PodCompleted",
                         "status": "True",
                         "type": "Initialized"
                     },
                     {
                         "lastProbeTime": null,
-                        "lastTransitionTime": "2026-04-29T18:30:04Z",
+                        "lastTransitionTime": "2026-05-03T15:44:18Z",
                         "reason": "PodCompleted",
                         "status": "False",
                         "type": "Ready"
                     },
                     {
                         "lastProbeTime": null,
-                        "lastTransitionTime": "2026-04-29T18:30:04Z",
+                        "lastTransitionTime": "2026-05-03T15:44:18Z",
                         "reason": "PodCompleted",
                         "status": "False",
                         "type": "ContainersReady"
                     },
                     {
                         "lastProbeTime": null,
-                        "lastTransitionTime": "2026-04-29T18:28:36Z",
+                        "lastTransitionTime": "2026-05-03T15:41:51Z",
                         "status": "True",
                         "type": "PodScheduled"
                     }
                 ],
                 "containerStatuses": [
                     {
-                        "containerID": "containerd://6c056cd2da44869556a66ecbd12ef95ffe74909f55cd00f45d85ef4b20e65734",
-                        "image": "docker.io/anakli/cca:parsec_canneal",
-                        "imageID": "docker.io/anakli/cca@sha256:cb8c3ea7a7071c7802b84179c36f52673ee099bbc2efd90149611285fec24367",
+                        "containerID": "containerd://38ea2b98d8f4a8d862ef5686307403fed5735b5d6d256402fcc0bab403e6b3ec",
+                        "image": "docker.io/anakli/cca:parsec_streamcluster",
+                        "imageID": "docker.io/anakli/cca@sha256:7dac4c901e06198d999f1172eae9622ab7042064caadb32cc7b9fffa6d5f7402",
                         "lastState": {},
-                        "name": "parsec-canneal",
+                        "name": "parsec-streamcluster",
                         "ready": false,
                         "restartCount": 0,
                         "started": false,
                         "state": {
                             "terminated": {
-                                "containerID": "containerd://6c056cd2da44869556a66ecbd12ef95ffe74909f55cd00f45d85ef4b20e65734",
+                                "containerID": "containerd://38ea2b98d8f4a8d862ef5686307403fed5735b5d6d256402fcc0bab403e6b3ec",
                                 "exitCode": 0,
-                                "finishedAt": "2026-04-29T18:30:04Z",
+                                "finishedAt": "2026-05-03T15:44:18Z",
                                 "reason": "Completed",
-                                "startedAt": "2026-04-29T18:28:38Z"
+                                "startedAt": "2026-05-03T15:41:52Z"
                             }
                         },
                         "volumeMounts": [
                             {
                                 "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
-                                "name": "kube-api-access-h2jrd",
+                                "name": "kube-api-access-6vqhp",
                                 "readOnly": true,
                                 "recursiveReadOnly": "Disabled"
                             }
                         ]
                     }
                 ],
-                "hostIP": "10.0.16.3",
+                "hostIP": "10.0.16.8",
                 "hostIPs": [
                     {
-                        "ip": "10.0.16.3"
+                        "ip": "10.0.16.8"
                     }
                 ],
                 "phase": "Succeeded",
@@ -628,637 +1258,7 @@
                     }
                 ],
                 "qosClass": "Burstable",
-                "startTime": "2026-04-29T18:28:36Z"
-            }
-        },
-        {
-            "apiVersion": "v1",
-            "kind": "Pod",
-            "metadata": {
-                "annotations": {
-                    "kubernetes.io/limit-ranger": "LimitRanger plugin set: cpu request for container parsec-freqmine"
-                },
-                "creationTimestamp": "2026-04-29T18:27:45Z",
-                "generateName": "parsec-freqmine-",
-                "labels": {
-                    "batch.kubernetes.io/controller-uid": "6103be82-590e-4fa6-900a-68613035e105",
-                    "batch.kubernetes.io/job-name": "parsec-freqmine",
-                    "controller-uid": "6103be82-590e-4fa6-900a-68613035e105",
-                    "job-name": "parsec-freqmine"
-                },
-                "name": "parsec-freqmine-tnb24",
-                "namespace": "default",
-                "ownerReferences": [
-                    {
-                        "apiVersion": "batch/v1",
-                        "blockOwnerDeletion": true,
-                        "controller": true,
-                        "kind": "Job",
-                        "name": "parsec-freqmine",
-                        "uid": "6103be82-590e-4fa6-900a-68613035e105"
-                    }
-                ],
-                "resourceVersion": "33408",
-                "uid": "93c9e1d7-ed14-4759-98ca-958485d8bbe1"
-            },
-            "spec": {
-                "containers": [
-                    {
-                        "args": [
-                            "-c",
-                            "taskset -c 1,2,3,4,5,6,7 ./run -a run -S parsec -p freqmine -i native -n 7"
-                        ],
-                        "command": [
-                            "/bin/sh"
-                        ],
-                        "image": "anakli/cca:parsec_freqmine",
-                        "imagePullPolicy": "Always",
-                        "name": "parsec-freqmine",
-                        "resources": {
-                            "requests": {
-                                "cpu": "100m"
-                            }
-                        },
-                        "terminationMessagePath": "/dev/termination-log",
-                        "terminationMessagePolicy": "File",
-                        "volumeMounts": [
-                            {
-                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
-                                "name": "kube-api-access-pgrfs",
-                                "readOnly": true
-                            }
-                        ]
-                    }
-                ],
-                "dnsPolicy": "ClusterFirst",
-                "enableServiceLinks": true,
-                "nodeName": "node-a-8core-d61b",
-                "nodeSelector": {
-                    "cca-project-nodetype": "node-a-8core"
-                },
-                "preemptionPolicy": "PreemptLowerPriority",
-                "priority": 0,
-                "restartPolicy": "Never",
-                "schedulerName": "default-scheduler",
-                "securityContext": {},
-                "serviceAccount": "default",
-                "serviceAccountName": "default",
-                "terminationGracePeriodSeconds": 30,
-                "tolerations": [
-                    {
-                        "effect": "NoExecute",
-                        "key": "node.kubernetes.io/not-ready",
-                        "operator": "Exists",
-                        "tolerationSeconds": 300
-                    },
-                    {
-                        "effect": "NoExecute",
-                        "key": "node.kubernetes.io/unreachable",
-                        "operator": "Exists",
-                        "tolerationSeconds": 300
-                    }
-                ],
-                "volumes": [
-                    {
-                        "name": "kube-api-access-pgrfs",
-                        "projected": {
-                            "defaultMode": 420,
-                            "sources": [
-                                {
-                                    "serviceAccountToken": {
-                                        "expirationSeconds": 3607,
-                                        "path": "token"
-                                    }
-                                },
-                                {
-                                    "configMap": {
-                                        "items": [
-                                            {
-                                                "key": "ca.crt",
-                                                "path": "ca.crt"
-                                            }
-                                        ],
-                                        "name": "kube-root-ca.crt"
-                                    }
-                                },
-                                {
-                                    "downwardAPI": {
-                                        "items": [
-                                            {
-                                                "fieldRef": {
-                                                    "apiVersion": "v1",
-                                                    "fieldPath": "metadata.namespace"
-                                                },
-                                                "path": "namespace"
-                                            }
-                                        ]
-                                    }
-                                }
-                            ]
-                        }
-                    }
-                ]
-            },
-            "status": {
-                "conditions": [
-                    {
-                        "lastProbeTime": null,
-                        "lastTransitionTime": "2026-04-29T18:29:12Z",
-                        "status": "False",
-                        "type": "PodReadyToStartContainers"
-                    },
-                    {
-                        "lastProbeTime": null,
-                        "lastTransitionTime": "2026-04-29T18:27:45Z",
-                        "reason": "PodCompleted",
-                        "status": "True",
-                        "type": "Initialized"
-                    },
-                    {
-                        "lastProbeTime": null,
-                        "lastTransitionTime": "2026-04-29T18:29:10Z",
-                        "reason": "PodCompleted",
-                        "status": "False",
-                        "type": "Ready"
-                    },
-                    {
-                        "lastProbeTime": null,
-                        "lastTransitionTime": "2026-04-29T18:29:10Z",
-                        "reason": "PodCompleted",
-                        "status": "False",
-                        "type": "ContainersReady"
-                    },
-                    {
-                        "lastProbeTime": null,
-                        "lastTransitionTime": "2026-04-29T18:27:45Z",
-                        "status": "True",
-                        "type": "PodScheduled"
-                    }
-                ],
-                "containerStatuses": [
-                    {
-                        "containerID": "containerd://b9409e4eefcdbd0d41575ec197dea154d7e1f76025150ea4fce49664f3204855",
-                        "image": "docker.io/anakli/cca:parsec_freqmine",
-                        "imageID": "docker.io/anakli/cca@sha256:c2a2f85fe345a655e84a629f04a1ca30482b9c0dd658bed193ed1d70a6395e5a",
-                        "lastState": {},
-                        "name": "parsec-freqmine",
-                        "ready": false,
-                        "restartCount": 0,
-                        "started": false,
-                        "state": {
-                            "terminated": {
-                                "containerID": "containerd://b9409e4eefcdbd0d41575ec197dea154d7e1f76025150ea4fce49664f3204855",
-                                "exitCode": 0,
-                                "finishedAt": "2026-04-29T18:29:09Z",
-                                "reason": "Completed",
-                                "startedAt": "2026-04-29T18:27:46Z"
-                            }
-                        },
-                        "volumeMounts": [
-                            {
-                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
-                                "name": "kube-api-access-pgrfs",
-                                "readOnly": true,
-                                "recursiveReadOnly": "Disabled"
-                            }
-                        ]
-                    }
-                ],
-                "hostIP": "10.0.16.5",
-                "hostIPs": [
-                    {
-                        "ip": "10.0.16.5"
-                    }
-                ],
-                "phase": "Succeeded",
-                "podIP": "100.96.4.40",
-                "podIPs": [
-                    {
-                        "ip": "100.96.4.40"
-                    }
-                ],
-                "qosClass": "Burstable",
-                "startTime": "2026-04-29T18:27:45Z"
-            }
-        },
-        {
-            "apiVersion": "v1",
-            "kind": "Pod",
-            "metadata": {
-                "annotations": {
-                    "kubernetes.io/limit-ranger": "LimitRanger plugin set: cpu request for container parsec-radix"
-                },
-                "creationTimestamp": "2026-04-29T18:32:17Z",
-                "generateName": "parsec-radix-",
-                "labels": {
-                    "batch.kubernetes.io/controller-uid": "d027606b-a17b-4b73-b803-4bfcb82beb37",
-                    "batch.kubernetes.io/job-name": "parsec-radix",
-                    "controller-uid": "d027606b-a17b-4b73-b803-4bfcb82beb37",
-                    "job-name": "parsec-radix"
-                },
-                "name": "parsec-radix-kg78w",
-                "namespace": "default",
-                "ownerReferences": [
-                    {
-                        "apiVersion": "batch/v1",
-                        "blockOwnerDeletion": true,
-                        "controller": true,
-                        "kind": "Job",
-                        "name": "parsec-radix",
-                        "uid": "d027606b-a17b-4b73-b803-4bfcb82beb37"
-                    }
-                ],
-                "resourceVersion": "34185",
-                "uid": "9654aa4c-6b7d-46f4-962a-fb2514d7a500"
-            },
-            "spec": {
-                "containers": [
-                    {
-                        "args": [
-                            "-c",
-                            "taskset -c 1,2,3,4,5,6,7 ./run -a run -S splash2x -p radix -i native -n 4"
-                        ],
-                        "command": [
-                            "/bin/sh"
-                        ],
-                        "image": "anakli/cca:splash2x_radix",
-                        "imagePullPolicy": "Always",
-                        "name": "parsec-radix",
-                        "resources": {
-                            "requests": {
-                                "cpu": "100m"
-                            }
-                        },
-                        "terminationMessagePath": "/dev/termination-log",
-                        "terminationMessagePolicy": "File",
-                        "volumeMounts": [
-                            {
-                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
-                                "name": "kube-api-access-v6cr2",
-                                "readOnly": true
-                            }
-                        ]
-                    }
-                ],
-                "dnsPolicy": "ClusterFirst",
-                "enableServiceLinks": true,
-                "nodeName": "node-a-8core-d61b",
-                "nodeSelector": {
-                    "cca-project-nodetype": "node-a-8core"
-                },
-                "preemptionPolicy": "PreemptLowerPriority",
-                "priority": 0,
-                "restartPolicy": "Never",
-                "schedulerName": "default-scheduler",
-                "securityContext": {},
-                "serviceAccount": "default",
-                "serviceAccountName": "default",
-                "terminationGracePeriodSeconds": 30,
-                "tolerations": [
-                    {
-                        "effect": "NoExecute",
-                        "key": "node.kubernetes.io/not-ready",
-                        "operator": "Exists",
-                        "tolerationSeconds": 300
-                    },
-                    {
-                        "effect": "NoExecute",
-                        "key": "node.kubernetes.io/unreachable",
-                        "operator": "Exists",
-                        "tolerationSeconds": 300
-                    }
-                ],
-                "volumes": [
-                    {
-                        "name": "kube-api-access-v6cr2",
-                        "projected": {
-                            "defaultMode": 420,
-                            "sources": [
-                                {
-                                    "serviceAccountToken": {
-                                        "expirationSeconds": 3607,
-                                        "path": "token"
-                                    }
-                                },
-                                {
-                                    "configMap": {
-                                        "items": [
-                                            {
-                                                "key": "ca.crt",
-                                                "path": "ca.crt"
-                                            }
-                                        ],
-                                        "name": "kube-root-ca.crt"
-                                    }
-                                },
-                                {
-                                    "downwardAPI": {
-                                        "items": [
-                                            {
-                                                "fieldRef": {
-                                                    "apiVersion": "v1",
-                                                    "fieldPath": "metadata.namespace"
-                                                },
-                                                "path": "namespace"
-                                            }
-                                        ]
-                                    }
-                                }
-                            ]
-                        }
-                    }
-                ]
-            },
-            "status": {
-                "conditions": [
-                    {
-                        "lastProbeTime": null,
-                        "lastTransitionTime": "2026-04-29T18:32:31Z",
-                        "status": "False",
-                        "type": "PodReadyToStartContainers"
-                    },
-                    {
-                        "lastProbeTime": null,
-                        "lastTransitionTime": "2026-04-29T18:32:17Z",
-                        "reason": "PodCompleted",
-                        "status": "True",
-                        "type": "Initialized"
-                    },
-                    {
-                        "lastProbeTime": null,
-                        "lastTransitionTime": "2026-04-29T18:32:30Z",
-                        "reason": "PodCompleted",
-                        "status": "False",
-                        "type": "Ready"
-                    },
-                    {
-                        "lastProbeTime": null,
-                        "lastTransitionTime": "2026-04-29T18:32:30Z",
-                        "reason": "PodCompleted",
-                        "status": "False",
-                        "type": "ContainersReady"
-                    },
-                    {
-                        "lastProbeTime": null,
-                        "lastTransitionTime": "2026-04-29T18:32:17Z",
-                        "status": "True",
-                        "type": "PodScheduled"
-                    }
-                ],
-                "containerStatuses": [
-                    {
-                        "containerID": "containerd://e4d257aefc33f11f01c9211fe83bf1c19f58795c19afa4787048b1f8bd17b2a0",
-                        "image": "docker.io/anakli/cca:splash2x_radix",
-                        "imageID": "docker.io/anakli/cca@sha256:dbf0e10e749cf6544504ec0c90a206b8fcdc7fced6c23df536f5857f3f0ed319",
-                        "lastState": {},
-                        "name": "parsec-radix",
-                        "ready": false,
-                        "restartCount": 0,
-                        "started": false,
-                        "state": {
-                            "terminated": {
-                                "containerID": "containerd://e4d257aefc33f11f01c9211fe83bf1c19f58795c19afa4787048b1f8bd17b2a0",
-                                "exitCode": 0,
-                                "finishedAt": "2026-04-29T18:32:29Z",
-                                "reason": "Completed",
-                                "startedAt": "2026-04-29T18:32:18Z"
-                            }
-                        },
-                        "volumeMounts": [
-                            {
-                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
-                                "name": "kube-api-access-v6cr2",
-                                "readOnly": true,
-                                "recursiveReadOnly": "Disabled"
-                            }
-                        ]
-                    }
-                ],
-                "hostIP": "10.0.16.5",
-                "hostIPs": [
-                    {
-                        "ip": "10.0.16.5"
-                    }
-                ],
-                "phase": "Succeeded",
-                "podIP": "100.96.4.43",
-                "podIPs": [
-                    {
-                        "ip": "100.96.4.43"
-                    }
-                ],
-                "qosClass": "Burstable",
-                "startTime": "2026-04-29T18:32:17Z"
-            }
-        },
-        {
-            "apiVersion": "v1",
-            "kind": "Pod",
-            "metadata": {
-                "annotations": {
-                    "kubernetes.io/limit-ranger": "LimitRanger plugin set: cpu request for container parsec-streamcluster"
-                },
-                "creationTimestamp": "2026-04-29T18:29:16Z",
-                "generateName": "parsec-streamcluster-",
-                "labels": {
-                    "batch.kubernetes.io/controller-uid": "1b106844-02ba-4e86-aace-cb82d8f75933",
-                    "batch.kubernetes.io/job-name": "parsec-streamcluster",
-                    "controller-uid": "1b106844-02ba-4e86-aace-cb82d8f75933",
-                    "job-name": "parsec-streamcluster"
-                },
-                "name": "parsec-streamcluster-wn2s7",
-                "namespace": "default",
-                "ownerReferences": [
-                    {
-                        "apiVersion": "batch/v1",
-                        "blockOwnerDeletion": true,
-                        "controller": true,
-                        "kind": "Job",
-                        "name": "parsec-streamcluster",
-                        "uid": "1b106844-02ba-4e86-aace-cb82d8f75933"
-                    }
-                ],
-                "resourceVersion": "33971",
-                "uid": "64dfd46f-010c-45d7-a699-b43cef0ea6b1"
-            },
-            "spec": {
-                "containers": [
-                    {
-                        "args": [
-                            "-c",
-                            "taskset -c 1,2,3,4,5,6,7 ./run -a run -S parsec -p streamcluster -i native -n 7"
-                        ],
-                        "command": [
-                            "/bin/sh"
-                        ],
-                        "image": "anakli/cca:parsec_streamcluster",
-                        "imagePullPolicy": "Always",
-                        "name": "parsec-streamcluster",
-                        "resources": {
-                            "requests": {
-                                "cpu": "100m"
-                            }
-                        },
-                        "terminationMessagePath": "/dev/termination-log",
-                        "terminationMessagePolicy": "File",
-                        "volumeMounts": [
-                            {
-                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
-                                "name": "kube-api-access-qtvmc",
-                                "readOnly": true
-                            }
-                        ]
-                    }
-                ],
-                "dnsPolicy": "ClusterFirst",
-                "enableServiceLinks": true,
-                "nodeName": "node-a-8core-d61b",
-                "nodeSelector": {
-                    "cca-project-nodetype": "node-a-8core"
-                },
-                "preemptionPolicy": "PreemptLowerPriority",
-                "priority": 0,
-                "restartPolicy": "Never",
-                "schedulerName": "default-scheduler",
-                "securityContext": {},
-                "serviceAccount": "default",
-                "serviceAccountName": "default",
-                "terminationGracePeriodSeconds": 30,
-                "tolerations": [
-                    {
-                        "effect": "NoExecute",
-                        "key": "node.kubernetes.io/not-ready",
-                        "operator": "Exists",
-                        "tolerationSeconds": 300
-                    },
-                    {
-                        "effect": "NoExecute",
-                        "key": "node.kubernetes.io/unreachable",
-                        "operator": "Exists",
-                        "tolerationSeconds": 300
-                    }
-                ],
-                "volumes": [
-                    {
-                        "name": "kube-api-access-qtvmc",
-                        "projected": {
-                            "defaultMode": 420,
-                            "sources": [
-                                {
-                                    "serviceAccountToken": {
-                                        "expirationSeconds": 3607,
-                                        "path": "token"
-                                    }
-                                },
-                                {
-                                    "configMap": {
-                                        "items": [
-                                            {
-                                                "key": "ca.crt",
-                                                "path": "ca.crt"
-                                            }
-                                        ],
-                                        "name": "kube-root-ca.crt"
-                                    }
-                                },
-                                {
-                                    "downwardAPI": {
-                                        "items": [
-                                            {
-                                                "fieldRef": {
-                                                    "apiVersion": "v1",
-                                                    "fieldPath": "metadata.namespace"
-                                                },
-                                                "path": "namespace"
-                                            }
-                                        ]
-                                    }
-                                }
-                            ]
-                        }
-                    }
-                ]
-            },
-            "status": {
-                "conditions": [
-                    {
-                        "lastProbeTime": null,
-                        "lastTransitionTime": "2026-04-29T18:31:39Z",
-                        "status": "False",
-                        "type": "PodReadyToStartContainers"
-                    },
-                    {
-                        "lastProbeTime": null,
-                        "lastTransitionTime": "2026-04-29T18:29:16Z",
-                        "reason": "PodCompleted",
-                        "status": "True",
-                        "type": "Initialized"
-                    },
-                    {
-                        "lastProbeTime": null,
-                        "lastTransitionTime": "2026-04-29T18:31:38Z",
-                        "reason": "PodCompleted",
-                        "status": "False",
-                        "type": "Ready"
-                    },
-                    {
-                        "lastProbeTime": null,
-                        "lastTransitionTime": "2026-04-29T18:31:38Z",
-                        "reason": "PodCompleted",
-                        "status": "False",
-                        "type": "ContainersReady"
-                    },
-                    {
-                        "lastProbeTime": null,
-                        "lastTransitionTime": "2026-04-29T18:29:16Z",
-                        "status": "True",
-                        "type": "PodScheduled"
-                    }
-                ],
-                "containerStatuses": [
-                    {
-                        "containerID": "containerd://8c3223d3f671b29c057c530fd622039ed729bc8230736d48124c476d3cd8210a",
-                        "image": "docker.io/anakli/cca:parsec_streamcluster",
-                        "imageID": "docker.io/anakli/cca@sha256:7dac4c901e06198d999f1172eae9622ab7042064caadb32cc7b9fffa6d5f7402",
-                        "lastState": {},
-                        "name": "parsec-streamcluster",
-                        "ready": false,
-                        "restartCount": 0,
-                        "started": false,
-                        "state": {
-                            "terminated": {
-                                "containerID": "containerd://8c3223d3f671b29c057c530fd622039ed729bc8230736d48124c476d3cd8210a",
-                                "exitCode": 0,
-                                "finishedAt": "2026-04-29T18:31:37Z",
-                                "reason": "Completed",
-                                "startedAt": "2026-04-29T18:29:17Z"
-                            }
-                        },
-                        "volumeMounts": [
-                            {
-                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
-                                "name": "kube-api-access-qtvmc",
-                                "readOnly": true,
-                                "recursiveReadOnly": "Disabled"
-                            }
-                        ]
-                    }
-                ],
-                "hostIP": "10.0.16.5",
-                "hostIPs": [
-                    {
-                        "ip": "10.0.16.5"
-                    }
-                ],
-                "phase": "Succeeded",
-                "podIP": "100.96.4.41",
-                "podIPs": [
-                    {
-                        "ip": "100.96.4.41"
-                    }
-                ],
-                "qosClass": "Burstable",
-                "startTime": "2026-04-29T18:29:16Z"
+                "startTime": "2026-05-03T15:41:51Z"
             }
         },
         {
@@ -1268,15 +1268,15 @@
                 "annotations": {
                     "kubernetes.io/limit-ranger": "LimitRanger plugin set: cpu request for container parsec-vips"
                 },
-                "creationTimestamp": "2026-04-29T18:30:07Z",
+                "creationTimestamp": "2026-05-03T15:44:26Z",
                 "generateName": "parsec-vips-",
                 "labels": {
-                    "batch.kubernetes.io/controller-uid": "c87e3427-80b7-4ab7-bf30-673b56eff7ca",
+                    "batch.kubernetes.io/controller-uid": "ea99e727-80b4-45b9-b4e9-ed666bbda787",
                     "batch.kubernetes.io/job-name": "parsec-vips",
-                    "controller-uid": "c87e3427-80b7-4ab7-bf30-673b56eff7ca",
+                    "controller-uid": "ea99e727-80b4-45b9-b4e9-ed666bbda787",
                     "job-name": "parsec-vips"
                 },
-                "name": "parsec-vips-vnlhq",
+                "name": "parsec-vips-tzt2v",
                 "namespace": "default",
                 "ownerReferences": [
                     {
@@ -1285,11 +1285,11 @@
                         "controller": true,
                         "kind": "Job",
                         "name": "parsec-vips",
-                        "uid": "c87e3427-80b7-4ab7-bf30-673b56eff7ca"
+                        "uid": "ea99e727-80b4-45b9-b4e9-ed666bbda787"
                     }
                 ],
-                "resourceVersion": "33893",
-                "uid": "eaf2b550-de6b-4e28-889a-1318380f12a3"
+                "resourceVersion": "16907",
+                "uid": "d490be3d-942b-4f8c-9827-4f3242cb87bd"
             },
             "spec": {
                 "containers": [
@@ -1314,7 +1314,7 @@
                         "volumeMounts": [
                             {
                                 "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
-                                "name": "kube-api-access-n2lhm",
+                                "name": "kube-api-access-kmkkg",
                                 "readOnly": true
                             }
                         ]
@@ -1322,7 +1322,7 @@
                 ],
                 "dnsPolicy": "ClusterFirst",
                 "enableServiceLinks": true,
-                "nodeName": "node-b-4core-hssb",
+                "nodeName": "node-b-4core-2jjd",
                 "nodeSelector": {
                     "cca-project-nodetype": "node-b-4core"
                 },
@@ -1350,7 +1350,7 @@
                 ],
                 "volumes": [
                     {
-                        "name": "kube-api-access-n2lhm",
+                        "name": "kube-api-access-kmkkg",
                         "projected": {
                             "defaultMode": 420,
                             "sources": [
@@ -1393,41 +1393,41 @@
                 "conditions": [
                     {
                         "lastProbeTime": null,
-                        "lastTransitionTime": "2026-04-29T18:31:19Z",
+                        "lastTransitionTime": "2026-05-03T15:45:19Z",
                         "status": "False",
                         "type": "PodReadyToStartContainers"
                     },
                     {
                         "lastProbeTime": null,
-                        "lastTransitionTime": "2026-04-29T18:30:07Z",
+                        "lastTransitionTime": "2026-05-03T15:44:26Z",
                         "reason": "PodCompleted",
                         "status": "True",
                         "type": "Initialized"
                     },
                     {
                         "lastProbeTime": null,
-                        "lastTransitionTime": "2026-04-29T18:31:18Z",
+                        "lastTransitionTime": "2026-05-03T15:45:18Z",
                         "reason": "PodCompleted",
                         "status": "False",
                         "type": "Ready"
                     },
                     {
                         "lastProbeTime": null,
-                        "lastTransitionTime": "2026-04-29T18:31:18Z",
+                        "lastTransitionTime": "2026-05-03T15:45:18Z",
                         "reason": "PodCompleted",
                         "status": "False",
                         "type": "ContainersReady"
                     },
                     {
                         "lastProbeTime": null,
-                        "lastTransitionTime": "2026-04-29T18:30:07Z",
+                        "lastTransitionTime": "2026-05-03T15:44:26Z",
                         "status": "True",
                         "type": "PodScheduled"
                     }
                 ],
                 "containerStatuses": [
                     {
-                        "containerID": "containerd://d4e3d204d9e3922d52bc07fa24aa22d679e817fbf0e29a92222f542401b28273",
+                        "containerID": "containerd://20ed372dd123486c88ecc3a338203ddf6efc7240a07a618576753e550441a8af",
                         "image": "docker.io/anakli/cca:parsec_vips",
                         "imageID": "docker.io/anakli/cca@sha256:5c719838bc3d4d72143f27ca60bb5fe6f5f5b60be53b3972e73350596aa03547",
                         "lastState": {},
@@ -1437,27 +1437,27 @@
                         "started": false,
                         "state": {
                             "terminated": {
-                                "containerID": "containerd://d4e3d204d9e3922d52bc07fa24aa22d679e817fbf0e29a92222f542401b28273",
+                                "containerID": "containerd://20ed372dd123486c88ecc3a338203ddf6efc7240a07a618576753e550441a8af",
                                 "exitCode": 0,
-                                "finishedAt": "2026-04-29T18:31:17Z",
+                                "finishedAt": "2026-05-03T15:45:16Z",
                                 "reason": "Completed",
-                                "startedAt": "2026-04-29T18:30:08Z"
+                                "startedAt": "2026-05-03T15:44:27Z"
                             }
                         },
                         "volumeMounts": [
                             {
                                 "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
-                                "name": "kube-api-access-n2lhm",
+                                "name": "kube-api-access-kmkkg",
                                 "readOnly": true,
                                 "recursiveReadOnly": "Disabled"
                             }
                         ]
                     }
                 ],
-                "hostIP": "10.0.16.3",
+                "hostIP": "10.0.16.8",
                 "hostIPs": [
                     {
-                        "ip": "10.0.16.3"
+                        "ip": "10.0.16.8"
                     }
                 ],
                 "phase": "Succeeded",
@@ -1468,7 +1468,7 @@
                     }
                 ],
                 "qosClass": "Burstable",
-                "startTime": "2026-04-29T18:30:07Z"
+                "startTime": "2026-05-03T15:44:26Z"
             }
         },
         {
@@ -1478,14 +1478,14 @@
                 "annotations": {
                     "kubernetes.io/limit-ranger": "LimitRanger plugin set: cpu request for container memcached"
                 },
-                "creationTimestamp": "2026-04-29T18:26:17Z",
+                "creationTimestamp": "2026-05-03T14:42:03Z",
                 "labels": {
                     "name": "some-memcached"
                 },
                 "name": "some-memcached",
                 "namespace": "default",
-                "resourceVersion": "32753",
-                "uid": "540569b1-5f7c-4267-a5db-d05b1a9a34ef"
+                "resourceVersion": "1974",
+                "uid": "11048214-c53c-44f5-b55d-950bb852ba2e"
             },
             "spec": {
                 "containers": [
@@ -1510,7 +1510,7 @@
                         "volumeMounts": [
                             {
                                 "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
-                                "name": "kube-api-access-cfnmn",
+                                "name": "kube-api-access-x5fsw",
                                 "readOnly": true
                             }
                         ]
@@ -1518,7 +1518,7 @@
                 ],
                 "dnsPolicy": "ClusterFirst",
                 "enableServiceLinks": true,
-                "nodeName": "node-a-8core-d61b",
+                "nodeName": "node-a-8core-xtkt",
                 "nodeSelector": {
                     "cca-project-nodetype": "node-a-8core"
                 },
@@ -1546,7 +1546,7 @@
                 ],
                 "volumes": [
                     {
-                        "name": "kube-api-access-cfnmn",
+                        "name": "kube-api-access-x5fsw",
                         "projected": {
                             "defaultMode": 420,
                             "sources": [
@@ -1589,38 +1589,38 @@
                 "conditions": [
                     {
                         "lastProbeTime": null,
-                        "lastTransitionTime": "2026-04-29T18:26:20Z",
+                        "lastTransitionTime": "2026-05-03T14:42:12Z",
                         "status": "True",
                         "type": "PodReadyToStartContainers"
                     },
                     {
                         "lastProbeTime": null,
-                        "lastTransitionTime": "2026-04-29T18:26:17Z",
+                        "lastTransitionTime": "2026-05-03T14:42:03Z",
                         "status": "True",
                         "type": "Initialized"
                     },
                     {
                         "lastProbeTime": null,
-                        "lastTransitionTime": "2026-04-29T18:26:20Z",
+                        "lastTransitionTime": "2026-05-03T14:42:12Z",
                         "status": "True",
                         "type": "Ready"
                     },
                     {
                         "lastProbeTime": null,
-                        "lastTransitionTime": "2026-04-29T18:26:20Z",
+                        "lastTransitionTime": "2026-05-03T14:42:12Z",
                         "status": "True",
                         "type": "ContainersReady"
                     },
                     {
                         "lastProbeTime": null,
-                        "lastTransitionTime": "2026-04-29T18:26:17Z",
+                        "lastTransitionTime": "2026-05-03T14:42:03Z",
                         "status": "True",
                         "type": "PodScheduled"
                     }
                 ],
                 "containerStatuses": [
                     {
-                        "containerID": "containerd://5cf932e8a42723c85bcd89dff9352264c11ef204ac0ac99c70401965f93003fd",
+                        "containerID": "containerd://4802095f90f4dd7827aecfa9e74b318532dc8c73cada62fb6ce4e6a897f0d676",
                         "image": "docker.io/anakli/memcached:t1",
                         "imageID": "sha256:5366d8d9fe88b4f31f0f2a8e5b3a14db60afab3c6c5ee3d58be293c1fb232804",
                         "lastState": {},
@@ -1630,34 +1630,34 @@
                         "started": true,
                         "state": {
                             "running": {
-                                "startedAt": "2026-04-29T18:26:19Z"
+                                "startedAt": "2026-05-03T14:42:11Z"
                             }
                         },
                         "volumeMounts": [
                             {
                                 "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
-                                "name": "kube-api-access-cfnmn",
+                                "name": "kube-api-access-x5fsw",
                                 "readOnly": true,
                                 "recursiveReadOnly": "Disabled"
                             }
                         ]
                     }
                 ],
-                "hostIP": "10.0.16.5",
+                "hostIP": "10.0.16.7",
                 "hostIPs": [
                     {
-                        "ip": "10.0.16.5"
+                        "ip": "10.0.16.7"
                     }
                 ],
                 "phase": "Running",
-                "podIP": "100.96.4.39",
+                "podIP": "100.96.2.3",
                 "podIPs": [
                     {
-                        "ip": "100.96.4.39"
+                        "ip": "100.96.2.3"
                     }
                 ],
                 "qosClass": "Burstable",
-                "startTime": "2026-04-29T18:26:17Z"
+                "startTime": "2026-05-03T14:42:03Z"
             }
         }
     ],
