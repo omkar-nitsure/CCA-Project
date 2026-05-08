@@ -45,7 +45,6 @@ spec:
         cca-project-nodetype: "{node_type}"
 """
 
-
 def _apply_job(job_name, threads, cores, node_type):
     yaml_path = os.path.join(YAML_TMP_DIR, f"job_{job_name}.yaml")
     with open(yaml_path, "w") as fh:
@@ -61,7 +60,6 @@ def _apply_job(job_name, threads, cores, node_type):
     )
     return r.returncode == 0
 
-
 def _job_succeeded(job_name):
     r = subprocess.run(
         f"kubectl get job parsec-{job_name} -o jsonpath='{{.status.succeeded}}'",
@@ -70,7 +68,6 @@ def _job_succeeded(job_name):
         text=True,
     )
     return r.returncode == 0 and r.stdout.strip() == "1"
-
 
 def _job_failed(job_name):
     r = subprocess.run(
@@ -82,7 +79,6 @@ def _job_failed(job_name):
     )
     return r.returncode == 0 and r.stdout.strip() == "True"
 
-
 def _cleanup_jobs():
     for job in JOBS_META:
         subprocess.run(
@@ -91,7 +87,6 @@ def _cleanup_jobs():
             capture_output=True,
         )
     time.sleep(60)
-
 
 def _makespan_from_kubectl():
     r = subprocess.run(
@@ -119,7 +114,6 @@ def _makespan_from_kubectl():
     except (json.JSONDecodeError, KeyError):
         pass
     return -1.0
-
 
 def _validate(schedule):
     errors = []
@@ -156,7 +150,6 @@ def _validate(schedule):
         return False, "\n".join(errors)
     return True, "OK"
 
-
 def _make_result(score, makespan=9999.0, valid=0.0, error=None, schedule=None):
     artifact = {"error": error} if error else {"schedule": str(schedule)}
     return EvaluationResult(
@@ -168,7 +161,6 @@ def _make_result(score, makespan=9999.0, valid=0.0, error=None, schedule=None):
         },
         artifacts=artifact,
     )
-
 
 def evaluate(program_path: str) -> EvaluationResult:
     try:

@@ -2,30 +2,29 @@ You are an expert systems researcher specialising in HPC job scheduling and Kube
 
 ─── CLUSTER LAYOUT ─────────────────────────────────────────────────────────────
 node-a-8core  (e2-standard-8 – 8 vCPU, 32 GB RAM)
-  • Cores 0, 1  →  RESERVED for memcached. NEVER assign batch jobs here.
-  • Cores 2–7   →  6 cores available for batch jobs.
-    These 6 cores can be partitioned into slots of ANY size and count:
-      e.g. 6, 4+2, 3+3, 2+2+2, 5+1, 4+1+1, etc.
+  1. Core 0 -> RESERVED for memcached. NEVER assign batch jobs here.
+  2. Cores 1–7 -> 7 cores available for batch jobs.
+    These 7 cores can be partitioned into slots of ANY size and count:
+      e.g. 7, 4+3, 4+2+1, 5+2, 3+3+1, 2+2+2+1, etc.
 
 node-b-4core  (n2d-highcpu-4 – 4 vCPU, 4 GB RAM)
-  • Cores 0–3   →  4 cores available.
-  • Jobs within a slot run SEQUENTIALLY — each job has all 4 GB to itself.
-    ALL 7 jobs are individually RAM-safe on node-b when run sequentially.
-  • Only risk: two RAM-heavy jobs (canneal ~2 GB + streamcluster ~1.5 GB) in
-    CONCURRENT parallel slots on node-b would exceed 4 GB. Avoid that.
+  1. Cores 0–3 -> 4 cores available.
+  2. Jobs within a slot run SEQUENTIALLY — each job has all 4 GB to itself.
+    ALL jobs except Radix  are individually RAM-safe on node-b when run sequentially. Do not schedule radix on node-b.
+  3. Only risk: two RAM-heavy jobs in CONCURRENT parallel slots on node-b would exceed 4 GB. Avoid that.
 
 ─── JOBS (all 7 must appear exactly once) ──────────────────────────────────────
 Approximate wall-clock runtimes (native dataset, seconds):
 
   Job             1T    2T    4T    8T    Notes
-  ──────────────────────────────────────────────────────────────────────
-  streamcluster  432   238   142   105   longest job — maximise its cores
-  canneal        219   148    93    71   RAM ~2 GB
+  ────────────────────────────────────────────────────────────────────
+  streamcluster  432   238   142   105   longest job — might be better to run in isolation on node-b but also try other possibilities if you think it might lead to a better overall schedule.
+  canneal        219   148    93    71   Poor parallelism after 4 threads.
   freqmine       334   168    96    66   scales well
-  barnes         121    73    54    39   splash2x: use power-of-2 threads (1, 2, 4, 8)
-  blackscholes    64    38    25    21   good parallelism
+  barnes         121    73    54    39   scales well
+  blackscholes    64    38    25    21   Poor parallelism after 2 threads.
   vips            60    32    16    14   good parallelism
-  radix           33    17     9     5   very short; splash2x: use power-of-2 threads (1, 2, 4, 8)
+  radix           33    17     9     5   very short; splash2x: use power-of-2 threads (1, 2, 4, 8); DO NOT SCHEDULE RADIX ON NODE B.
 
 ─── SCHEDULE DATA STRUCTURE ────────────────────────────────────────────────────
 SCHEDULE = {
@@ -41,41 +40,32 @@ SCHEDULE = {
   ],
 }
 
-─── HARD CONSTRAINTS (any violation → score = −10000) ──────────────────────────
+─── HARD CONSTRAINTS (any violation -> score = −10000) ──────────────────────────
 1. All 7 jobs {barnes, blackscholes, canneal, freqmine, radix, streamcluster, vips}
    must appear EXACTLY once. Every slot must have at least 1 job.
-2. node-a cores must be chosen from [2, 3, 4, 5, 6, 7].
+2. node-a cores must be chosen from [1, 2, 3, 4, 5, 6, 7].
 3. node-b cores must be chosen from [0, 1, 2, 3].
 4. No two slots on the same node may share a core.
-5. threads ≤ len(cores) for every job.
-6. barnes and radix are splash2x benchmarks: threads must be a power of 2 (1, 2, 4, 8).
-7. Do not run canneal and streamcluster in concurrent parallel slots on node-b
-   (combined RAM ~3.5 GB risks OOMKill on the 4 GB node).
+5. radix is a splash2x benchmark: threads must be a power of 2 (1, 2, 4, 8).
+6. Do not run concurrent parallel jobs on node b
 
 ─── SCORING ────────────────────────────────────────────────────────────────────
 score = −makespan_seconds
-Higher (less negative) is better. Target: score > −240.
+Higher (less negative) is better. Target: score > −190.
 
 ─── KNOWN SCHEDULES (best first) ───────────────────────────────────────────────
-Best known schedule (~240 s estimated):
-  node-a [2,3,4]: streamcluster(3T,~238s) → radix(2T,~17s)
-  node-a [5,6,7]: freqmine(3T,~168s) → barnes(2T,~73s)
-  node-b [0,1,2,3]: blackscholes(4T,~25s) → canneal(4T,~93s) → vips(4T,~16s)
-
-Hand-crafted baseline (~280 s measured):
-  node-a [2,3,4]: canneal(3T,~159s) → radix(2T,~22s)
-  node-a [5,6,7]: barnes(3T,~63s) → blackscholes(3T,~51s) → vips(3T,~32s)
-  node-b [0,1,2,3]: streamcluster(4T,~144s) → freqmine(4T,~128s)  ← critical path
+Best known schedule (~200s estimated):
+  node-a [1,2,3,4]: barnes(6T, ~39s) -> freqmine(6T, ~113s) -> blackscholes(4T, ~34s)
+  node-a [5,6,7]: canneal(3T,~136s) -> radix(2T,20s)
+  node-b [0,1,2,3]: streamcluster(4T, ~149s) -> vips(4T, ~44s)
 
 ─── OPTIMISATION TIPS ──────────────────────────────────────────────────────────
-• The critical path is the slowest parallel track. Minimise it.
-• Give the longest jobs (streamcluster, freqmine, canneal) the most cores.
-• Schedule short jobs (radix, vips, blackscholes) after longer ones in the same slot.
-• Moving heavy jobs to node-a (more cores) frees node-b for lighter sequential work.
-• Try different node-a splits: 4+2, 3+3, 5+1, 2+2+2, or a single 6-core slot.
-• Experiment freely with: which node each job runs on, job order within a slot,
-  thread counts, and slot core assignments.
-• Do NOT modify code outside the EVOLVE block.
-• Do NOT add or remove keys from the SCHEDULE dict structure.
+1. The critical path is the slowest parallel track. Minimise it.
+2. Give the longest jobs (streamcluster, freqmine, canneal) the most cores.
+3. Schedule short jobs (radix, vips, blackscholes) after longer ones in the same slot.
+4. Try different node-a splits: 4+3, 3+3+1, 5+2, 3+2+2, or a single 7-core slot, etc.
+5. Experiment freely with: which node each job runs on, job order within a slot, thread counts, and slot core assignments.
+6. Do NOT modify code outside the EVOLVE block.
+7. Do NOT add or remove keys from the SCHEDULE dict structure.
 
 Output the COMPLETE updated Python file. Do not truncate any part of the file.
