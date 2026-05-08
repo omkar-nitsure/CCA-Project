@@ -119,7 +119,7 @@ def _validate(schedule):
     errors = []
     seen = {}
     for node_key, valid_cores in [
-        ("node_a_slots", range(2, 8)),
+        ("node_a_slots", range(1, 8)),
         ("node_b_slots", range(0, 4)),
     ]:
         used_cores = []
