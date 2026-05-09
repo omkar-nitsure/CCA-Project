@@ -1,0 +1,318 @@
+2026-05-09 10:40:15,210 - openevolve.controller - INFO - Logging to /home/ubuntu/oe_outputs/run1/logs/openevolve_20260509_104015.log
+2026-05-09 10:40:15,228 - openevolve.controller - INFO - Set random seed to 42 for reproducibility
+2026-05-09 10:40:15,316 - openevolve.llm.openai - INFO - Initialized OpenAI LLM with model: meta-llama/Llama-3.3-70B-Instruct
+2026-05-09 10:40:15,316 - openevolve.llm.ensemble - INFO - Initialized LLM ensemble with models: meta-llama/Llama-3.3-70B-Instruct (weight: 1.00)
+2026-05-09 10:40:15,378 - openevolve.prompt.sampler - INFO - Initialized prompt sampler
+2026-05-09 10:40:15,381 - openevolve.prompt.sampler - INFO - Set custom templates: system=evaluator_system_message, user=None
+2026-05-09 10:40:15,382 - openevolve.database - INFO - Initialized program database with 0 programs
+2026-05-09 10:40:15,396 - openevolve.evaluator - INFO - Successfully loaded evaluation function from evaluator.py
+2026-05-09 10:40:15,397 - openevolve.evaluator - INFO - Initialized evaluator with evaluator.py
+2026-05-09 10:40:15,397 - openevolve.controller - INFO - Initialized OpenEvolve with initial_program.py
+2026-05-09 10:40:15,397 - openevolve.controller - INFO - Adding initial program to database
+2026-05-09 10:41:18,516 - openevolve.evaluator - INFO - Evaluated program 6417d2c8-8901-42ae-b459-24f2a72f2cfa in 63.12s: combined_score=-10000.0000, score=-10000.0000, makespan=9999.0000, valid=0.0000
+2026-05-09 10:41:18,517 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 5, 'diversity': 0}
+2026-05-09 10:41:18,519 - openevolve.process_parallel - INFO - Initialized process parallel controller with 1 workers
+2026-05-09 10:41:18,520 - openevolve.process_parallel - INFO - Set max None tasks per child
+2026-05-09 10:41:18,521 - openevolve.process_parallel - INFO - Started process pool with 1 processes
+2026-05-09 10:41:18,521 - openevolve.controller - INFO - Using island-based evolution with 3 islands
+2026-05-09 10:41:18,521 - openevolve.database - INFO - Island Status:
+2026-05-09 10:41:18,522 - openevolve.database - INFO -  * Island 0: 1 programs, best=-10000.0000, avg=-10000.0000, diversity=0.00, gen=0 (best: 6417d2c8-8901-42ae-b459-24f2a72f2cfa)
+2026-05-09 10:41:18,522 - openevolve.database - INFO -    Island 1: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-05-09 10:41:18,522 - openevolve.database - INFO -    Island 2: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-05-09 10:41:18,522 - openevolve.process_parallel - INFO - Starting process-based evolution from iteration 1 for 20 iterations (total: 21)
+2026-05-09 10:41:18,533 - openevolve.process_parallel - INFO - Early stopping disabled
+2026-05-09 10:41:18,647 - openevolve.prompt.sampler - INFO - Set custom templates: system=evaluator_system_message, user=None
+2026-05-09 10:41:18,650 - openevolve.evaluator - INFO - Successfully loaded evaluation function from evaluator.py
+2026-05-09 10:41:18,650 - openevolve.evaluator - INFO - Initialized evaluator with evaluator.py
+2026-05-09 10:41:18,655 - openevolve.llm.ensemble - INFO - Sampled model: meta-llama/Llama-3.3-70B-Instruct
+2026-05-09 10:41:31,294 - httpx - INFO - HTTP Request: POST https://api.swissai.cscs.ch/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-09 10:48:11,353 - openevolve.evaluator - INFO - Evaluated program fd66277c-277e-497b-8db8-8559b9697885 in 400.02s: combined_score=-260.0000, score=-260.0000, makespan=260.0000, valid=1.0000
+2026-05-09 10:48:11,357 - openevolve.llm.ensemble - INFO - Sampled model: meta-llama/Llama-3.3-70B-Instruct
+2026-05-09 10:48:11,364 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 9, 'diversity': 5}
+2026-05-09 10:48:11,364 - openevolve.database - INFO - New best program fd66277c-277e-497b-8db8-8559b9697885 replaces 6417d2c8-8901-42ae-b459-24f2a72f2cfa (combined_score: -10000.0000 → -260.0000, +9740.0000)
+2026-05-09 10:48:11,365 - openevolve.process_parallel - INFO - Iteration 1: Program fd66277c-277e-497b-8db8-8559b9697885 (parent: 6417d2c8-8901-42ae-b459-24f2a72f2cfa) completed in 412.70s
+2026-05-09 10:48:11,365 - openevolve.process_parallel - INFO - Metrics: combined_score=-260.0000, score=-260.0000, makespan=260.0000, valid=1.0000
+2026-05-09 10:48:11,365 - openevolve.process_parallel - INFO - 🌟 New best solution found at iteration 1: fd66277c-277e-497b-8db8-8559b9697885
+2026-05-09 10:48:11,365 - openevolve.process_parallel - INFO - Checkpoint interval reached at iteration 1
+2026-05-09 10:48:11,365 - openevolve.database - INFO - Island Status:
+2026-05-09 10:48:11,366 - openevolve.database - INFO -  * Island 0: 2 programs, best=-260.0000, avg=-5130.0000, diversity=505.50, gen=1 (best: fd66277c-277e-497b-8db8-8559b9697885)
+2026-05-09 10:48:11,366 - openevolve.database - INFO -    Island 1: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-05-09 10:48:11,366 - openevolve.database - INFO -    Island 2: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-05-09 10:48:11,369 - openevolve.database - INFO - Saved database with 2 programs to /home/ubuntu/oe_outputs/run1/checkpoints/checkpoint_1
+2026-05-09 10:48:11,369 - openevolve.controller - INFO - Saved best program at checkpoint 1 with metrics: combined_score=-260.0000, score=-260.0000, makespan=260.0000, valid=1.0000
+2026-05-09 10:48:11,369 - openevolve.controller - INFO - Saved checkpoint at iteration 1 to /home/ubuntu/oe_outputs/run1/checkpoints/checkpoint_1
+2026-05-09 10:48:22,027 - httpx - INFO - HTTP Request: POST https://api.swissai.cscs.ch/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-09 10:54:54,083 - openevolve.evaluator - INFO - Evaluated program da80271e-2afa-4510-a108-c95d2383de82 in 392.05s: combined_score=-254.0000, score=-254.0000, makespan=254.0000, valid=1.0000
+2026-05-09 10:54:54,087 - openevolve.llm.ensemble - INFO - Sampled model: meta-llama/Llama-3.3-70B-Instruct
+2026-05-09 10:54:54,094 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 9, 'diversity': 0}
+2026-05-09 10:54:54,094 - openevolve.database - INFO - New best program da80271e-2afa-4510-a108-c95d2383de82 replaces fd66277c-277e-497b-8db8-8559b9697885 (combined_score: -260.0000 → -254.0000, +6.0000)
+2026-05-09 10:54:54,095 - openevolve.process_parallel - INFO - Iteration 2: Program da80271e-2afa-4510-a108-c95d2383de82 (parent: 6417d2c8-8901-42ae-b459-24f2a72f2cfa) completed in 402.73s
+2026-05-09 10:54:54,095 - openevolve.process_parallel - INFO - Metrics: combined_score=-254.0000, score=-254.0000, makespan=254.0000, valid=1.0000
+2026-05-09 10:54:54,095 - openevolve.process_parallel - INFO - 🌟 New best solution found at iteration 2: da80271e-2afa-4510-a108-c95d2383de82
+2026-05-09 10:54:54,095 - openevolve.process_parallel - INFO - Checkpoint interval reached at iteration 2
+2026-05-09 10:54:54,096 - openevolve.database - INFO - Island Status:
+2026-05-09 10:54:54,096 - openevolve.database - INFO -  * Island 0: 3 programs, best=-254.0000, avg=-3504.6667, diversity=337.67, gen=2 (best: da80271e-2afa-4510-a108-c95d2383de82)
+2026-05-09 10:54:54,096 - openevolve.database - INFO -    Island 1: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-05-09 10:54:54,096 - openevolve.database - INFO -    Island 2: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-05-09 10:54:54,098 - openevolve.database - INFO - Saved database with 3 programs to /home/ubuntu/oe_outputs/run1/checkpoints/checkpoint_2
+2026-05-09 10:54:54,099 - openevolve.controller - INFO - Saved best program at checkpoint 2 with metrics: combined_score=-254.0000, score=-254.0000, makespan=254.0000, valid=1.0000
+2026-05-09 10:54:54,099 - openevolve.controller - INFO - Saved checkpoint at iteration 2 to /home/ubuntu/oe_outputs/run1/checkpoints/checkpoint_2
+2026-05-09 10:55:09,675 - httpx - INFO - HTTP Request: POST https://api.swissai.cscs.ch/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-09 11:01:22,081 - openevolve.evaluator - INFO - Evaluated program cda7e6eb-34f2-44d6-8c3e-f0d2dde42722 in 372.40s: combined_score=-233.0000, score=-233.0000, makespan=233.0000, valid=1.0000
+2026-05-09 11:01:22,086 - openevolve.llm.ensemble - INFO - Sampled model: meta-llama/Llama-3.3-70B-Instruct
+2026-05-09 11:01:22,088 - openevolve.database - INFO - Island 0 MAP-Elites cell improved: {'complexity': 9, 'diversity': 5} (fitness: -260.000 -> -233.000)
+2026-05-09 11:01:22,088 - openevolve.database - INFO - New best program cda7e6eb-34f2-44d6-8c3e-f0d2dde42722 replaces da80271e-2afa-4510-a108-c95d2383de82 (combined_score: -254.0000 → -233.0000, +21.0000)
+2026-05-09 11:01:22,088 - openevolve.process_parallel - INFO - Iteration 3: Program cda7e6eb-34f2-44d6-8c3e-f0d2dde42722 (parent: 6417d2c8-8901-42ae-b459-24f2a72f2cfa) completed in 388.00s
+2026-05-09 11:01:22,089 - openevolve.process_parallel - INFO - Metrics: combined_score=-233.0000, score=-233.0000, makespan=233.0000, valid=1.0000
+2026-05-09 11:01:22,089 - openevolve.process_parallel - INFO - 🌟 New best solution found at iteration 3: cda7e6eb-34f2-44d6-8c3e-f0d2dde42722
+2026-05-09 11:01:22,089 - openevolve.process_parallel - INFO - Checkpoint interval reached at iteration 3
+2026-05-09 11:01:22,090 - openevolve.database - INFO - Island Status:
+2026-05-09 11:01:22,090 - openevolve.database - INFO -  * Island 0: 3 programs, best=-233.0000, avg=-3495.6667, diversity=487.93, gen=3 (best: cda7e6eb-34f2-44d6-8c3e-f0d2dde42722)
+2026-05-09 11:01:22,090 - openevolve.database - INFO -    Island 1: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-05-09 11:01:22,090 - openevolve.database - INFO -    Island 2: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-05-09 11:01:22,093 - openevolve.database - INFO - Saved database with 4 programs to /home/ubuntu/oe_outputs/run1/checkpoints/checkpoint_3
+2026-05-09 11:01:22,094 - openevolve.controller - INFO - Saved best program at checkpoint 3 with metrics: combined_score=-233.0000, score=-233.0000, makespan=233.0000, valid=1.0000
+2026-05-09 11:01:22,094 - openevolve.controller - INFO - Saved checkpoint at iteration 3 to /home/ubuntu/oe_outputs/run1/checkpoints/checkpoint_3
+2026-05-09 11:01:33,641 - httpx - INFO - HTTP Request: POST https://api.swissai.cscs.ch/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-09 11:07:52,055 - openevolve.evaluator - INFO - Evaluated program cba7d64d-3be4-46e6-a445-d6a2cf54f993 in 378.41s: combined_score=-240.0000, score=-240.0000, makespan=240.0000, valid=1.0000
+2026-05-09 11:07:52,060 - openevolve.llm.ensemble - INFO - Sampled model: meta-llama/Llama-3.3-70B-Instruct
+2026-05-09 11:07:52,065 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 8, 'diversity': 0}
+2026-05-09 11:07:52,066 - openevolve.process_parallel - INFO - Iteration 4: Program cba7d64d-3be4-46e6-a445-d6a2cf54f993 (parent: 6417d2c8-8901-42ae-b459-24f2a72f2cfa) completed in 389.97s
+2026-05-09 11:07:52,066 - openevolve.process_parallel - INFO - Metrics: combined_score=-240.0000, score=-240.0000, makespan=240.0000, valid=1.0000
+2026-05-09 11:07:52,066 - openevolve.process_parallel - INFO - Checkpoint interval reached at iteration 4
+2026-05-09 11:07:52,067 - openevolve.database - INFO - Island Status:
+2026-05-09 11:07:52,067 - openevolve.database - INFO -  * Island 0: 4 programs, best=-233.0000, avg=-2681.7500, diversity=396.83, gen=4 (best: cda7e6eb-34f2-44d6-8c3e-f0d2dde42722)
+2026-05-09 11:07:52,067 - openevolve.database - INFO -    Island 1: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-05-09 11:07:52,067 - openevolve.database - INFO -    Island 2: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-05-09 11:07:52,071 - openevolve.database - INFO - Saved database with 5 programs to /home/ubuntu/oe_outputs/run1/checkpoints/checkpoint_4
+2026-05-09 11:07:52,071 - openevolve.controller - INFO - Saved best program at checkpoint 4 with metrics: combined_score=-233.0000, score=-233.0000, makespan=233.0000, valid=1.0000
+2026-05-09 11:07:52,071 - openevolve.controller - INFO - Saved checkpoint at iteration 4 to /home/ubuntu/oe_outputs/run1/checkpoints/checkpoint_4
+2026-05-09 11:08:06,714 - httpx - INFO - HTTP Request: POST https://api.swissai.cscs.ch/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-09 11:14:29,965 - openevolve.evaluator - INFO - Evaluated program 49a0ed5f-e6da-414e-8513-5e96202a439c in 383.25s: combined_score=-247.0000, score=-247.0000, makespan=247.0000, valid=1.0000
+2026-05-09 11:14:29,969 - openevolve.llm.ensemble - INFO - Sampled model: meta-llama/Llama-3.3-70B-Instruct
+2026-05-09 11:14:29,970 - openevolve.process_parallel - INFO - Iteration 5: Program 49a0ed5f-e6da-414e-8513-5e96202a439c (parent: da80271e-2afa-4510-a108-c95d2383de82) completed in 397.91s
+2026-05-09 11:14:29,970 - openevolve.process_parallel - INFO - Metrics: combined_score=-247.0000, score=-247.0000, makespan=247.0000, valid=1.0000
+2026-05-09 11:14:29,970 - openevolve.process_parallel - INFO - Checkpoint interval reached at iteration 5
+2026-05-09 11:14:29,971 - openevolve.database - INFO - Island Status:
+2026-05-09 11:14:29,971 - openevolve.database - INFO -  * Island 0: 5 programs, best=-233.0000, avg=-2194.8000, diversity=388.05, gen=5 (best: cda7e6eb-34f2-44d6-8c3e-f0d2dde42722)
+2026-05-09 11:14:29,972 - openevolve.database - INFO -    Island 1: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-05-09 11:14:29,972 - openevolve.database - INFO -    Island 2: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-05-09 11:14:29,976 - openevolve.database - INFO - Saved database with 6 programs to /home/ubuntu/oe_outputs/run1/checkpoints/checkpoint_5
+2026-05-09 11:14:29,977 - openevolve.controller - INFO - Saved best program at checkpoint 5 with metrics: combined_score=-233.0000, score=-233.0000, makespan=233.0000, valid=1.0000
+2026-05-09 11:14:29,977 - openevolve.controller - INFO - Saved checkpoint at iteration 5 to /home/ubuntu/oe_outputs/run1/checkpoints/checkpoint_5
+2026-05-09 11:14:43,828 - httpx - INFO - HTTP Request: POST https://api.swissai.cscs.ch/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-09 11:23:34,155 - openevolve.evaluator - INFO - Evaluated program 0150aca1-de62-4173-a203-9236f943208b in 530.32s: combined_score=-10000.0000, score=-10000.0000, makespan=9999.0000, valid=0.0000
+2026-05-09 11:23:34,159 - openevolve.llm.ensemble - INFO - Sampled model: meta-llama/Llama-3.3-70B-Instruct
+2026-05-09 11:23:34,165 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 6, 'diversity': 0}
+2026-05-09 11:23:34,166 - openevolve.process_parallel - INFO - Iteration 6: Program 0150aca1-de62-4173-a203-9236f943208b (parent: da80271e-2afa-4510-a108-c95d2383de82) completed in 544.19s
+2026-05-09 11:23:34,166 - openevolve.process_parallel - INFO - Metrics: combined_score=-10000.0000, score=-10000.0000, makespan=9999.0000, valid=0.0000
+2026-05-09 11:23:34,167 - openevolve.process_parallel - INFO - Checkpoint interval reached at iteration 6
+2026-05-09 11:23:34,168 - openevolve.database - INFO - Island Status:
+2026-05-09 11:23:34,169 - openevolve.database - INFO -  * Island 0: 6 programs, best=-233.0000, avg=-3495.6667, diversity=277.28, gen=6 (best: cda7e6eb-34f2-44d6-8c3e-f0d2dde42722)
+2026-05-09 11:23:34,169 - openevolve.database - INFO -    Island 1: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-05-09 11:23:34,169 - openevolve.database - INFO -    Island 2: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-05-09 11:23:34,173 - openevolve.database - INFO - Saved database with 7 programs to /home/ubuntu/oe_outputs/run1/checkpoints/checkpoint_6
+2026-05-09 11:23:34,174 - openevolve.controller - INFO - Saved best program at checkpoint 6 with metrics: combined_score=-233.0000, score=-233.0000, makespan=233.0000, valid=1.0000
+2026-05-09 11:23:34,174 - openevolve.controller - INFO - Saved checkpoint at iteration 6 to /home/ubuntu/oe_outputs/run1/checkpoints/checkpoint_6
+2026-05-09 11:23:48,636 - httpx - INFO - HTTP Request: POST https://api.swissai.cscs.ch/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-09 11:29:59,167 - openevolve.evaluator - INFO - Evaluated program acc0a82a-ee06-497e-b84e-9105055cef72 in 370.53s: combined_score=-232.0000, score=-232.0000, makespan=232.0000, valid=1.0000
+2026-05-09 11:29:59,174 - openevolve.llm.ensemble - INFO - Sampled model: meta-llama/Llama-3.3-70B-Instruct
+2026-05-09 11:29:59,179 - openevolve.database - INFO - Island 0 MAP-Elites cell improved: {'complexity': 9, 'diversity': 0} (fitness: -254.000 -> -232.000)
+2026-05-09 11:29:59,179 - openevolve.database - INFO - New best program acc0a82a-ee06-497e-b84e-9105055cef72 replaces cda7e6eb-34f2-44d6-8c3e-f0d2dde42722 (combined_score: -233.0000 → -232.0000, +1.0000)
+2026-05-09 11:29:59,180 - openevolve.process_parallel - INFO - Iteration 7: Program acc0a82a-ee06-497e-b84e-9105055cef72 (parent: da80271e-2afa-4510-a108-c95d2383de82) completed in 385.01s
+2026-05-09 11:29:59,180 - openevolve.process_parallel - INFO - Metrics: combined_score=-232.0000, score=-232.0000, makespan=232.0000, valid=1.0000
+2026-05-09 11:29:59,180 - openevolve.process_parallel - INFO - 🌟 New best solution found at iteration 7: acc0a82a-ee06-497e-b84e-9105055cef72
+2026-05-09 11:29:59,180 - openevolve.process_parallel - INFO - Checkpoint interval reached at iteration 7
+2026-05-09 11:29:59,182 - openevolve.database - INFO - Island Status:
+2026-05-09 11:29:59,182 - openevolve.database - INFO -  * Island 0: 6 programs, best=-232.0000, avg=-3492.0000, diversity=285.90, gen=7 (best: acc0a82a-ee06-497e-b84e-9105055cef72)
+2026-05-09 11:29:59,182 - openevolve.database - INFO -    Island 1: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-05-09 11:29:59,182 - openevolve.database - INFO -    Island 2: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-05-09 11:29:59,194 - openevolve.database - INFO - Saved database with 8 programs to /home/ubuntu/oe_outputs/run1/checkpoints/checkpoint_7
+2026-05-09 11:29:59,197 - openevolve.controller - INFO - Saved best program at checkpoint 7 with metrics: combined_score=-232.0000, score=-232.0000, makespan=232.0000, valid=1.0000
+2026-05-09 11:29:59,198 - openevolve.controller - INFO - Saved checkpoint at iteration 7 to /home/ubuntu/oe_outputs/run1/checkpoints/checkpoint_7
+2026-05-09 11:30:14,052 - httpx - INFO - HTTP Request: POST https://api.swissai.cscs.ch/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-09 11:36:23,968 - openevolve.evaluator - INFO - Evaluated program 1eab15d6-c9de-431f-b447-8470c967d04b in 369.91s: combined_score=-233.0000, score=-233.0000, makespan=233.0000, valid=1.0000
+2026-05-09 11:36:23,972 - openevolve.llm.ensemble - INFO - Sampled model: meta-llama/Llama-3.3-70B-Instruct
+2026-05-09 11:36:23,977 - openevolve.process_parallel - INFO - Iteration 8: Program 1eab15d6-c9de-431f-b447-8470c967d04b (parent: da80271e-2afa-4510-a108-c95d2383de82) completed in 384.80s
+2026-05-09 11:36:23,978 - openevolve.process_parallel - INFO - Metrics: combined_score=-233.0000, score=-233.0000, makespan=233.0000, valid=1.0000
+2026-05-09 11:36:23,978 - openevolve.process_parallel - INFO - Checkpoint interval reached at iteration 8
+2026-05-09 11:36:23,980 - openevolve.database - INFO - Island Status:
+2026-05-09 11:36:23,981 - openevolve.database - INFO -  * Island 0: 7 programs, best=-232.0000, avg=-3026.4286, diversity=290.38, gen=8 (best: acc0a82a-ee06-497e-b84e-9105055cef72)
+2026-05-09 11:36:23,981 - openevolve.database - INFO -    Island 1: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-05-09 11:36:23,981 - openevolve.database - INFO -    Island 2: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-05-09 11:36:23,988 - openevolve.database - INFO - Saved database with 9 programs to /home/ubuntu/oe_outputs/run1/checkpoints/checkpoint_8
+2026-05-09 11:36:23,988 - openevolve.controller - INFO - Saved best program at checkpoint 8 with metrics: combined_score=-232.0000, score=-232.0000, makespan=232.0000, valid=1.0000
+2026-05-09 11:36:23,988 - openevolve.controller - INFO - Saved checkpoint at iteration 8 to /home/ubuntu/oe_outputs/run1/checkpoints/checkpoint_8
+2026-05-09 11:36:39,129 - httpx - INFO - HTTP Request: POST https://api.swissai.cscs.ch/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-09 11:43:08,208 - openevolve.evaluator - INFO - Evaluated program 2c70a9dd-ff1c-4c2b-b2ec-fcb4369e5fe2 in 389.07s: combined_score=-251.0000, score=-251.0000, makespan=251.0000, valid=1.0000
+2026-05-09 11:43:08,212 - openevolve.llm.ensemble - INFO - Sampled model: meta-llama/Llama-3.3-70B-Instruct
+2026-05-09 11:43:08,214 - openevolve.database - INFO - New MAP-Elites cell occupied in island 0: {'complexity': 7, 'diversity': 0}
+2026-05-09 11:43:08,215 - openevolve.process_parallel - INFO - Iteration 9: Program 2c70a9dd-ff1c-4c2b-b2ec-fcb4369e5fe2 (parent: 49a0ed5f-e6da-414e-8513-5e96202a439c) completed in 404.24s
+2026-05-09 11:43:08,215 - openevolve.process_parallel - INFO - Metrics: combined_score=-251.0000, score=-251.0000, makespan=251.0000, valid=1.0000
+2026-05-09 11:43:08,216 - openevolve.process_parallel - INFO - Checkpoint interval reached at iteration 9
+2026-05-09 11:43:08,217 - openevolve.database - INFO - Island Status:
+2026-05-09 11:43:08,218 - openevolve.database - INFO -  * Island 0: 8 programs, best=-232.0000, avg=-2679.5000, diversity=169.23, gen=9 (best: acc0a82a-ee06-497e-b84e-9105055cef72)
+2026-05-09 11:43:08,218 - openevolve.database - INFO -    Island 1: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-05-09 11:43:08,218 - openevolve.database - INFO -    Island 2: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-05-09 11:43:08,225 - openevolve.database - INFO - Saved database with 10 programs to /home/ubuntu/oe_outputs/run1/checkpoints/checkpoint_9
+2026-05-09 11:43:08,225 - openevolve.controller - INFO - Saved best program at checkpoint 9 with metrics: combined_score=-232.0000, score=-232.0000, makespan=232.0000, valid=1.0000
+2026-05-09 11:43:08,225 - openevolve.controller - INFO - Saved checkpoint at iteration 9 to /home/ubuntu/oe_outputs/run1/checkpoints/checkpoint_9
+2026-05-09 11:43:21,699 - httpx - INFO - HTTP Request: POST https://api.swissai.cscs.ch/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-09 11:49:15,865 - openevolve.evaluator - INFO - Evaluated program f6b30fff-57e1-4793-a89f-2a6323a157b3 in 354.16s: combined_score=-219.0000, score=-219.0000, makespan=219.0000, valid=1.0000
+2026-05-09 11:49:15,869 - openevolve.llm.ensemble - INFO - Sampled model: meta-llama/Llama-3.3-70B-Instruct
+2026-05-09 11:49:15,875 - openevolve.database - INFO - Island 0 MAP-Elites cell improved: {'complexity': 6, 'diversity': 0} (fitness: -10000.000 -> -219.000)
+2026-05-09 11:49:15,875 - openevolve.database - INFO - New best program f6b30fff-57e1-4793-a89f-2a6323a157b3 replaces acc0a82a-ee06-497e-b84e-9105055cef72 (combined_score: -232.0000 → -219.0000, +13.0000)
+2026-05-09 11:49:15,876 - openevolve.process_parallel - INFO - Iteration 10: Program f6b30fff-57e1-4793-a89f-2a6323a157b3 (parent: 0150aca1-de62-4173-a203-9236f943208b) completed in 367.65s
+2026-05-09 11:49:15,876 - openevolve.process_parallel - INFO - Metrics: combined_score=-219.0000, score=-219.0000, makespan=219.0000, valid=1.0000
+2026-05-09 11:49:15,876 - openevolve.process_parallel - INFO - 🌟 New best solution found at iteration 10: f6b30fff-57e1-4793-a89f-2a6323a157b3
+2026-05-09 11:49:15,876 - openevolve.process_parallel - INFO - Checkpoint interval reached at iteration 10
+2026-05-09 11:49:15,877 - openevolve.database - INFO - Island Status:
+2026-05-09 11:49:15,878 - openevolve.database - INFO -  * Island 0: 8 programs, best=-219.0000, avg=-1456.8750, diversity=258.73, gen=10 (best: f6b30fff-57e1-4793-a89f-2a6323a157b3)
+2026-05-09 11:49:15,878 - openevolve.database - INFO -    Island 1: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-05-09 11:49:15,878 - openevolve.database - INFO -    Island 2: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-05-09 11:49:15,884 - openevolve.database - INFO - Saved database with 11 programs to /home/ubuntu/oe_outputs/run1/checkpoints/checkpoint_10
+2026-05-09 11:49:15,885 - openevolve.controller - INFO - Saved best program at checkpoint 10 with metrics: combined_score=-219.0000, score=-219.0000, makespan=219.0000, valid=1.0000
+2026-05-09 11:49:15,885 - openevolve.controller - INFO - Saved checkpoint at iteration 10 to /home/ubuntu/oe_outputs/run1/checkpoints/checkpoint_10
+2026-05-09 11:49:31,707 - httpx - INFO - HTTP Request: POST https://api.swissai.cscs.ch/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-09 11:58:19,572 - openevolve.evaluator - INFO - Evaluated program 458bb57d-c04d-4b3e-b758-80928430bc18 in 527.86s: combined_score=-10000.0000, score=-10000.0000, makespan=9999.0000, valid=0.0000
+2026-05-09 11:58:19,578 - openevolve.llm.ensemble - INFO - Sampled model: meta-llama/Llama-3.3-70B-Instruct
+2026-05-09 11:58:19,581 - openevolve.process_parallel - INFO - Iteration 11: Program 458bb57d-c04d-4b3e-b758-80928430bc18 (parent: 49a0ed5f-e6da-414e-8513-5e96202a439c) completed in 543.71s
+2026-05-09 11:58:19,582 - openevolve.process_parallel - INFO - Metrics: combined_score=-10000.0000, score=-10000.0000, makespan=9999.0000, valid=0.0000
+2026-05-09 11:58:19,582 - openevolve.process_parallel - INFO - Checkpoint interval reached at iteration 11
+2026-05-09 11:58:19,583 - openevolve.database - INFO - Island Status:
+2026-05-09 11:58:19,583 - openevolve.database - INFO -  * Island 0: 9 programs, best=-219.0000, avg=-2406.1111, diversity=182.82, gen=11 (best: f6b30fff-57e1-4793-a89f-2a6323a157b3)
+2026-05-09 11:58:19,584 - openevolve.database - INFO -    Island 1: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-05-09 11:58:19,584 - openevolve.database - INFO -    Island 2: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-05-09 11:58:19,596 - openevolve.database - INFO - Saved database with 12 programs to /home/ubuntu/oe_outputs/run1/checkpoints/checkpoint_11
+2026-05-09 11:58:19,597 - openevolve.controller - INFO - Saved best program at checkpoint 11 with metrics: combined_score=-219.0000, score=-219.0000, makespan=219.0000, valid=1.0000
+2026-05-09 11:58:19,597 - openevolve.controller - INFO - Saved checkpoint at iteration 11 to /home/ubuntu/oe_outputs/run1/checkpoints/checkpoint_11
+2026-05-09 11:58:36,747 - httpx - INFO - HTTP Request: POST https://api.swissai.cscs.ch/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-09 11:59:37,788 - openevolve.evaluator - INFO - Evaluated program 5ce2d4e2-6927-468b-be61-44bf2720c4b0 in 61.04s: combined_score=-10000.0000, score=-10000.0000, makespan=9999.0000, valid=0.0000
+2026-05-09 11:59:37,793 - openevolve.llm.ensemble - INFO - Sampled model: meta-llama/Llama-3.3-70B-Instruct
+2026-05-09 11:59:37,795 - openevolve.process_parallel - INFO - Iteration 12: Program 5ce2d4e2-6927-468b-be61-44bf2720c4b0 (parent: 1eab15d6-c9de-431f-b447-8470c967d04b) completed in 78.21s
+2026-05-09 11:59:37,795 - openevolve.process_parallel - INFO - Metrics: combined_score=-10000.0000, score=-10000.0000, makespan=9999.0000, valid=0.0000
+2026-05-09 11:59:37,796 - openevolve.process_parallel - INFO - Checkpoint interval reached at iteration 12
+2026-05-09 11:59:37,797 - openevolve.database - INFO - Island Status:
+2026-05-09 11:59:37,798 - openevolve.database - INFO -  * Island 0: 10 programs, best=-219.0000, avg=-3165.5000, diversity=98.58, gen=12 (best: f6b30fff-57e1-4793-a89f-2a6323a157b3)
+2026-05-09 11:59:37,799 - openevolve.database - INFO -    Island 1: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-05-09 11:59:37,799 - openevolve.database - INFO -    Island 2: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-05-09 11:59:37,807 - openevolve.database - INFO - Saved database with 13 programs to /home/ubuntu/oe_outputs/run1/checkpoints/checkpoint_12
+2026-05-09 11:59:37,808 - openevolve.controller - INFO - Saved best program at checkpoint 12 with metrics: combined_score=-219.0000, score=-219.0000, makespan=219.0000, valid=1.0000
+2026-05-09 11:59:37,809 - openevolve.controller - INFO - Saved checkpoint at iteration 12 to /home/ubuntu/oe_outputs/run1/checkpoints/checkpoint_12
+2026-05-09 11:59:54,966 - httpx - INFO - HTTP Request: POST https://api.swissai.cscs.ch/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-09 12:08:43,988 - openevolve.evaluator - INFO - Evaluated program b31def5c-c2da-4de1-9c58-c5bc0ce7fe58 in 529.02s: combined_score=-10000.0000, score=-10000.0000, makespan=9999.0000, valid=0.0000
+2026-05-09 12:08:43,993 - openevolve.llm.ensemble - INFO - Sampled model: meta-llama/Llama-3.3-70B-Instruct
+2026-05-09 12:08:43,998 - openevolve.process_parallel - INFO - Iteration 13: Program b31def5c-c2da-4de1-9c58-c5bc0ce7fe58 (parent: acc0a82a-ee06-497e-b84e-9105055cef72) completed in 546.20s
+2026-05-09 12:08:43,999 - openevolve.process_parallel - INFO - Metrics: combined_score=-10000.0000, score=-10000.0000, makespan=9999.0000, valid=0.0000
+2026-05-09 12:08:43,999 - openevolve.process_parallel - INFO - Checkpoint interval reached at iteration 13
+2026-05-09 12:08:44,001 - openevolve.database - INFO - Island Status:
+2026-05-09 12:08:44,002 - openevolve.database - INFO -  * Island 0: 11 programs, best=-219.0000, avg=-3786.8182, diversity=98.58, gen=13 (best: f6b30fff-57e1-4793-a89f-2a6323a157b3)
+2026-05-09 12:08:44,002 - openevolve.database - INFO -    Island 1: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-05-09 12:08:44,002 - openevolve.database - INFO -    Island 2: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-05-09 12:08:44,013 - openevolve.database - INFO - Saved database with 14 programs to /home/ubuntu/oe_outputs/run1/checkpoints/checkpoint_13
+2026-05-09 12:08:44,013 - openevolve.controller - INFO - Saved best program at checkpoint 13 with metrics: combined_score=-219.0000, score=-219.0000, makespan=219.0000, valid=1.0000
+2026-05-09 12:08:44,013 - openevolve.controller - INFO - Saved checkpoint at iteration 13 to /home/ubuntu/oe_outputs/run1/checkpoints/checkpoint_13
+2026-05-09 12:08:55,220 - httpx - INFO - HTTP Request: POST https://api.swissai.cscs.ch/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-09 12:17:44,466 - openevolve.evaluator - INFO - Evaluated program e46e1b20-286f-4076-8693-4acdcb907ce0 in 529.24s: combined_score=-10000.0000, score=-10000.0000, makespan=9999.0000, valid=0.0000
+2026-05-09 12:17:44,471 - openevolve.process_parallel - INFO - Iteration 14: Program e46e1b20-286f-4076-8693-4acdcb907ce0 (parent: f6b30fff-57e1-4793-a89f-2a6323a157b3) completed in 540.48s
+2026-05-09 12:17:44,472 - openevolve.process_parallel - INFO - Metrics: combined_score=-10000.0000, score=-10000.0000, makespan=9999.0000, valid=0.0000
+2026-05-09 12:17:44,472 - openevolve.process_parallel - INFO - Checkpoint interval reached at iteration 14
+2026-05-09 12:17:44,475 - openevolve.llm.ensemble - INFO - Sampled model: meta-llama/Llama-3.3-70B-Instruct
+2026-05-09 12:17:44,476 - openevolve.database - INFO - Island Status:
+2026-05-09 12:17:44,477 - openevolve.database - INFO -  * Island 0: 12 programs, best=-219.0000, avg=-4304.5833, diversity=98.58, gen=14 (best: f6b30fff-57e1-4793-a89f-2a6323a157b3)
+2026-05-09 12:17:44,478 - openevolve.database - INFO -    Island 1: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-05-09 12:17:44,481 - openevolve.database - INFO -    Island 2: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-05-09 12:17:44,502 - openevolve.database - INFO - Saved database with 15 programs to /home/ubuntu/oe_outputs/run1/checkpoints/checkpoint_14
+2026-05-09 12:17:44,503 - openevolve.controller - INFO - Saved best program at checkpoint 14 with metrics: combined_score=-219.0000, score=-219.0000, makespan=219.0000, valid=1.0000
+2026-05-09 12:17:44,503 - openevolve.controller - INFO - Saved checkpoint at iteration 14 to /home/ubuntu/oe_outputs/run1/checkpoints/checkpoint_14
+2026-05-09 12:18:00,188 - httpx - INFO - HTTP Request: POST https://api.swissai.cscs.ch/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-09 12:26:37,532 - openevolve.evaluator - INFO - Evaluated program 8fdb59d0-b00d-494e-a86d-26c47318a2df in 517.34s: combined_score=-383.0000, score=-383.0000, makespan=383.0000, valid=1.0000
+2026-05-09 12:26:37,537 - openevolve.llm.ensemble - INFO - Sampled model: meta-llama/Llama-3.3-70B-Instruct
+2026-05-09 12:26:37,551 - openevolve.process_parallel - INFO - Iteration 15: Program 8fdb59d0-b00d-494e-a86d-26c47318a2df (parent: 6417d2c8-8901-42ae-b459-24f2a72f2cfa) completed in 533.06s
+2026-05-09 12:26:37,552 - openevolve.process_parallel - INFO - Metrics: combined_score=-383.0000, score=-383.0000, makespan=383.0000, valid=1.0000
+2026-05-09 12:26:37,553 - openevolve.process_parallel - INFO - Checkpoint interval reached at iteration 15
+2026-05-09 12:26:37,555 - openevolve.database - INFO - Island Status:
+2026-05-09 12:26:37,556 - openevolve.database - INFO -  * Island 0: 13 programs, best=-219.0000, avg=-4002.9231, diversity=98.58, gen=15 (best: f6b30fff-57e1-4793-a89f-2a6323a157b3)
+2026-05-09 12:26:37,556 - openevolve.database - INFO -    Island 1: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-05-09 12:26:37,556 - openevolve.database - INFO -    Island 2: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-05-09 12:26:37,569 - openevolve.database - INFO - Saved database with 16 programs to /home/ubuntu/oe_outputs/run1/checkpoints/checkpoint_15
+2026-05-09 12:26:37,570 - openevolve.controller - INFO - Saved best program at checkpoint 15 with metrics: combined_score=-219.0000, score=-219.0000, makespan=219.0000, valid=1.0000
+2026-05-09 12:26:37,571 - openevolve.controller - INFO - Saved checkpoint at iteration 15 to /home/ubuntu/oe_outputs/run1/checkpoints/checkpoint_15
+2026-05-09 12:26:49,699 - httpx - INFO - HTTP Request: POST https://api.swissai.cscs.ch/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-09 12:33:43,754 - openevolve.evaluator - INFO - Evaluated program 9eae7887-d5bd-412b-a744-525f933da51f in 414.05s: combined_score=-277.0000, score=-277.0000, makespan=277.0000, valid=1.0000
+2026-05-09 12:33:43,759 - openevolve.llm.ensemble - INFO - Sampled model: meta-llama/Llama-3.3-70B-Instruct
+2026-05-09 12:33:43,766 - openevolve.process_parallel - INFO - Iteration 16: Program 9eae7887-d5bd-412b-a744-525f933da51f (parent: 5ce2d4e2-6927-468b-be61-44bf2720c4b0) completed in 426.22s
+2026-05-09 12:33:43,766 - openevolve.process_parallel - INFO - Metrics: combined_score=-277.0000, score=-277.0000, makespan=277.0000, valid=1.0000
+2026-05-09 12:33:43,767 - openevolve.process_parallel - INFO - Checkpoint interval reached at iteration 16
+2026-05-09 12:33:43,768 - openevolve.database - INFO - Island Status:
+2026-05-09 12:33:43,768 - openevolve.database - INFO -  * Island 0: 14 programs, best=-219.0000, avg=-3736.7857, diversity=98.58, gen=16 (best: f6b30fff-57e1-4793-a89f-2a6323a157b3)
+2026-05-09 12:33:43,768 - openevolve.database - INFO -    Island 1: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-05-09 12:33:43,768 - openevolve.database - INFO -    Island 2: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-05-09 12:33:43,778 - openevolve.database - INFO - Saved database with 17 programs to /home/ubuntu/oe_outputs/run1/checkpoints/checkpoint_16
+2026-05-09 12:33:43,779 - openevolve.controller - INFO - Saved best program at checkpoint 16 with metrics: combined_score=-219.0000, score=-219.0000, makespan=219.0000, valid=1.0000
+2026-05-09 12:33:43,779 - openevolve.controller - INFO - Saved checkpoint at iteration 16 to /home/ubuntu/oe_outputs/run1/checkpoints/checkpoint_16
+2026-05-09 12:33:57,085 - httpx - INFO - HTTP Request: POST https://api.swissai.cscs.ch/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-09 12:39:53,782 - openevolve.evaluator - INFO - Evaluated program 22f0f7c2-aa3a-4997-8feb-1e9d562f146b in 356.69s: combined_score=-218.0000, score=-218.0000, makespan=218.0000, valid=1.0000
+2026-05-09 12:39:53,786 - openevolve.llm.ensemble - INFO - Sampled model: meta-llama/Llama-3.3-70B-Instruct
+2026-05-09 12:39:53,791 - openevolve.database - INFO - Island 0 MAP-Elites cell improved: {'complexity': 6, 'diversity': 0} (fitness: -219.000 -> -218.000)
+2026-05-09 12:39:53,791 - openevolve.database - INFO - New best program 22f0f7c2-aa3a-4997-8feb-1e9d562f146b replaces f6b30fff-57e1-4793-a89f-2a6323a157b3 (combined_score: -219.0000 → -218.0000, +1.0000)
+2026-05-09 12:39:53,792 - openevolve.process_parallel - INFO - Iteration 17: Program 22f0f7c2-aa3a-4997-8feb-1e9d562f146b (parent: cda7e6eb-34f2-44d6-8c3e-f0d2dde42722) completed in 370.03s
+2026-05-09 12:39:53,792 - openevolve.process_parallel - INFO - Metrics: combined_score=-218.0000, score=-218.0000, makespan=218.0000, valid=1.0000
+2026-05-09 12:39:53,792 - openevolve.process_parallel - INFO - 🌟 New best solution found at iteration 17: 22f0f7c2-aa3a-4997-8feb-1e9d562f146b
+2026-05-09 12:39:53,792 - openevolve.process_parallel - INFO - Checkpoint interval reached at iteration 17
+2026-05-09 12:39:53,793 - openevolve.database - INFO - Island Status:
+2026-05-09 12:39:53,794 - openevolve.database - INFO -  * Island 0: 14 programs, best=-218.0000, avg=-3736.7143, diversity=91.05, gen=17 (best: 22f0f7c2-aa3a-4997-8feb-1e9d562f146b)
+2026-05-09 12:39:53,794 - openevolve.database - INFO -    Island 1: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-05-09 12:39:53,794 - openevolve.database - INFO -    Island 2: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-05-09 12:39:53,806 - openevolve.database - INFO - Saved database with 18 programs to /home/ubuntu/oe_outputs/run1/checkpoints/checkpoint_17
+2026-05-09 12:39:53,807 - openevolve.controller - INFO - Saved best program at checkpoint 17 with metrics: combined_score=-218.0000, score=-218.0000, makespan=218.0000, valid=1.0000
+2026-05-09 12:39:53,807 - openevolve.controller - INFO - Saved checkpoint at iteration 17 to /home/ubuntu/oe_outputs/run1/checkpoints/checkpoint_17
+2026-05-09 12:40:06,855 - httpx - INFO - HTTP Request: POST https://api.swissai.cscs.ch/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-09 12:48:58,248 - openevolve.evaluator - INFO - Evaluated program 5ba6de22-538d-43c2-8972-c43309aabde8 in 531.39s: combined_score=-10000.0000, score=-10000.0000, makespan=9999.0000, valid=0.0000
+2026-05-09 12:48:58,253 - openevolve.llm.ensemble - INFO - Sampled model: meta-llama/Llama-3.3-70B-Instruct
+2026-05-09 12:48:58,263 - openevolve.process_parallel - INFO - Iteration 18: Program 5ba6de22-538d-43c2-8972-c43309aabde8 (parent: acc0a82a-ee06-497e-b84e-9105055cef72) completed in 544.46s
+2026-05-09 12:48:58,264 - openevolve.process_parallel - INFO - Metrics: combined_score=-10000.0000, score=-10000.0000, makespan=9999.0000, valid=0.0000
+2026-05-09 12:48:58,264 - openevolve.process_parallel - INFO - Checkpoint interval reached at iteration 18
+2026-05-09 12:48:58,265 - openevolve.database - INFO - Island Status:
+2026-05-09 12:48:58,265 - openevolve.database - INFO -  * Island 0: 15 programs, best=-218.0000, avg=-4154.2667, diversity=91.05, gen=18 (best: 22f0f7c2-aa3a-4997-8feb-1e9d562f146b)
+2026-05-09 12:48:58,266 - openevolve.database - INFO -    Island 1: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-05-09 12:48:58,266 - openevolve.database - INFO -    Island 2: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-05-09 12:48:58,285 - openevolve.database - INFO - Saved database with 19 programs to /home/ubuntu/oe_outputs/run1/checkpoints/checkpoint_18
+2026-05-09 12:48:58,286 - openevolve.controller - INFO - Saved best program at checkpoint 18 with metrics: combined_score=-218.0000, score=-218.0000, makespan=218.0000, valid=1.0000
+2026-05-09 12:48:58,286 - openevolve.controller - INFO - Saved checkpoint at iteration 18 to /home/ubuntu/oe_outputs/run1/checkpoints/checkpoint_18
+2026-05-09 12:49:13,705 - httpx - INFO - HTTP Request: POST https://api.swissai.cscs.ch/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-09 12:55:01,107 - openevolve.evaluator - INFO - Evaluated program f34cec48-75e2-4708-b21d-45b5048b257d in 347.40s: combined_score=-207.0000, score=-207.0000, makespan=207.0000, valid=1.0000
+2026-05-09 12:55:01,111 - openevolve.database - INFO - Island 0 MAP-Elites cell improved: {'complexity': 6, 'diversity': 0} (fitness: -218.000 -> -207.000)
+2026-05-09 12:55:01,111 - openevolve.llm.ensemble - INFO - Sampled model: meta-llama/Llama-3.3-70B-Instruct
+2026-05-09 12:55:01,112 - openevolve.database - INFO - New best program f34cec48-75e2-4708-b21d-45b5048b257d replaces 22f0f7c2-aa3a-4997-8feb-1e9d562f146b (combined_score: -218.0000 → -207.0000, +11.0000)
+2026-05-09 12:55:01,112 - openevolve.process_parallel - INFO - Iteration 19: Program f34cec48-75e2-4708-b21d-45b5048b257d (parent: 8fdb59d0-b00d-494e-a86d-26c47318a2df) completed in 362.86s
+2026-05-09 12:55:01,113 - openevolve.process_parallel - INFO - Metrics: combined_score=-207.0000, score=-207.0000, makespan=207.0000, valid=1.0000
+2026-05-09 12:55:01,113 - openevolve.process_parallel - INFO - 🌟 New best solution found at iteration 19: f34cec48-75e2-4708-b21d-45b5048b257d
+2026-05-09 12:55:01,114 - openevolve.process_parallel - INFO - Checkpoint interval reached at iteration 19
+2026-05-09 12:55:01,116 - openevolve.database - INFO - Island Status:
+2026-05-09 12:55:01,116 - openevolve.database - INFO -  * Island 0: 15 programs, best=-207.0000, avg=-4153.5333, diversity=96.15, gen=19 (best: f34cec48-75e2-4708-b21d-45b5048b257d)
+2026-05-09 12:55:01,117 - openevolve.database - INFO -    Island 1: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-05-09 12:55:01,117 - openevolve.database - INFO -    Island 2: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-05-09 12:55:01,128 - openevolve.database - INFO - Saved database with 20 programs to /home/ubuntu/oe_outputs/run1/checkpoints/checkpoint_19
+2026-05-09 12:55:01,128 - openevolve.controller - INFO - Saved best program at checkpoint 19 with metrics: combined_score=-207.0000, score=-207.0000, makespan=207.0000, valid=1.0000
+2026-05-09 12:55:01,128 - openevolve.controller - INFO - Saved checkpoint at iteration 19 to /home/ubuntu/oe_outputs/run1/checkpoints/checkpoint_19
+2026-05-09 12:55:18,182 - httpx - INFO - HTTP Request: POST https://api.swissai.cscs.ch/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-09 12:56:19,001 - openevolve.evaluator - INFO - Evaluated program 791d0afe-5d0e-4157-b43d-59af004b8b1c in 60.81s: combined_score=-10000.0000, score=-10000.0000, makespan=9999.0000, valid=0.0000
+2026-05-09 12:56:19,013 - openevolve.process_parallel - INFO - Iteration 20: Program 791d0afe-5d0e-4157-b43d-59af004b8b1c (parent: 49a0ed5f-e6da-414e-8513-5e96202a439c) completed in 77.89s
+2026-05-09 12:56:19,013 - openevolve.process_parallel - INFO - Metrics: combined_score=-10000.0000, score=-10000.0000, makespan=9999.0000, valid=0.0000
+2026-05-09 12:56:19,013 - openevolve.process_parallel - INFO - Checkpoint interval reached at iteration 20
+2026-05-09 12:56:19,014 - openevolve.database - INFO - Island Status:
+2026-05-09 12:56:19,014 - openevolve.database - INFO -  * Island 0: 16 programs, best=-207.0000, avg=-4518.9375, diversity=96.15, gen=20 (best: f34cec48-75e2-4708-b21d-45b5048b257d)
+2026-05-09 12:56:19,015 - openevolve.database - INFO -    Island 1: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-05-09 12:56:19,015 - openevolve.database - INFO -    Island 2: 0 programs, best=0.0000, avg=0.0000, diversity=0.00, gen=0
+2026-05-09 12:56:19,029 - openevolve.database - INFO - Saved database with 21 programs to /home/ubuntu/oe_outputs/run1/checkpoints/checkpoint_20
+2026-05-09 12:56:19,029 - openevolve.controller - INFO - Saved best program at checkpoint 20 with metrics: combined_score=-207.0000, score=-207.0000, makespan=207.0000, valid=1.0000
+2026-05-09 12:56:19,030 - openevolve.controller - INFO - Saved checkpoint at iteration 20 to /home/ubuntu/oe_outputs/run1/checkpoints/checkpoint_20
+2026-05-09 12:56:19,030 - openevolve.process_parallel - INFO - ✅ Evolution completed - Maximum iterations reached
+2026-05-09 12:56:19,044 - openevolve.database - INFO - Saved database with 21 programs to /home/ubuntu/oe_outputs/run1/checkpoints/checkpoint_20
+2026-05-09 12:56:19,045 - openevolve.controller - INFO - Saved best program at checkpoint 20 with metrics: combined_score=-207.0000, score=-207.0000, makespan=207.0000, valid=1.0000
+2026-05-09 12:56:19,045 - openevolve.controller - INFO - Saved checkpoint at iteration 20 to /home/ubuntu/oe_outputs/run1/checkpoints/checkpoint_20
+2026-05-09 12:56:19,056 - openevolve.process_parallel - INFO - Stopped process pool
+2026-05-09 12:56:19,057 - openevolve.controller - INFO - Using tracked best program: f34cec48-75e2-4708-b21d-45b5048b257d
+2026-05-09 12:56:19,057 - openevolve.controller - INFO - Evolution complete. Best program has metrics: combined_score=-207.0000, score=-207.0000, makespan=207.0000, valid=1.0000
+2026-05-09 12:56:19,058 - openevolve.controller - INFO - Saved best program to /home/ubuntu/oe_outputs/run1/best/best_program.py with program info to /home/ubuntu/oe_outputs/run1/best/best_program_info.json
