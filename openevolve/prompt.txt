@@ -93,7 +93,7 @@ score = −makespan_seconds
 Higher (less negative) is better. Target: score > −190.
 
 ─── BEST KNOWN SCHEDULE (~200s estimated) ───────────────────────────────────────────────
-  node-a [1,2,3,4]: barnes(6T, ~39s) -> freqmine(6T, ~113s) -> blackscholes(4T, ~34s)
+  node-a [1,2,3,4]: barnes(4T, ~39s) -> freqmine(4T, ~113s) -> blackscholes(4T, ~34s)
   node-a [5,6,7]: canneal(3T,~136s) -> radix(2T,20s)
   node-b [0,1,2,3]: streamcluster(4T, ~149s) -> vips(4T, ~44s)
 
