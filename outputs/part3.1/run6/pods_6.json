@@ -36,7 +36,7 @@
                     {
                         "args": [
                             "-c",
-                            "taskset -c 1,2,3,4 ./run -a run -S splash2x -p barnes -i native -n 6"
+                            "taskset -c 1,2,3,4 ./run -a run -S splash2x -p barnes -i native -n 4"
                         ],
                         "command": [
                             "/bin/sh"
@@ -666,7 +666,7 @@
                     {
                         "args": [
                             "-c",
-                            "taskset -c 1,2,3,4 ./run -a run -S parsec -p freqmine -i native -n 6"
+                            "taskset -c 1,2,3,4 ./run -a run -S parsec -p freqmine -i native -n 4"
                         ],
                         "command": [
                             "/bin/sh"
