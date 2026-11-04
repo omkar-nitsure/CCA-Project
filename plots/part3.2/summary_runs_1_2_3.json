@@ -1,0 +1,157 @@
+{
+  "selected_runs": [
+    1,
+    2,
+    3
+  ],
+  "summary": {
+    "jobs": [
+      {
+        "job": "barnes",
+        "mean_seconds": 40.333333333333336,
+        "std_seconds": 1.247219128924647,
+        "runs": [
+          39.0,
+          40.0,
+          42.0
+        ]
+      },
+      {
+        "job": "blackscholes",
+        "mean_seconds": 34.0,
+        "std_seconds": 1.4142135623730951,
+        "runs": [
+          33.0,
+          33.0,
+          36.0
+        ]
+      },
+      {
+        "job": "canneal",
+        "mean_seconds": 148.66666666666666,
+        "std_seconds": 17.93197020841702,
+        "runs": [
+          135.0,
+          137.0,
+          174.0
+        ]
+      },
+      {
+        "job": "freqmine",
+        "mean_seconds": 112.66666666666667,
+        "std_seconds": 1.699673171197595,
+        "runs": [
+          111.0,
+          112.0,
+          115.0
+        ]
+      },
+      {
+        "job": "radix",
+        "mean_seconds": 19.666666666666668,
+        "std_seconds": 0.4714045207910317,
+        "runs": [
+          19.0,
+          20.0,
+          20.0
+        ]
+      },
+      {
+        "job": "streamcluster",
+        "mean_seconds": 144.0,
+        "std_seconds": 3.559026084010437,
+        "runs": [
+          147.0,
+          146.0,
+          139.0
+        ]
+      },
+      {
+        "job": "vips",
+        "mean_seconds": 45.0,
+        "std_seconds": 4.96655480858378,
+        "runs": [
+          48.0,
+          49.0,
+          38.0
+        ]
+      }
+    ],
+    "makespan_mean_seconds": 203.66666666666666,
+    "makespan_std_seconds": 1.247219128924647,
+    "makespans_seconds": [
+      202.0,
+      204.0,
+      205.0
+    ],
+    "slo_mean_ratio": 0.0,
+    "slo_std_ratio": 0.0,
+    "slo_ratios": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "runs": [
+    {
+      "run_number": 1,
+      "makespan_seconds": 202.0,
+      "slo": {
+        "points_in_window": 18,
+        "violations": 0,
+        "violation_ratio": 0.0,
+        "avg_achieved_qps": 30040.272222222222,
+        "avg_p95_us": 516.7944444444444
+      },
+      "jobs": {
+        "barnes": 39.0,
+        "blackscholes": 33.0,
+        "canneal": 135.0,
+        "freqmine": 111.0,
+        "radix": 19.0,
+        "streamcluster": 147.0,
+        "vips": 48.0
+      }
+    },
+    {
+      "run_number": 2,
+      "makespan_seconds": 204.0,
+      "slo": {
+        "points_in_window": 18,
+        "violations": 0,
+        "violation_ratio": 0.0,
+        "avg_achieved_qps": 30062.272222222222,
+        "avg_p95_us": 518.5333333333333
+      },
+      "jobs": {
+        "barnes": 40.0,
+        "blackscholes": 33.0,
+        "canneal": 137.0,
+        "freqmine": 112.0,
+        "radix": 20.0,
+        "streamcluster": 146.0,
+        "vips": 49.0
+      }
+    },
+    {
+      "run_number": 3,
+      "makespan_seconds": 205.0,
+      "slo": {
+        "points_in_window": 18,
+        "violations": 0,
+        "violation_ratio": 0.0,
+        "avg_achieved_qps": 30068.63888888889,
+        "avg_p95_us": 478.77777777777777
+      },
+      "jobs": {
+        "barnes": 42.0,
+        "blackscholes": 36.0,
+        "canneal": 174.0,
+        "freqmine": 115.0,
+        "radix": 20.0,
+        "streamcluster": 139.0,
+        "vips": 38.0
+      }
+    }
+  ]
+}
