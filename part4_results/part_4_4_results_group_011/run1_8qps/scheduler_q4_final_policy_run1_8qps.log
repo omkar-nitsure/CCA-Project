@@ -1,0 +1,516 @@
+2026-05-16 13:26:12,906 INFO writing jobs log to log20260516_132612.txt
+2026-05-16 13:26:12,944 INFO memcached pinned to [0, 1] initially (cap=3)
+2026-05-16 13:26:12,946 INFO starting streamcluster (slot=heavy) on cores [2, 3] threads=3
+2026-05-16 13:26:13,139 INFO starting canneal (slot=light) on cores [3] threads=1
+2026-05-16 13:26:17,361 INFO load 14.5% < 40% for 4 samples -> shrink
+2026-05-16 13:26:17,361 INFO >>> mem_cores 2 -> 1
+2026-05-16 13:26:17,417 INFO memcached -> cores [0]
+2026-05-16 13:26:17,471 INFO streamcluster -> cores [1, 2]
+2026-05-16 13:26:17,536 INFO canneal -> cores [3]
+2026-05-16 13:26:20,554 INFO load 80.0% >= 80% -> grow
+2026-05-16 13:26:20,554 INFO >>> mem_cores 1 -> 2
+2026-05-16 13:26:20,598 INFO memcached -> cores [0, 1]
+2026-05-16 13:26:20,669 INFO streamcluster -> cores [2]
+2026-05-16 13:26:20,728 INFO canneal -> cores [3]
+2026-05-16 13:26:24,747 INFO load 22.0% < 40% for 4 samples -> shrink
+2026-05-16 13:26:24,747 INFO >>> mem_cores 2 -> 1
+2026-05-16 13:26:24,792 INFO memcached -> cores [0]
+2026-05-16 13:26:24,879 INFO streamcluster -> cores [1, 2]
+2026-05-16 13:26:24,969 INFO canneal -> cores [3]
+2026-05-16 13:26:25,977 INFO load 99.2% >= 80% -> grow
+2026-05-16 13:26:26,982 INFO load 100.0% >= 80% -> grow
+2026-05-16 13:26:26,983 INFO >>> mem_cores 1 -> 2
+2026-05-16 13:26:27,051 INFO memcached -> cores [0, 1]
+2026-05-16 13:26:27,141 INFO streamcluster -> cores [2]
+2026-05-16 13:26:27,236 INFO canneal -> cores [3]
+2026-05-16 13:26:28,243 INFO load 100.0% >= 80% -> grow
+2026-05-16 13:26:29,249 INFO load 100.0% >= 80% -> grow
+2026-05-16 13:26:29,250 INFO >>> mem_cores 2 -> 3
+2026-05-16 13:26:29,327 INFO memcached -> cores [0, 1, 2]
+2026-05-16 13:26:29,414 INFO streamcluster -> cores [3]
+2026-05-16 13:26:29,465 INFO paused canneal (no cores in split)
+2026-05-16 13:26:36,503 INFO load 13.1% < 40% for 4 samples -> shrink
+2026-05-16 13:26:36,503 INFO >>> mem_cores 3 -> 2
+2026-05-16 13:26:36,554 INFO memcached -> cores [0, 1]
+2026-05-16 13:26:36,609 INFO streamcluster -> cores [2]
+2026-05-16 13:26:36,631 INFO unpaused canneal -> cores [3]
+2026-05-16 13:26:36,691 INFO canneal -> cores [3]
+2026-05-16 13:26:40,711 INFO load 28.1% < 40% for 4 samples -> shrink
+2026-05-16 13:26:40,711 INFO >>> mem_cores 2 -> 1
+2026-05-16 13:26:40,770 INFO memcached -> cores [0]
+2026-05-16 13:26:40,836 INFO streamcluster -> cores [1, 2]
+2026-05-16 13:26:40,897 INFO canneal -> cores [3]
+2026-05-16 13:27:06,032 INFO load 100.0% >= 80% -> grow
+2026-05-16 13:27:06,032 INFO >>> mem_cores 1 -> 2
+2026-05-16 13:27:06,093 INFO memcached -> cores [0, 1]
+2026-05-16 13:27:06,203 INFO streamcluster -> cores [2]
+2026-05-16 13:27:06,323 INFO canneal -> cores [3]
+2026-05-16 13:27:07,329 INFO load 99.6% >= 80% -> grow
+2026-05-16 13:27:08,334 INFO load 100.0% >= 80% -> grow
+2026-05-16 13:27:08,334 INFO >>> mem_cores 2 -> 3
+2026-05-16 13:27:08,419 INFO memcached -> cores [0, 1, 2]
+2026-05-16 13:27:08,529 INFO streamcluster -> cores [3]
+2026-05-16 13:27:08,577 INFO paused canneal (no cores in split)
+2026-05-16 13:27:32,710 INFO load 3.7% < 40% for 4 samples -> shrink
+2026-05-16 13:27:32,710 INFO >>> mem_cores 3 -> 2
+2026-05-16 13:27:32,752 INFO memcached -> cores [0, 1]
+2026-05-16 13:27:32,801 INFO streamcluster -> cores [2]
+2026-05-16 13:27:32,818 INFO unpaused canneal -> cores [3]
+2026-05-16 13:27:32,867 INFO canneal -> cores [3]
+2026-05-16 13:27:36,884 INFO load 3.2% < 40% for 4 samples -> shrink
+2026-05-16 13:27:36,884 INFO >>> mem_cores 2 -> 1
+2026-05-16 13:27:36,920 INFO memcached -> cores [0]
+2026-05-16 13:27:36,964 INFO streamcluster -> cores [1, 2]
+2026-05-16 13:27:37,029 INFO canneal -> cores [3]
+2026-05-16 13:27:46,071 INFO load 99.0% >= 80% -> grow
+2026-05-16 13:27:46,071 INFO >>> mem_cores 1 -> 2
+2026-05-16 13:27:46,136 INFO memcached -> cores [0, 1]
+2026-05-16 13:27:46,217 INFO streamcluster -> cores [2]
+2026-05-16 13:27:46,284 INFO canneal -> cores [3]
+2026-05-16 13:27:53,317 INFO load 15.1% < 40% for 4 samples -> shrink
+2026-05-16 13:27:53,317 INFO >>> mem_cores 2 -> 1
+2026-05-16 13:27:53,356 INFO memcached -> cores [0]
+2026-05-16 13:27:53,406 INFO streamcluster -> cores [1, 2]
+2026-05-16 13:27:53,464 INFO canneal -> cores [3]
+2026-05-16 13:28:17,594 INFO load 86.0% >= 80% -> grow
+2026-05-16 13:28:17,595 INFO >>> mem_cores 1 -> 2
+2026-05-16 13:28:17,651 INFO memcached -> cores [0, 1]
+2026-05-16 13:28:17,737 INFO streamcluster -> cores [2]
+2026-05-16 13:28:17,847 INFO canneal -> cores [3]
+2026-05-16 13:28:18,852 INFO load 96.5% >= 80% -> grow
+2026-05-16 13:28:19,857 INFO load 80.4% >= 80% -> grow
+2026-05-16 13:28:19,857 INFO >>> mem_cores 2 -> 3
+2026-05-16 13:28:19,919 INFO memcached -> cores [0, 1, 2]
+2026-05-16 13:28:20,022 INFO streamcluster -> cores [3]
+2026-05-16 13:28:20,054 INFO paused canneal (no cores in split)
+2026-05-16 13:28:28,087 INFO load 2.6% < 40% for 4 samples -> shrink
+2026-05-16 13:28:28,087 INFO >>> mem_cores 3 -> 2
+2026-05-16 13:28:28,122 INFO memcached -> cores [0, 1]
+2026-05-16 13:28:28,163 INFO streamcluster -> cores [2]
+2026-05-16 13:28:28,179 INFO unpaused canneal -> cores [3]
+2026-05-16 13:28:28,223 INFO canneal -> cores [3]
+2026-05-16 13:28:32,238 INFO load 4.0% < 40% for 4 samples -> shrink
+2026-05-16 13:28:32,238 INFO >>> mem_cores 2 -> 1
+2026-05-16 13:28:32,275 INFO memcached -> cores [0]
+2026-05-16 13:28:32,323 INFO streamcluster -> cores [1, 2]
+2026-05-16 13:28:32,386 INFO canneal -> cores [3]
+2026-05-16 13:28:42,441 INFO load 100.0% >= 80% -> grow
+2026-05-16 13:28:42,441 INFO >>> mem_cores 1 -> 2
+2026-05-16 13:28:42,519 INFO memcached -> cores [0, 1]
+2026-05-16 13:28:42,613 INFO streamcluster -> cores [2]
+2026-05-16 13:28:42,708 INFO canneal -> cores [3]
+2026-05-16 13:28:43,713 INFO load 90.5% >= 80% -> grow
+2026-05-16 13:28:52,751 INFO load 3.7% < 40% for 4 samples -> shrink
+2026-05-16 13:28:52,751 INFO >>> mem_cores 2 -> 1
+2026-05-16 13:28:52,790 INFO memcached -> cores [0]
+2026-05-16 13:28:52,834 INFO streamcluster -> cores [1, 2]
+2026-05-16 13:28:52,890 INFO canneal -> cores [3]
+2026-05-16 13:28:57,916 INFO load 85.9% >= 80% -> grow
+2026-05-16 13:28:57,916 INFO >>> mem_cores 1 -> 2
+2026-05-16 13:28:57,973 INFO memcached -> cores [0, 1]
+2026-05-16 13:28:58,050 INFO streamcluster -> cores [2]
+2026-05-16 13:28:58,112 INFO canneal -> cores [3]
+2026-05-16 13:29:02,132 INFO load 31.5% < 40% for 4 samples -> shrink
+2026-05-16 13:29:02,132 INFO >>> mem_cores 2 -> 1
+2026-05-16 13:29:02,176 INFO memcached -> cores [0]
+2026-05-16 13:29:02,236 INFO streamcluster -> cores [1, 2]
+2026-05-16 13:29:02,333 INFO canneal -> cores [3]
+2026-05-16 13:29:03,337 INFO load 90.9% >= 80% -> grow
+2026-05-16 13:29:04,342 INFO load 88.5% >= 80% -> grow
+2026-05-16 13:29:04,342 INFO >>> mem_cores 1 -> 2
+2026-05-16 13:29:04,408 INFO memcached -> cores [0, 1]
+2026-05-16 13:29:04,478 INFO streamcluster -> cores [2]
+2026-05-16 13:29:04,535 INFO canneal -> cores [3]
+2026-05-16 13:29:08,551 INFO load 6.0% < 40% for 4 samples -> shrink
+2026-05-16 13:29:08,551 INFO >>> mem_cores 2 -> 1
+2026-05-16 13:29:08,590 INFO memcached -> cores [0]
+2026-05-16 13:29:08,645 INFO streamcluster -> cores [1, 2]
+2026-05-16 13:29:08,701 INFO canneal -> cores [3]
+2026-05-16 13:29:13,726 INFO load 93.8% >= 80% -> grow
+2026-05-16 13:29:13,726 INFO >>> mem_cores 1 -> 2
+2026-05-16 13:29:13,814 INFO memcached -> cores [0, 1]
+2026-05-16 13:29:13,902 INFO streamcluster -> cores [2]
+2026-05-16 13:29:13,987 INFO canneal -> cores [3]
+2026-05-16 13:29:14,995 INFO load 99.6% >= 80% -> grow
+2026-05-16 13:29:15,999 INFO load 86.7% >= 80% -> grow
+2026-05-16 13:29:15,999 INFO >>> mem_cores 2 -> 3
+2026-05-16 13:29:16,060 INFO memcached -> cores [0, 1, 2]
+2026-05-16 13:29:16,132 INFO streamcluster -> cores [3]
+2026-05-16 13:29:16,173 INFO paused canneal (no cores in split)
+2026-05-16 13:29:24,208 INFO load 3.9% < 40% for 4 samples -> shrink
+2026-05-16 13:29:24,208 INFO >>> mem_cores 3 -> 2
+2026-05-16 13:29:24,248 INFO memcached -> cores [0, 1]
+2026-05-16 13:29:24,294 INFO streamcluster -> cores [2]
+2026-05-16 13:29:24,311 INFO unpaused canneal -> cores [3]
+2026-05-16 13:29:24,362 INFO canneal -> cores [3]
+2026-05-16 13:29:28,380 INFO load 7.9% < 40% for 4 samples -> shrink
+2026-05-16 13:29:28,380 INFO >>> mem_cores 2 -> 1
+2026-05-16 13:29:28,421 INFO memcached -> cores [0]
+2026-05-16 13:29:28,481 INFO streamcluster -> cores [1, 2]
+2026-05-16 13:29:28,546 INFO canneal -> cores [3]
+2026-05-16 13:29:29,556 INFO load 85.6% >= 80% -> grow
+2026-05-16 13:29:30,564 INFO load 100.0% >= 80% -> grow
+2026-05-16 13:29:30,564 INFO >>> mem_cores 1 -> 2
+2026-05-16 13:29:30,616 INFO memcached -> cores [0, 1]
+2026-05-16 13:29:30,707 INFO streamcluster -> cores [2]
+2026-05-16 13:29:30,803 INFO canneal -> cores [3]
+2026-05-16 13:29:48,893 INFO load 9.6% < 40% for 4 samples -> shrink
+2026-05-16 13:29:48,893 INFO >>> mem_cores 2 -> 1
+2026-05-16 13:29:48,941 INFO memcached -> cores [0]
+2026-05-16 13:29:48,997 INFO streamcluster -> cores [1, 2]
+2026-05-16 13:29:49,070 INFO canneal -> cores [3]
+2026-05-16 13:29:54,093 INFO load 92.4% >= 80% -> grow
+2026-05-16 13:29:54,094 INFO >>> mem_cores 1 -> 2
+2026-05-16 13:29:54,157 INFO memcached -> cores [0, 1]
+2026-05-16 13:29:54,234 INFO streamcluster -> cores [2]
+2026-05-16 13:29:54,301 INFO canneal -> cores [3]
+2026-05-16 13:29:59,325 INFO load 23.3% < 40% for 4 samples -> shrink
+2026-05-16 13:29:59,326 INFO >>> mem_cores 2 -> 1
+2026-05-16 13:29:59,382 INFO memcached -> cores [0]
+2026-05-16 13:29:59,440 INFO streamcluster -> cores [1, 2]
+2026-05-16 13:29:59,520 INFO canneal -> cores [3]
+2026-05-16 13:30:00,524 INFO load 91.5% >= 80% -> grow
+2026-05-16 13:30:09,572 INFO load 88.6% >= 80% -> grow
+2026-05-16 13:30:09,572 INFO >>> mem_cores 1 -> 2
+2026-05-16 13:30:09,630 INFO memcached -> cores [0, 1]
+2026-05-16 13:30:09,738 INFO streamcluster -> cores [2]
+2026-05-16 13:30:09,844 INFO canneal -> cores [3]
+2026-05-16 13:30:20,899 INFO load 11.5% < 40% for 4 samples -> shrink
+2026-05-16 13:30:20,899 INFO >>> mem_cores 2 -> 1
+2026-05-16 13:30:20,940 INFO memcached -> cores [0]
+2026-05-16 13:30:20,997 INFO streamcluster -> cores [1, 2]
+2026-05-16 13:30:21,058 INFO canneal -> cores [3]
+2026-05-16 13:30:50,209 INFO load 100.0% >= 80% -> grow
+2026-05-16 13:30:50,209 INFO >>> mem_cores 1 -> 2
+2026-05-16 13:30:50,279 INFO memcached -> cores [0, 1]
+2026-05-16 13:30:50,382 INFO streamcluster -> cores [2]
+2026-05-16 13:30:50,459 INFO canneal -> cores [3]
+2026-05-16 13:30:51,465 INFO load 81.8% >= 80% -> grow
+2026-05-16 13:31:00,511 INFO load 33.6% < 40% for 4 samples -> shrink
+2026-05-16 13:31:00,512 INFO >>> mem_cores 2 -> 1
+2026-05-16 13:31:00,568 INFO memcached -> cores [0]
+2026-05-16 13:31:00,630 INFO streamcluster -> cores [1, 2]
+2026-05-16 13:31:00,699 INFO canneal -> cores [3]
+2026-05-16 13:31:01,704 INFO load 93.5% >= 80% -> grow
+2026-05-16 13:31:02,710 INFO load 93.8% >= 80% -> grow
+2026-05-16 13:31:02,710 INFO >>> mem_cores 1 -> 2
+2026-05-16 13:31:02,778 INFO memcached -> cores [0, 1]
+2026-05-16 13:31:02,847 INFO streamcluster -> cores [2]
+2026-05-16 13:31:02,901 INFO canneal -> cores [3]
+2026-05-16 13:31:13,965 INFO load 94.2% >= 80% -> grow
+2026-05-16 13:31:13,965 INFO >>> mem_cores 2 -> 3
+2026-05-16 13:31:14,038 INFO memcached -> cores [0, 1, 2]
+2026-05-16 13:31:14,126 INFO streamcluster -> cores [3]
+2026-05-16 13:31:14,161 INFO paused canneal (no cores in split)
+2026-05-16 13:31:25,225 INFO load 30.2% < 40% for 4 samples -> shrink
+2026-05-16 13:31:25,225 INFO >>> mem_cores 3 -> 2
+2026-05-16 13:31:25,280 INFO memcached -> cores [0, 1]
+2026-05-16 13:31:25,345 INFO streamcluster -> cores [2]
+2026-05-16 13:31:25,367 INFO unpaused canneal -> cores [3]
+2026-05-16 13:31:25,444 INFO canneal -> cores [3]
+2026-05-16 13:31:32,479 INFO load 4.9% < 40% for 4 samples -> shrink
+2026-05-16 13:31:32,479 INFO >>> mem_cores 2 -> 1
+2026-05-16 13:31:32,522 INFO memcached -> cores [0]
+2026-05-16 13:31:32,578 INFO streamcluster -> cores [1, 2]
+2026-05-16 13:31:32,649 INFO canneal -> cores [3]
+2026-05-16 13:31:45,715 INFO load 91.9% >= 80% -> grow
+2026-05-16 13:31:45,715 INFO >>> mem_cores 1 -> 2
+2026-05-16 13:31:45,795 INFO memcached -> cores [0, 1]
+2026-05-16 13:31:45,872 INFO streamcluster -> cores [2]
+2026-05-16 13:31:45,962 INFO canneal -> cores [3]
+2026-05-16 13:31:57,076 INFO canneal finished (slot=light)
+2026-05-16 13:31:57,123 INFO memcached -> cores [0, 1]
+2026-05-16 13:31:57,191 INFO streamcluster -> cores [2, 3]
+2026-05-16 13:31:57,198 INFO starting barnes (slot=light) on cores [3] threads=1
+2026-05-16 13:32:12,644 INFO load 20.7% < 40% for 4 samples -> shrink
+2026-05-16 13:32:12,644 INFO >>> mem_cores 2 -> 1
+2026-05-16 13:32:12,689 INFO memcached -> cores [0]
+2026-05-16 13:32:12,740 INFO streamcluster -> cores [1, 2]
+2026-05-16 13:32:12,814 INFO barnes -> cores [3]
+2026-05-16 13:32:25,880 INFO load 100.0% >= 80% -> grow
+2026-05-16 13:32:25,880 INFO >>> mem_cores 1 -> 2
+2026-05-16 13:32:25,953 INFO memcached -> cores [0, 1]
+2026-05-16 13:32:26,037 INFO streamcluster -> cores [2]
+2026-05-16 13:32:26,110 INFO barnes -> cores [3]
+2026-05-16 13:32:36,157 INFO load 18.3% < 40% for 4 samples -> shrink
+2026-05-16 13:32:36,157 INFO >>> mem_cores 2 -> 1
+2026-05-16 13:32:36,202 INFO memcached -> cores [0]
+2026-05-16 13:32:36,256 INFO streamcluster -> cores [1, 2]
+2026-05-16 13:32:36,332 INFO barnes -> cores [3]
+2026-05-16 13:32:37,338 INFO load 90.7% >= 80% -> grow
+2026-05-16 13:32:38,342 INFO load 87.1% >= 80% -> grow
+2026-05-16 13:32:38,342 INFO >>> mem_cores 1 -> 2
+2026-05-16 13:32:38,400 INFO memcached -> cores [0, 1]
+2026-05-16 13:32:38,484 INFO streamcluster -> cores [2]
+2026-05-16 13:32:38,543 INFO barnes -> cores [3]
+2026-05-16 13:32:42,562 INFO load 14.1% < 40% for 4 samples -> shrink
+2026-05-16 13:32:42,562 INFO >>> mem_cores 2 -> 1
+2026-05-16 13:32:42,605 INFO memcached -> cores [0]
+2026-05-16 13:32:42,655 INFO streamcluster -> cores [1, 2]
+2026-05-16 13:32:42,741 INFO barnes -> cores [3]
+2026-05-16 13:32:50,891 INFO streamcluster finished (slot=heavy)
+2026-05-16 13:32:50,935 INFO memcached -> cores [0]
+2026-05-16 13:32:50,984 INFO barnes -> cores [1, 2, 3]
+2026-05-16 13:32:50,988 INFO starting vips (slot=heavy) on cores [1, 2] threads=2
+2026-05-16 13:33:06,322 INFO load 99.0% >= 80% -> grow
+2026-05-16 13:33:06,323 INFO >>> mem_cores 1 -> 2
+2026-05-16 13:33:06,417 INFO memcached -> cores [0, 1]
+2026-05-16 13:33:06,972 INFO vips -> cores [2]
+2026-05-16 13:33:07,551 INFO barnes -> cores [3]
+2026-05-16 13:33:24,634 INFO load 12.6% < 40% for 4 samples -> shrink
+2026-05-16 13:33:24,634 INFO >>> mem_cores 2 -> 1
+2026-05-16 13:33:24,683 INFO memcached -> cores [0]
+2026-05-16 13:33:24,740 INFO vips -> cores [1, 2]
+2026-05-16 13:33:24,821 INFO barnes -> cores [3]
+2026-05-16 13:33:25,825 INFO load 80.0% >= 80% -> grow
+2026-05-16 13:33:27,835 INFO load 81.0% >= 80% -> grow
+2026-05-16 13:33:27,835 INFO >>> mem_cores 1 -> 2
+2026-05-16 13:33:27,912 INFO memcached -> cores [0, 1]
+2026-05-16 13:33:28,004 INFO vips -> cores [2]
+2026-05-16 13:33:28,063 INFO barnes -> cores [3]
+2026-05-16 13:33:33,086 INFO load 23.2% < 40% for 4 samples -> shrink
+2026-05-16 13:33:33,087 INFO >>> mem_cores 2 -> 1
+2026-05-16 13:33:33,129 INFO memcached -> cores [0]
+2026-05-16 13:33:33,181 INFO vips -> cores [1, 2]
+2026-05-16 13:33:33,263 INFO barnes -> cores [3]
+2026-05-16 13:33:36,278 INFO load 81.0% >= 80% -> grow
+2026-05-16 13:33:36,278 INFO >>> mem_cores 1 -> 2
+2026-05-16 13:33:36,340 INFO memcached -> cores [0, 1]
+2026-05-16 13:33:37,072 INFO vips -> cores [2]
+2026-05-16 13:33:37,759 INFO barnes -> cores [3]
+2026-05-16 13:33:38,763 INFO load 92.0% >= 80% -> grow
+2026-05-16 13:33:38,763 INFO >>> mem_cores 2 -> 3
+2026-05-16 13:33:38,819 INFO memcached -> cores [0, 1, 2]
+2026-05-16 13:33:38,894 INFO vips -> cores [3]
+2026-05-16 13:33:38,933 INFO paused barnes (no cores in split)
+2026-05-16 13:33:48,972 INFO load 2.7% < 40% for 4 samples -> shrink
+2026-05-16 13:33:48,972 INFO >>> mem_cores 3 -> 2
+2026-05-16 13:33:49,003 INFO memcached -> cores [0, 1]
+2026-05-16 13:33:49,042 INFO vips -> cores [2]
+2026-05-16 13:33:49,058 INFO unpaused barnes -> cores [3]
+2026-05-16 13:33:49,100 INFO barnes -> cores [3]
+2026-05-16 13:33:53,114 INFO load 2.2% < 40% for 4 samples -> shrink
+2026-05-16 13:33:53,114 INFO >>> mem_cores 2 -> 1
+2026-05-16 13:33:53,154 INFO memcached -> cores [0]
+2026-05-16 13:33:53,202 INFO vips -> cores [1, 2]
+2026-05-16 13:33:53,274 INFO barnes -> cores [3]
+2026-05-16 13:34:10,118 INFO vips finished (slot=heavy)
+2026-05-16 13:34:10,159 INFO memcached -> cores [0]
+2026-05-16 13:34:10,213 INFO barnes -> cores [1, 2, 3]
+2026-05-16 13:34:10,217 INFO starting freqmine (slot=heavy) on cores [1, 2] threads=2
+2026-05-16 13:34:25,572 INFO load 81.0% >= 80% -> grow
+2026-05-16 13:34:25,572 INFO >>> mem_cores 1 -> 2
+2026-05-16 13:34:25,624 INFO memcached -> cores [0, 1]
+2026-05-16 13:34:25,738 INFO freqmine -> cores [2]
+2026-05-16 13:34:25,820 INFO barnes -> cores [3]
+2026-05-16 13:34:36,875 INFO load 5.4% < 40% for 4 samples -> shrink
+2026-05-16 13:34:36,875 INFO >>> mem_cores 2 -> 1
+2026-05-16 13:34:36,921 INFO memcached -> cores [0]
+2026-05-16 13:34:36,970 INFO freqmine -> cores [1, 2]
+2026-05-16 13:34:37,024 INFO barnes -> cores [3]
+2026-05-16 13:34:42,051 INFO load 100.0% >= 80% -> grow
+2026-05-16 13:34:42,051 INFO >>> mem_cores 1 -> 2
+2026-05-16 13:34:42,159 INFO memcached -> cores [0, 1]
+2026-05-16 13:34:42,260 INFO freqmine -> cores [2]
+2026-05-16 13:34:42,336 INFO barnes -> cores [3]
+2026-05-16 13:34:52,384 INFO load 13.5% < 40% for 4 samples -> shrink
+2026-05-16 13:34:52,384 INFO >>> mem_cores 2 -> 1
+2026-05-16 13:34:52,428 INFO memcached -> cores [0]
+2026-05-16 13:34:52,486 INFO freqmine -> cores [1, 2]
+2026-05-16 13:34:52,585 INFO barnes -> cores [3]
+2026-05-16 13:35:05,646 INFO load 86.9% >= 80% -> grow
+2026-05-16 13:35:05,646 INFO >>> mem_cores 1 -> 2
+2026-05-16 13:35:05,736 INFO memcached -> cores [0, 1]
+2026-05-16 13:35:05,818 INFO freqmine -> cores [2]
+2026-05-16 13:35:05,904 INFO barnes -> cores [3]
+2026-05-16 13:35:06,909 INFO load 82.3% >= 80% -> grow
+2026-05-16 13:35:12,960 INFO barnes finished (slot=light)
+2026-05-16 13:35:13,004 INFO memcached -> cores [0, 1]
+2026-05-16 13:35:13,058 INFO freqmine -> cores [2, 3]
+2026-05-16 13:35:13,060 INFO starting blackscholes (slot=light) on cores [3] threads=1
+2026-05-16 13:35:17,420 INFO load 20.4% < 40% for 4 samples -> shrink
+2026-05-16 13:35:17,420 INFO >>> mem_cores 2 -> 1
+2026-05-16 13:35:17,480 INFO memcached -> cores [0]
+2026-05-16 13:35:17,554 INFO freqmine -> cores [1, 2]
+2026-05-16 13:35:17,710 INFO blackscholes -> cores [3]
+2026-05-16 13:35:18,714 INFO load 83.3% >= 80% -> grow
+2026-05-16 13:35:19,720 INFO load 83.6% >= 80% -> grow
+2026-05-16 13:35:19,720 INFO >>> mem_cores 1 -> 2
+2026-05-16 13:35:19,796 INFO memcached -> cores [0, 1]
+2026-05-16 13:35:19,886 INFO freqmine -> cores [2]
+2026-05-16 13:35:19,951 INFO blackscholes -> cores [3]
+2026-05-16 13:35:21,961 INFO load 84.4% >= 80% -> grow
+2026-05-16 13:35:21,961 INFO >>> mem_cores 2 -> 3
+2026-05-16 13:35:22,034 INFO memcached -> cores [0, 1, 2]
+2026-05-16 13:35:22,135 INFO freqmine -> cores [3]
+2026-05-16 13:35:22,164 INFO paused blackscholes (no cores in split)
+2026-05-16 13:35:32,215 INFO load 4.9% < 40% for 4 samples -> shrink
+2026-05-16 13:35:32,215 INFO >>> mem_cores 3 -> 2
+2026-05-16 13:35:32,251 INFO memcached -> cores [0, 1]
+2026-05-16 13:35:32,292 INFO freqmine -> cores [2]
+2026-05-16 13:35:32,307 INFO unpaused blackscholes -> cores [3]
+2026-05-16 13:35:32,355 INFO blackscholes -> cores [3]
+2026-05-16 13:35:36,370 INFO load 4.2% < 40% for 4 samples -> shrink
+2026-05-16 13:35:36,370 INFO >>> mem_cores 2 -> 1
+2026-05-16 13:35:36,408 INFO memcached -> cores [0]
+2026-05-16 13:35:36,462 INFO freqmine -> cores [1, 2]
+2026-05-16 13:35:36,522 INFO blackscholes -> cores [3]
+2026-05-16 13:35:38,532 INFO load 100.0% >= 80% -> grow
+2026-05-16 13:35:38,532 INFO >>> mem_cores 1 -> 2
+2026-05-16 13:35:38,615 INFO memcached -> cores [0, 1]
+2026-05-16 13:35:38,725 INFO freqmine -> cores [2]
+2026-05-16 13:35:38,819 INFO blackscholes -> cores [3]
+2026-05-16 13:35:39,826 INFO load 98.4% >= 80% -> grow
+2026-05-16 13:35:53,895 INFO load 85.8% >= 80% -> grow
+2026-05-16 13:35:53,895 INFO >>> mem_cores 2 -> 3
+2026-05-16 13:35:53,964 INFO memcached -> cores [0, 1, 2]
+2026-05-16 13:35:54,051 INFO freqmine -> cores [3]
+2026-05-16 13:35:54,094 INFO paused blackscholes (no cores in split)
+2026-05-16 13:36:05,145 INFO load 3.5% < 40% for 4 samples -> shrink
+2026-05-16 13:36:05,145 INFO >>> mem_cores 3 -> 2
+2026-05-16 13:36:05,184 INFO memcached -> cores [0, 1]
+2026-05-16 13:36:05,230 INFO freqmine -> cores [2]
+2026-05-16 13:36:05,248 INFO unpaused blackscholes -> cores [3]
+2026-05-16 13:36:05,299 INFO blackscholes -> cores [3]
+2026-05-16 13:36:09,314 INFO load 10.7% < 40% for 4 samples -> shrink
+2026-05-16 13:36:09,314 INFO >>> mem_cores 2 -> 1
+2026-05-16 13:36:09,351 INFO memcached -> cores [0]
+2026-05-16 13:36:09,400 INFO freqmine -> cores [1, 2]
+2026-05-16 13:36:09,459 INFO blackscholes -> cores [3]
+2026-05-16 13:36:18,508 INFO load 97.7% >= 80% -> grow
+2026-05-16 13:36:18,508 INFO >>> mem_cores 1 -> 2
+2026-05-16 13:36:18,590 INFO memcached -> cores [0, 1]
+2026-05-16 13:36:18,680 INFO freqmine -> cores [2]
+2026-05-16 13:36:18,745 INFO blackscholes -> cores [3]
+2026-05-16 13:36:23,768 INFO load 38.1% < 40% for 4 samples -> shrink
+2026-05-16 13:36:23,769 INFO >>> mem_cores 2 -> 1
+2026-05-16 13:36:23,823 INFO memcached -> cores [0]
+2026-05-16 13:36:23,886 INFO freqmine -> cores [1, 2]
+2026-05-16 13:36:23,962 INFO blackscholes -> cores [3]
+2026-05-16 13:36:24,966 INFO load 95.2% >= 80% -> grow
+2026-05-16 13:36:34,014 INFO load 100.0% >= 80% -> grow
+2026-05-16 13:36:34,014 INFO >>> mem_cores 1 -> 2
+2026-05-16 13:36:34,088 INFO memcached -> cores [0, 1]
+2026-05-16 13:36:34,171 INFO freqmine -> cores [2]
+2026-05-16 13:36:34,287 INFO blackscholes -> cores [3]
+2026-05-16 13:36:44,334 INFO load 3.7% < 40% for 4 samples -> shrink
+2026-05-16 13:36:44,334 INFO >>> mem_cores 2 -> 1
+2026-05-16 13:36:44,373 INFO memcached -> cores [0]
+2026-05-16 13:36:44,419 INFO freqmine -> cores [1, 2]
+2026-05-16 13:36:44,474 INFO blackscholes -> cores [3]
+2026-05-16 13:36:57,539 INFO load 84.3% >= 80% -> grow
+2026-05-16 13:36:57,539 INFO >>> mem_cores 1 -> 2
+2026-05-16 13:36:57,616 INFO memcached -> cores [0, 1]
+2026-05-16 13:36:57,706 INFO freqmine -> cores [2]
+2026-05-16 13:36:57,816 INFO blackscholes -> cores [3]
+2026-05-16 13:36:58,821 INFO load 100.0% >= 80% -> grow
+2026-05-16 13:36:59,826 INFO load 97.4% >= 80% -> grow
+2026-05-16 13:36:59,826 INFO >>> mem_cores 2 -> 3
+2026-05-16 13:36:59,903 INFO memcached -> cores [0, 1, 2]
+2026-05-16 13:36:59,995 INFO freqmine -> cores [3]
+2026-05-16 13:37:00,044 INFO paused blackscholes (no cores in split)
+2026-05-16 13:37:09,084 INFO load 4.5% < 40% for 4 samples -> shrink
+2026-05-16 13:37:09,084 INFO >>> mem_cores 3 -> 2
+2026-05-16 13:37:09,120 INFO memcached -> cores [0, 1]
+2026-05-16 13:37:09,166 INFO freqmine -> cores [2]
+2026-05-16 13:37:09,184 INFO unpaused blackscholes -> cores [3]
+2026-05-16 13:37:09,235 INFO blackscholes -> cores [3]
+2026-05-16 13:37:13,251 INFO load 8.8% < 40% for 4 samples -> shrink
+2026-05-16 13:37:13,251 INFO >>> mem_cores 2 -> 1
+2026-05-16 13:37:13,299 INFO memcached -> cores [0]
+2026-05-16 13:37:13,351 INFO freqmine -> cores [1, 2]
+2026-05-16 13:37:13,429 INFO blackscholes -> cores [3]
+2026-05-16 13:37:31,455 INFO blackscholes finished (slot=light)
+2026-05-16 13:37:31,507 INFO memcached -> cores [0]
+2026-05-16 13:37:31,567 INFO freqmine -> cores [1, 2, 3]
+2026-05-16 13:37:31,570 INFO starting radix (slot=light) on cores [3] threads=1
+2026-05-16 13:37:53,975 INFO load 100.0% >= 80% -> grow
+2026-05-16 13:37:53,975 INFO >>> mem_cores 1 -> 2
+2026-05-16 13:37:54,051 INFO memcached -> cores [0, 1]
+2026-05-16 13:37:54,145 INFO freqmine -> cores [2]
+2026-05-16 13:37:54,240 INFO radix -> cores [3]
+2026-05-16 13:38:10,324 INFO load 88.6% >= 80% -> grow
+2026-05-16 13:38:10,324 INFO >>> mem_cores 2 -> 3
+2026-05-16 13:38:10,418 INFO memcached -> cores [0, 1, 2]
+2026-05-16 13:38:10,515 INFO freqmine -> cores [3]
+2026-05-16 13:38:10,552 INFO paused radix (no cores in split)
+2026-05-16 13:38:20,600 INFO load 7.2% < 40% for 4 samples -> shrink
+2026-05-16 13:38:20,600 INFO >>> mem_cores 3 -> 2
+2026-05-16 13:38:20,640 INFO memcached -> cores [0, 1]
+2026-05-16 13:38:20,685 INFO freqmine -> cores [2]
+2026-05-16 13:38:20,703 INFO unpaused radix -> cores [3]
+2026-05-16 13:38:20,758 INFO radix -> cores [3]
+2026-05-16 13:38:23,791 INFO radix finished (slot=light)
+2026-05-16 13:38:23,831 INFO memcached -> cores [0, 1]
+2026-05-16 13:38:23,877 INFO freqmine -> cores [2, 3]
+2026-05-16 13:38:24,880 INFO load 6.2% < 40% for 4 samples -> shrink
+2026-05-16 13:38:24,880 INFO >>> mem_cores 2 -> 1
+2026-05-16 13:38:24,919 INFO memcached -> cores [0]
+2026-05-16 13:38:24,974 INFO freqmine -> cores [1, 2, 3]
+2026-05-16 13:38:33,995 INFO load 96.8% >= 80% -> grow
+2026-05-16 13:38:33,995 INFO >>> mem_cores 1 -> 2
+2026-05-16 13:38:34,051 INFO memcached -> cores [0, 1]
+2026-05-16 13:38:34,120 INFO freqmine -> cores [2, 3]
+2026-05-16 13:38:41,139 INFO load 22.9% < 40% for 4 samples -> shrink
+2026-05-16 13:38:41,139 INFO >>> mem_cores 2 -> 1
+2026-05-16 13:38:41,181 INFO memcached -> cores [0]
+2026-05-16 13:38:41,231 INFO freqmine -> cores [1, 2, 3]
+2026-05-16 13:38:50,256 INFO load 100.0% >= 80% -> grow
+2026-05-16 13:38:50,256 INFO >>> mem_cores 1 -> 2
+2026-05-16 13:38:50,318 INFO memcached -> cores [0, 1]
+2026-05-16 13:38:50,403 INFO freqmine -> cores [2, 3]
+2026-05-16 13:38:51,406 INFO load 92.6% >= 80% -> grow
+2026-05-16 13:38:53,413 INFO load 80.9% >= 80% -> grow
+2026-05-16 13:38:53,414 INFO >>> mem_cores 2 -> 3
+2026-05-16 13:38:53,468 INFO memcached -> cores [0, 1, 2]
+2026-05-16 13:38:53,547 INFO freqmine -> cores [3]
+2026-05-16 13:39:00,566 INFO load 9.6% < 40% for 4 samples -> shrink
+2026-05-16 13:39:00,566 INFO >>> mem_cores 3 -> 2
+2026-05-16 13:39:00,606 INFO memcached -> cores [0, 1]
+2026-05-16 13:39:00,657 INFO freqmine -> cores [2, 3]
+2026-05-16 13:39:04,667 INFO load 5.6% < 40% for 4 samples -> shrink
+2026-05-16 13:39:04,667 INFO >>> mem_cores 2 -> 1
+2026-05-16 13:39:04,706 INFO memcached -> cores [0]
+2026-05-16 13:39:04,759 INFO freqmine -> cores [1, 2, 3]
+2026-05-16 13:39:13,781 INFO load 86.8% >= 80% -> grow
+2026-05-16 13:39:13,781 INFO >>> mem_cores 1 -> 2
+2026-05-16 13:39:13,829 INFO memcached -> cores [0, 1]
+2026-05-16 13:39:13,897 INFO freqmine -> cores [2, 3]
+2026-05-16 13:39:17,907 INFO load 26.4% < 40% for 4 samples -> shrink
+2026-05-16 13:39:17,908 INFO >>> mem_cores 2 -> 1
+2026-05-16 13:39:17,950 INFO memcached -> cores [0]
+2026-05-16 13:39:18,012 INFO freqmine -> cores [1, 2, 3]
+2026-05-16 13:39:19,014 INFO load 87.0% >= 80% -> grow
+2026-05-16 13:39:20,017 INFO load 87.9% >= 80% -> grow
+2026-05-16 13:39:20,018 INFO >>> mem_cores 1 -> 2
+2026-05-16 13:39:20,061 INFO memcached -> cores [0, 1]
+2026-05-16 13:39:20,122 INFO freqmine -> cores [2, 3]
+2026-05-16 13:39:24,131 INFO load 1.2% < 40% for 4 samples -> shrink
+2026-05-16 13:39:24,131 INFO >>> mem_cores 2 -> 1
+2026-05-16 13:39:24,169 INFO memcached -> cores [0]
+2026-05-16 13:39:24,216 INFO freqmine -> cores [1, 2, 3]
+2026-05-16 13:39:30,235 INFO load 100.0% >= 80% -> grow
+2026-05-16 13:39:30,235 INFO >>> mem_cores 1 -> 2
+2026-05-16 13:39:30,282 INFO memcached -> cores [0, 1]
+2026-05-16 13:39:30,354 INFO freqmine -> cores [2, 3]
+2026-05-16 13:39:31,358 INFO load 99.6% >= 80% -> grow
+2026-05-16 13:39:32,363 INFO load 99.0% >= 80% -> grow
+2026-05-16 13:39:32,363 INFO >>> mem_cores 2 -> 3
+2026-05-16 13:39:32,469 INFO memcached -> cores [0, 1, 2]
+2026-05-16 13:39:32,585 INFO freqmine -> cores [3]
+2026-05-16 13:39:40,607 INFO load 5.1% < 40% for 4 samples -> shrink
+2026-05-16 13:39:40,607 INFO >>> mem_cores 3 -> 2
+2026-05-16 13:39:40,647 INFO memcached -> cores [0, 1]
+2026-05-16 13:39:40,699 INFO freqmine -> cores [2, 3]
+2026-05-16 13:39:44,709 INFO load 10.9% < 40% for 4 samples -> shrink
+2026-05-16 13:39:44,709 INFO >>> mem_cores 2 -> 1
+2026-05-16 13:39:44,751 INFO memcached -> cores [0]
+2026-05-16 13:39:44,801 INFO freqmine -> cores [1, 2, 3]
+2026-05-16 13:39:51,819 INFO load 80.0% >= 80% -> grow
+2026-05-16 13:39:51,819 INFO >>> mem_cores 1 -> 2
+2026-05-16 13:39:51,863 INFO memcached -> cores [0, 1]
+2026-05-16 13:39:51,922 INFO freqmine -> cores [2, 3]
+2026-05-16 13:39:56,000 INFO freqmine finished (slot=heavy)
+2026-05-16 13:39:56,032 INFO RESTORED memcached -> cores [0, 1, 2, 3] (batch done, mcperf still active)
+2026-05-16 13:39:56,032 INFO All batch jobs complete.
+2026-05-16 13:46:13,181 INFO CPU utilization history saved to cpu_utilization_20260516_134613.csv (1167 samples, 4 cores, start=2026-05-16T13:26:12.915735)
